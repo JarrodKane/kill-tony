@@ -501,10 +501,14 @@ body.small #hint { font-size: 28px; max-width: 770px; }
 .vm-head { display: flex; align-items: center; gap: 10px; font-size: 14px; color: #3ad16a; letter-spacing: 1px; }
 .vm-icon { font-size: 20px; animation: blink 1s steps(1) infinite; }
 .vm-from { flex: 1; font-weight: bold; }
-.vm-skip { background: #1a2a1f; border: 1px solid #3ad16a; color: #bfffcf; font-size: 13px; padding: 3px 10px; border-radius: 5px; }
 .vm-text { min-height: 78px; margin-top: 8px; font-size: 19px; line-height: 1.4; color: #f2f2f2; overflow-wrap: break-word; }
 .vm-text.in { animation: fadeIn .3s; }
-.vm-bar { height: 4px; background: #ffffff1a; margin-top: 8px; }
+.vm-foot { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+.vm-bar { flex: 1; height: 4px; background: #ffffff1a; }
+.vm-count { font-size: 13px; color: #8fdca6; min-width: 34px; text-align: right; }
+.vm-btn { background: #1a2a1f; border: 1px solid #3ad16a; color: #bfffcf; font-size: 13px; padding: 3px 10px; border-radius: 5px; }
+.vm-btn:disabled { opacity: .3; }
+.vm-foot .vm-btn { font-size: 16px; padding: 4px 14px; }
 .vm-bar i { display: block; height: 100%; width: 0; background: #3ad16a; }
 body.small .vm { width: 640px; margin-left: -320px; }
 body.small .vm-text { font-size: 25px; }
@@ -554,7 +558,7 @@ body.low-power #hud::before { animation: lowPulse 1s ease-in-out infinite; }
 /* voicemail never blocks clicks (only SKIP is clickable), and steps aside
    while the PC or the cameras are open */
 .vm { pointer-events: none; transition: opacity .3s, transform .3s, top .25s; }
-.vm .vm-skip { pointer-events: auto; }
+.vm .vm-btn { pointer-events: auto; }
 #game.pc-up .vm { top: auto; bottom: 70px; left: auto; right: 22px; margin-left: 0; width: 420px; }
 #game.cams-up .vm { top: auto; bottom: 110px; left: 22px; margin-left: 0; width: 420px; }
 #game.pc-up .vm-text, #game.cams-up .vm-text { min-height: 0; font-size: 16px; }

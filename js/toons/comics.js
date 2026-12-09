@@ -173,9 +173,16 @@
     holding: Prints.beerCan,
   };
 
+  const dmadness = {
+    face: 'dmadness', skin: DARK, shirt: { colour: '#e9a52b', shade: '#a86f12' }, trousers: BLACK, print: Prints.diamondShirt,
+    build: { headWidth: 150 }, rightArmInFront: true, holding: Prints.whiteCane,
+    // Sweeps the cane side to side as he finds his way.
+    act(pose) { pose.hands[1] = [70 + wave(pose.time * .7) * 14 * pose.energy, -66]; },
+  };
+
   const FRAME = { width: 300, scale: 1.04 };
   const looks = {
-    pat, dedrick, donnell, donnell_angry: donnellAngry, william, tony, tony_angry: tonyAngry, nicole, timmy, hans, ari, jd, shane, heidi,
+    pat, dedrick, donnell, donnell_angry: donnellAngry, william, tony, tony_angry: tonyAngry, nicole, timmy, hans, ari, jd, shane, heidi, dmadness,
     adam_ray: adam, adam_sing: adamSinging,
     frankie_1: frankie('frankie_1', { name: 'FRANKIE', shirt: { colour: '#4a4a54', shade: '#2e2e36' }, trousers: BLACK }),
     frankie_2: frankie('frankie_2', { name: 'NOT FRANKIE', shirt: NAVY, trousers: DENIM, print: Prints.hoodie({ pocket: '#22325a', strings: '#e3e3e8' }) }),

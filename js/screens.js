@@ -7,7 +7,7 @@
   const KT = window.KT, U = KT.util;
   const $ = id => document.getElementById(id);
 
-  const TITLE_CAST = ['frankie_2', 'dedrick', 'pat_skinwalker', 'rogan', 'donnell', 'william', 'shane', 'fiona'];
+  const TITLE_CAST = ['frankie_2', 'dedrick', 'pat_skinwalker', 'rogan', 'donnell', 'william', 'shane', 'fiona', 'dmadness'];
   const EACH_SIDE_OF_TONY = 3;
   const ROAR_RATE = 0.78;   // a deeper roar that lasts the whole jumpscare
 

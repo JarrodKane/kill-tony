@@ -128,6 +128,24 @@ Toons.Prints = (() => {
     });
   }
 
+  // D-Madness's shirt: black and white diamonds on gold.
+  function diamondShirt(pen) {
+    for (let row = 0; row < 5; row++) {
+      for (let column = -4; column <= 4; column++) {
+        const [x, y] = [column * 22 + (row % 2) * 11, -128 + row * 21];
+        patch(pen, [[x, y - 10], [x + 9, y], [x, y + 10], [x - 9, y]], { colour: INK, line: 0 });
+        patch(pen, [[x, y - 5], [x + 4.5, y], [x, y + 5], [x - 4.5, y]], { colour: (row + column) % 2 ? '#f3efe2' : '#e08a1e', line: 0 });
+      }
+    }
+  }
+
+  // A white cane with a red tip, from his fist down to the floor.
+  function whiteCane(pen, [x, y]) {
+    const tip = [x + 26, -4];
+    pen.line('cane', [[x + 2, y + 2], tip], { width: 7, colour: '#f4f2ec' });
+    pen.line('caneTip', [[tip[0] - 3, tip[1] - 22], tip], { width: 7, colour: '#d12a2a' });
+  }
+
   function sequins(pen, { time }) {
     const colours = ['#c8c8d0', '#e02138', '#77777f'];
     for (let row = 0; row < 9; row++) {
@@ -149,5 +167,5 @@ Toons.Prints = (() => {
     }
   }
 
-  return { psychedelic, nameBadge, jumpsuit, hoodie, knitTee, fadedTee, suit, leatherJacket, splashShirt, tokeTee, poetryBook, beerCan, nameBucket, sequins, leafyDress, words };
+  return { psychedelic, nameBadge, jumpsuit, hoodie, knitTee, fadedTee, suit, leatherJacket, splashShirt, tokeTee, poetryBook, beerCan, nameBucket, sequins, leafyDress, diamondShirt, whiteCane, words };
 })();

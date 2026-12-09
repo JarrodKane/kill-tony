@@ -24,7 +24,8 @@ KTConfig.rooms = {
       pat:     { x: 8, y: 86, h: 40 },
       frankie: { x: 17.5, y: 85, h: 39 },
       dedrick: { x: 27, y: 84, h: 39 },
-      william: { x: 75, y: 92, h: 42 }
+      william: { x: 75, y: 92, h: 42 },
+      dmadness: { x: 63, y: 79, h: 33 }   // back with the band
     },
     hotspots: [
       { id: 'spotlight', x: 52.5, y: 0, w: 7, h: 13, toggle: true, title: 'Spotlight' },
@@ -69,7 +70,7 @@ KTConfig.rooms = {
   toilets: {
     label: 'Toilets', cam: '3', art: 'room_toilets', flicker: true,
     map: { x: 198, y: 106 },
-    spots: { default: { x: [68], y: 95, h: 56 } },
+    spots: { default: { x: [68], y: 95, h: 56 }, dmadness: { x: 44, y: 95, h: 56 } },   // he washes his hands
     hotspots: [ { id: 'hole', x: 82.4, y: 49.5, w: 3.4, h: 7, sound: 'switch' } ],
     itemSpots: [ { x: 26, y: 88 }, { x: 55, y: 52 }, { x: 58, y: 92 } ]
   },

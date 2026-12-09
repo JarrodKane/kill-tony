@@ -495,6 +495,52 @@ class SelectScreenTest(BoothTestCase):
         self.assertEqual(said, ['seen:tony', 'menu:play', 'menu:locked'])
 
 
+class VoicemailTest(BoothTestCase):
+    def test_you_can_step_back_and_forth_through_it(self):
+        lines = self.run_js("""
+            KT.Voicemail.start(KT.state.nightCfg);
+            KT.Game.running = true;
+            advance(2);
+            const text = () => document.querySelector('.vm-text').textContent;
+            const first = text();
+            document.querySelector('.vm-next').click();
+            const second = text();
+            document.querySelector('.vm-back').click();
+            return [first, second, text()];""")
+        self.assertNotEqual(lines[0], lines[1])
+        self.assertEqual(lines[0], lines[2])
+
+
+class DMadnessTest(BoothTestCase):
+    def test_he_walks_back_to_the_stage_and_tony_introduces_him(self):
+        rooms, said = self.run_js("""
+            const said = [];
+            KT.Voices.say = moment => said.push(moment);
+            KT.Monsters.list.forEach(monster => { monster.room = null; });
+            KT.DMadness.secondsLeft = 0;
+            const rooms = [];
+            for (let i = 0; i < 400; i++) {
+              KT.Game.update(0.1);
+              if (rooms[rooms.length - 1] !== KT.DMadness.room) rooms.push(KT.DMadness.room);
+            }
+            KT.Voicemail.stop();
+            KT.state.camsUp = true;
+            KT.state.cam = 'stage';
+            advance(2);
+            return [rooms, said];""")
+        self.assertEqual(rooms, ['toilets', 'hallway', 'backstage', 'stage'])
+        self.assertIn('seen:dmadness', said)
+
+    def test_he_walks_past_a_full_room(self):
+        room = self.run_js("""
+            KT.Monsters.list.forEach(monster => { monster.room = 'backstage'; });
+            KT.DMadness.stops = [['backstage', 5], ['stage', 30]];
+            KT.DMadness.secondsLeft = 0;
+            advance(0.2);
+            return KT.DMadness.room;""")
+        self.assertEqual(room, 'stage')
+
+
 class LayoutTest(BoothTestCase):
     def test_the_game_fits_a_resized_window(self):
         self.page.set_viewport_size({'width': 1746, 'height': 971})

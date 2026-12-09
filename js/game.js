@@ -81,7 +81,7 @@
         if (r.boothDoor) ids.push(r.boothDoor.shutArt);
         (r.overlays || []).forEach(o => ids.push(o.art));
       });
-      return ids.concat(KT.Endings.artFor(nc), KT.Monsters.artFor(nc), KT.Shane.artFor(nc), KT.Visitors.artFor(nc), [nc.star], KT.Items.artFor(), KT.Events.artFor());
+      return ids.concat(KT.Endings.artFor(nc), KT.Monsters.artFor(nc), KT.Shane.artFor(nc), KT.Visitors.artFor(nc), [KTConfig.dmadness.art, nc.star], KT.Items.artFor(), KT.Events.artFor());
     },
 
     async startNight(n) {
@@ -116,6 +116,7 @@
       KT.PC.reset();
       KT.Fiona.setupNight(nc);
       KT.Shane.setupNight(nc);
+      KT.DMadness.setupNight();
       KT.Visitors.setupNight(nc);
       KT.Heidi.setupNight();
       KT.Monsters.setupNight(nc);
@@ -180,6 +181,7 @@
       KT.Monsters.update(dt);
       if (st.over) return;
       KT.Visitors.update(dt);
+      KT.DMadness.update(dt);
       KT.Heidi.update(dt);
       KT.Items.update(dt);
       KT.Events.update(dt);

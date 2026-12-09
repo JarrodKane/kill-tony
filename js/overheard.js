@@ -9,7 +9,8 @@
   function peopleOn(room) {
     const monsters = KT.Monsters.list.filter(monster => monster.camSprite(room) && isChatty(monster)).map(({ id }) => id);
     const guests = [['fiona', KT.Fiona], ['shane', KT.Shane]].filter(([, guest]) => guest.camSprites(room).length).map(([id]) => id);
-    return [...monsters, ...guests];
+    const band = KT.DMadness.camSprite(room) ? [KT.DMadness.id] : [];
+    return [...monsters, ...guests, ...band];
   }
   function roomOnScreen() {
     const { camsUp, cam } = KT.state;

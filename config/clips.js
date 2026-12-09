@@ -329,5 +329,9 @@ KTConfig.clips = [
   {"sound": "rogan_always_love", "text": "And I always love you. No matter what happens between us.", "events": ["calmed:rogan"], "who": "JOE ROGAN"},
   {"sound": "hans_ted_cruz", "text": "It's good to be here. I got kind of nervous when all those Democrats left the state earlier this month. Because usually when politicians leave Texas, it means there's a natural disaster coming. A lot of people have a Nancy Pelosi stock tracker. I have a Ted Cruz weather app. Whenever he's in Cancun, you know how to layer up.", "events": ["visit:hans"], "who": "HANS"},
   {"sound": "hans_texan", "text": "Howdy, y'all. I think I'm Texan now. I stopped using my turn signal. I took it out. There's just a holster there.", "events": ["visit:hans"], "who": "HANS"},
-  {"sound": "hans_sex_life", "text": "I feel great. I'm ready to tell you about my sex life.", "events": ["visit:hans"], "who": "HANS"}
+  {"sound": "hans_sex_life", "text": "I feel great. I'm ready to tell you about my sex life.", "events": ["visit:hans"], "who": "HANS"},
+  {"sound": "tony_dmadness_flesh", "text": "Believe it or not, live in the flesh, that is D-Madness on the bass guitar, ladies and gentlemen.", "events": ["seen:dmadness"], "who": "TONY"},
+  {"sound": "tony_dmadness_real", "text": "And believe it or not, that is the real D-Madness, live in the flesh.", "events": ["seen:dmadness"], "who": "TONY"},
+  {"sound": "tony_dmadness_together", "text": "Real D-Madness, live in the flesh on the bass guitar, keeping the whole goddamn thing together.", "events": ["seen:dmadness"], "who": "TONY"},
+  {"sound": "tony_dmadness_leprechaun", "text": "And ladies and gentlemen, if it ain't the most beautiful leprechaun I've ever seen in my life, that's the great D-Madness on the bass guitar, everybody.", "events": ["seen:dmadness"], "who": "TONY"}
 ];

@@ -62,6 +62,7 @@ KTConfig.voices = {
     'shane:coming':      { label: 'Shane yells: he\'s coming to get you (Night 5)', cutsIn: true },
     'shane:looking':     { label: 'Shane looks for you in the booth', cutsIn: true },
     'shane:leave':       { label: 'Shane gives up and goes back to the bar', cutsIn: true },
+    'seen:dmadness':     { label: 'You spot D-Madness on a camera',    chance: 1 },
     'seen:shane':        { label: 'You spot Shane on a camera',        chance: 1 },
     'visit:jd':          { label: 'JD McCann reads you a poem',        chance: 1 },
     'visit:hans':        { label: 'Hans Kim drops by',                 chance: 1 },

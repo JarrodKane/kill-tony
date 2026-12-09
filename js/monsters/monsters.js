@@ -257,10 +257,17 @@
       });
       return best;
     },
+    // D-Madness isn't a monster, but he takes up a place on the cameras like one.
+    onCameras() { return [...this.list, KT.DMadness]; },
+    hasPlaceIn(room, newcomer) {
+      const { spots } = KTConfig.rooms[room];
+      const others = this.onCameras().filter(person => person !== newcomer && person.camSprite(room) && !spots[person.id]);
+      return !!spots[newcomer.id] || others.length < spots.default.x.length;
+    },
     // Sprites for one camera room, positioned using rooms.js spots.
     camSprites(room) {
       const { spots } = KTConfig.rooms[room];
-      const visible = this.list.map(monster => ({ monster, sprite: monster.camSprite(room) })).filter(({ sprite }) => sprite);
+      const visible = this.onCameras().map(monster => ({ monster, sprite: monster.camSprite(room) })).filter(({ sprite }) => sprite);
       const present = visible.map(({ monster }) => monster);
       return visible.map(({ monster, sprite }) => {
         const spot = spots[monster.id] || { ...spots.default, x: this.placeFor(monster, present, spots) };
