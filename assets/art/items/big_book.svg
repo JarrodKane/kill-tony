@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 110">
+  <!-- Big joke book -->
+  <path d="M8 30 L92 14 L112 34 L28 54 Z" fill="#efe6d0" stroke="#3a2a10" stroke-width="2"/>
+  <path d="M28 54 L112 34 L112 82 L28 104 Z" fill="#e8dcc0" stroke="#3a2a10" stroke-width="2"/>
+  <path d="M34 62 L108 44 M34 72 L108 54 M34 82 L108 64 M34 92 L108 74" stroke="#c9b98f" stroke-width="2"/>
+  <path d="M8 30 L28 54 L28 104 L8 80 Z" fill="#1d3f8a" stroke="#0b1a3d" stroke-width="2"/>
+  <path d="M8 30 L92 14 L92 18 L10 34 Z" fill="#2a56b3"/>
+  <path d="M6 28 L90 12 L112 32 L112 36 L28 56 L6 32 Z" fill="#2a56b3" stroke="#0b1a3d" stroke-width="2"/>
+  <text x="58" y="34" font-family="Impact, Arial Black" font-size="12" fill="#ffd84a" text-anchor="middle" transform="rotate(-11 58 30)">BIG BOOK OF JOKES</text>
+</svg>

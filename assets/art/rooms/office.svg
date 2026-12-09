@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="none">
+  <!-- The sound booth ("office"). Doorways at x70-390 and x1210-1530, y150-640 (filled by the game).
+       Window to the stage in the middle. Desk from y640. -->
+  <defs>
+    <pattern id="foam" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="80" height="80" fill="#1a1e26"/>
+      <path d="M0 0 L40 40 L0 80Z" fill="#232833"/><path d="M80 0 L40 40 L80 80Z" fill="#13161c"/>
+      <path d="M0 0 L40 40 L80 0Z" fill="#1f242e"/><path d="M0 80 L40 40 L80 80Z" fill="#101318"/>
+    </pattern>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2f27"/><stop offset=".08" stop-color="#2a221c"/><stop offset="1" stop-color="#0b0807"/></linearGradient>
+    <radialGradient id="lamp" cx=".5" cy=".85" r=".6"><stop offset="0" stop-color="#ffb35a" stop-opacity=".22"/><stop offset="1" stop-color="#ffb35a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+    <pattern id="faders" width="35" height="160" patternUnits="userSpaceOnUse">
+      <rect width="35" height="160" fill="#16181d"/>
+      <circle cx="17.5" cy="12" r="6" fill="#3a3f48"/><circle cx="17.5" cy="12" r="2" fill="#d8d8d8"/>
+      <circle cx="17.5" cy="30" r="6" fill="#3a3f48"/><circle cx="17.5" cy="30" r="2" fill="#e0b040"/>
+      <circle cx="17.5" cy="48" r="5" fill="#3a3f48"/><circle cx="17.5" cy="48" r="2" fill="#6ac"/>
+      <rect x="16" y="64" width="3" height="84" fill="#050607"/>
+      <rect x="9" y="96" width="17" height="10" rx="2" fill="#c8c8c8"/>
+      <rect x="9" y="100" width="17" height="2" fill="#555"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#foam)"/>
+  <!-- ceiling -->
+  <rect width="1600" height="80" fill="#0a0b0e"/>
+  <!-- doorway frames (openings drawn black; the game draws the corridor) -->
+  <rect x="50" y="130" width="360" height="520" fill="#2b2e34"/>
+  <rect x="62" y="142" width="336" height="508" fill="#1a1c20"/>
+  <rect x="70" y="150" width="320" height="490" fill="#030303"/>
+  <rect x="1190" y="130" width="360" height="520" fill="#2b2e34"/>
+  <rect x="1202" y="142" width="336" height="508" fill="#1a1c20"/>
+  <rect x="1210" y="150" width="320" height="490" fill="#030303"/>
+  <text x="230" y="124" font-family="Arial Black" font-size="16" fill="#8a8f98" text-anchor="middle">◀ HALLWAY</text>
+  <text x="1370" y="124" font-family="Arial Black" font-size="16" fill="#8a8f98" text-anchor="middle">STAIRS ▶</text>
+  <!-- ON AIR light -->
+  <rect x="716" y="88" width="168" height="34" rx="4" fill="#3a0608" stroke="#111" stroke-width="3"/>
+  <text x="800" y="113" font-family="Arial Black" font-size="22" fill="#ff3a3a" text-anchor="middle">ON AIR</text>
+  <rect x="716" y="88" width="168" height="34" rx="4" fill="#ff2020" opacity=".18"/>
+  <!-- window onto the stage: same scene as rooms/stage.svg, seen from the booth -->
+  <rect x="548" y="132" width="504" height="314" rx="6" fill="#2c3038"/>
+  <svg x="564" y="148" width="472" height="282" viewBox="170 10 1420 848" preserveAspectRatio="xMidYMid slice">
+<defs>
+    <linearGradient id="st_wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07060a"/><stop offset="1" stop-color="#150b0d"/></linearGradient>
+    <linearGradient id="st_curtain" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1228"/><stop offset="1" stop-color="#121a38"/></linearGradient>
+    <pattern id="st_folds" width="44" height="900" patternUnits="userSpaceOnUse">
+      <rect width="44" height="900" fill="url(#st_curtain)"/>
+      <rect x="0" width="10" height="900" fill="#050914" opacity=".75"/>
+      <rect x="22" width="8" height="900" fill="#26325c" opacity=".35"/>
+    </pattern>
+    <linearGradient id="st_metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5d636c"/><stop offset=".5" stop-color="#3b4048"/><stop offset="1" stop-color="#262a30"/></linearGradient>
+    <linearGradient id="st_floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a2716"/><stop offset="1" stop-color="#1e0e07"/></linearGradient>
+    <radialGradient id="st_glow"><stop offset="0" stop-color="#fff3c4" stop-opacity=".9"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="st_skirt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6e0f18"/><stop offset=".5" stop-color="#8e1420"/><stop offset="1" stop-color="#5a0c14"/></linearGradient>
+    <pattern id="st_pleat" width="22" height="200" patternUnits="userSpaceOnUse"><rect width="22" height="200" fill="url(#st_skirt)"/><rect width="5" height="200" fill="#3e070c" opacity=".6"/></pattern>
+    <filter id="st_blur"><feGaussianBlur stdDeviation="6"/></filter>
+    <clipPath id="st_curtainClip"><path d="M560 660 V390 A320 240 0 0 1 1200 390 V660 Z"/></clipPath>
+  </defs>
+  <rect width="1600" height="900" fill="url(#st_wall)"/>
+  <!-- side curtains / walls -->
+  <rect x="0" y="0" width="420" height="700" fill="#140507"/>
+  <g fill="#2a0a0e" opacity=".7"><rect x="40" width="18" height="700"/><rect x="120" width="14" height="700"/><rect x="210" width="18" height="700"/><rect x="300" width="12" height="700"/></g>
+  <rect x="1440" y="0" width="160" height="700" fill="#100406"/>
+  <!-- curtain inside arch -->
+  <rect x="540" y="120" width="680" height="560" fill="url(#st_folds)" clip-path="url(#st_curtainClip)"/>
+  <!-- stage floor -->
+  <path d="M0 720 L470 650 H1290 L1600 700 V900 H0 Z" fill="url(#st_floor)"/>
+  <g stroke="#2a130a" stroke-width="2" opacity=".8">
+    <path d="M520 650 L300 900 M640 650 L520 900 M760 650 L740 900 M880 650 L960 900 M1000 650 L1180 900 M1120 650 L1400 900 M1240 650 L1600 860"/>
+  </g>
+  <path d="M0 720 L470 650 H1290 L1600 700" stroke="#7a4a2a" stroke-width="4" fill="none"/>
+  <!-- arch -->
+  <path d="M470 660 V380 A410 310 0 0 1 1290 380 V660 H1200 V390 A320 240 0 0 0 560 390 V660 Z" fill="url(#st_metal)" stroke="#16181c" stroke-width="4"/>
+  <path d="M470 660 V380 A410 310 0 0 1 1290 380 V660" stroke="#6fd4ff" stroke-width="5" fill="none" opacity=".55" filter="url(#st_blur)"/>
+  <path d="M470 660 V380 A410 310 0 0 1 1290 380 V660" stroke="#9fe6ff" stroke-width="2" fill="none" opacity=".6"/>
+  <path d="M488 650 V382 A392 294 0 0 1 1272 382 V650" stroke="#8a9099" stroke-width="5" fill="none" stroke-dasharray="0 24" stroke-linecap="round"/>
+  <path d="M542 650 V388 A338 254 0 0 1 1218 388 V650" stroke="#8a9099" stroke-width="5" fill="none" stroke-dasharray="0 24" stroke-linecap="round"/>
+  <g stroke="#2a2e34" stroke-width="3"><path d="M470 520 H560 M1200 520 H1290 M500 250 L585 300 M1260 250 L1175 300 M880 70 V150"/></g>
+  <!-- round arch lights -->
+  <g>
+    <circle cx="527" cy="309" r="30" fill="url(#st_glow)"/><circle cx="600" cy="203" r="30" fill="url(#st_glow)"/><circle cx="726" cy="131" r="30" fill="url(#st_glow)"/>
+    <circle cx="880" cy="105" r="30" fill="url(#st_glow)"/><circle cx="1034" cy="131" r="30" fill="url(#st_glow)"/><circle cx="1160" cy="203" r="30" fill="url(#st_glow)"/><circle cx="1233" cy="309" r="30" fill="url(#st_glow)"/>
+    <circle cx="515" cy="470" r="30" fill="url(#st_glow)"/><circle cx="515" cy="590" r="30" fill="url(#st_glow)"/><circle cx="1245" cy="470" r="30" fill="url(#st_glow)"/><circle cx="1245" cy="590" r="30" fill="url(#st_glow)"/>
+  </g>
+  <g fill="#fff6d6" stroke="#4a4e55" stroke-width="4">
+    <circle cx="527" cy="309" r="13"/><circle cx="600" cy="203" r="13"/><circle cx="726" cy="131" r="13"/>
+    <circle cx="880" cy="105" r="13"/><circle cx="1034" cy="131" r="13"/><circle cx="1160" cy="203" r="13"/><circle cx="1233" cy="309" r="13"/>
+    <circle cx="515" cy="470" r="13"/><circle cx="515" cy="590" r="13"/><circle cx="1245" cy="470" r="13"/><circle cx="1245" cy="590" r="13"/>
+  </g>
+  <!-- ceiling spotlight fixture -->
+  <path d="M884 0 V18" stroke="#333" stroke-width="4"/>
+  <path d="M862 18 h44 l-6 46 h-32 z" fill="#2a2d33" stroke="#555" stroke-width="2"/>
+  <ellipse cx="884" cy="64" rx="17" ry="5" fill="#8a7a50"/>
+  <!-- drum riser + kit -->
+  <rect x="632" y="610" width="236" height="44" fill="#16100c" stroke="#2a1c12" stroke-width="2"/>
+  <g stroke="#bbb" stroke-width="3">
+    <path d="M650 510 L660 610 M840 500 L830 610 M700 560 L705 610 M790 560 L785 610"/>
+  </g>
+  <ellipse cx="650" cy="508" rx="44" ry="7" fill="#c9a23a" stroke="#7a5f1a" stroke-width="2"/>
+  <ellipse cx="842" cy="498" rx="40" ry="6" fill="#c9a23a" stroke="#7a5f1a" stroke-width="2"/>
+  <ellipse cx="864" cy="540" rx="24" ry="4" fill="#c9a23a" stroke="#7a5f1a" stroke-width="2"/>
+  <ellipse cx="704" cy="548" rx="28" ry="14" fill="#1b1b20" stroke="#ccc" stroke-width="3"/>
+  <ellipse cx="786" cy="548" rx="28" ry="14" fill="#1b1b20" stroke="#ccc" stroke-width="3"/>
+  <circle cx="745" cy="590" r="50" fill="#14141a" stroke="#ccc" stroke-width="4"/>
+  <circle cx="745" cy="590" r="40" fill="#c8102e"/>
+  <text x="745" y="604" font-family="Arial Black" font-size="34" fill="#fff" text-anchor="middle">K<tspan fill="#140205">/</tspan>T</text>
+  <rect x="808" y="584" width="40" height="24" rx="3" fill="#2a2a30" stroke="#999" stroke-width="2"/>
+  <!-- bar stool + guitar -->
+  <ellipse cx="1000" cy="560" rx="26" ry="7" fill="#1a1a1a" stroke="#444" stroke-width="2"/>
+  <path d="M986 562 L978 650 M1014 562 L1022 650 M1000 566 V650" stroke="#2a2a2a" stroke-width="4"/>
+  <path d="M1060 640 L1066 520" stroke="#3a2a1a" stroke-width="5"/>
+  <path d="M1048 640 q-20 -40 10 -60 q30 -20 30 20 q0 30 -20 44 z" fill="#c9883a" stroke="#4a2a10" stroke-width="2"/>
+  <!-- mic stand (centre) -->
+  <path d="M900 700 L900 520" stroke="#cfcfcf" stroke-width="5"/>
+  <path d="M900 524 L906 498" stroke="#cfcfcf" stroke-width="4"/>
+  <rect x="902" y="480" width="11" height="26" rx="4" fill="#d32027" transform="rotate(14 907 493)"/>
+  <ellipse cx="900" cy="702" rx="26" ry="6" fill="#222" stroke="#999" stroke-width="2"/>
+  <circle cx="900" cy="560" r="12" fill="#c8102e" stroke="#fff" stroke-width="2"/>
+  <path d="M900 700 q30 20 70 10 q40 -10 60 14" stroke="#111" stroke-width="3" fill="none"/>
+  <!-- bucket -->
+  <path d="M968 676 L974 712 Q986 716 998 712 L1004 676 Z" fill="#a9b0b8" stroke="#555" stroke-width="2"/>
+  <ellipse cx="986" cy="676" rx="18" ry="5" fill="#2a2d31" stroke="#bbb" stroke-width="2"/>
+  <!-- panel table (right) -->
+  <g fill="#0d0d10" stroke="#2a2a30" stroke-width="2">
+    <rect x="1150" y="520" width="44" height="70" rx="6"/><rect x="1260" y="532" width="44" height="70" rx="6"/>
+    <rect x="1370" y="546" width="44" height="70" rx="6"/><rect x="1480" y="560" width="44" height="70" rx="6"/>
+  </g>
+  <path d="M1080 586 L1600 648 V676 L1060 606 Z" fill="#a31a26" stroke="#4a0a10" stroke-width="2"/>
+  <path d="M1060 606 L1600 676 V860 L1060 712 Z" fill="url(#st_pleat)" stroke="#3a060b" stroke-width="2"/>
+  <g fill="#e8eef2" opacity=".85"><rect x="1150" y="588" width="10" height="20"/><rect x="1270" y="602" width="10" height="20"/><rect x="1400" y="618" width="10" height="20"/></g>
+  <g fill="#ddd"><rect x="1190" y="598" width="40" height="8" transform="rotate(7 1210 602)"/><rect x="1320" y="614" width="40" height="8" transform="rotate(7 1340 618)"/><rect x="1460" y="630" width="40" height="8" transform="rotate(7 1480 634)"/></g>
+  <path d="M1296 584 l8 26 h24 l8 -26 z" fill="#aab1b9" stroke="#555" stroke-width="2"/>
+  <g fill="#5a0d0d" opacity=".9"><circle cx="40" cy="704" r="5"/><circle cx="150" cy="690" r="5"/><circle cx="270" cy="680" r="5"/><circle cx="380" cy="672" r="5"/></g>
+    <!-- show lighting: red and blue washes, spotlight on the mic -->
+    <defs>
+      <linearGradient id="st_beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4" stop-opacity=".75"/><stop offset="1" stop-color="#fff3c4" stop-opacity=".16"/></linearGradient>
+      <linearGradient id="st_red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff2a3c" stop-opacity=".6"/><stop offset="1" stop-color="#ff2a3c" stop-opacity="0"/></linearGradient>
+      <linearGradient id="st_blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4aa8ff" stop-opacity=".6"/><stop offset="1" stop-color="#4aa8ff" stop-opacity="0"/></linearGradient>
+    </defs>
+    <path d="M270 10 L310 10 L760 660 L470 690 Z" fill="url(#st_red)"/>
+    <path d="M1450 10 L1490 10 L1290 690 L1010 660 Z" fill="url(#st_blue)"/>
+    <ellipse cx="900" cy="704" rx="190" ry="44" fill="#ffe2a0" opacity=".5"/>
+    <path d="M868 62 L900 62 L1070 704 L730 704 Z" fill="url(#st_beam)"/>
+    <!-- front rows, rim-lit by the stage -->
+    <g fill="#a8552c" stroke="#a8552c" stroke-width="5"><path d="M138 880 Q145 842 215 835 Q285 842 292 880 Z"/><path d="M193 822 h44 v35 h-44 Z"/><ellipse cx="215" cy="800" rx="36" ry="44"/><path d="M265 880 Q271 816 335 810 Q399 816 405 880 Z"/><path d="M315 798 h40 v32 h-40 Z"/><ellipse cx="335" cy="778" rx="33" ry="40"/><path d="M374 880 Q381 850 455 843 Q529 850 536 880 Z"/><path d="M432 829 h46 v37 h-46 Z"/><ellipse cx="455" cy="806" rx="38" ry="46"/><path d="M508 880 Q514 825 580 819 Q646 825 652 880 Z"/><path d="M560 806 h41 v33 h-41 Z"/><ellipse cx="580" cy="786" rx="34" ry="41"/><path d="M624 880 Q631 856 705 849 Q779 856 786 880 Z"/><path d="M682 835 h46 v37 h-46 Z"/><ellipse cx="705" cy="812" rx="38" ry="46"/><path d="M956 880 Q963 855 1035 848 Q1107 855 1114 880 Z"/><path d="M1012 834 h45 v36 h-45 Z"/><ellipse cx="1035" cy="812" rx="37" ry="45"/><path d="M1088 880 Q1094 829 1160 823 Q1226 829 1232 880 Z"/><path d="M1140 810 h41 v33 h-41 Z"/><ellipse cx="1160" cy="790" rx="34" ry="41"/><path d="M1204 880 Q1211 854 1285 847 Q1359 854 1366 880 Z"/><path d="M1262 833 h46 v37 h-46 Z"/><ellipse cx="1285" cy="810" rx="38" ry="46"/><path d="M1336 880 Q1343 826 1410 820 Q1477 826 1484 880 Z"/><path d="M1389 807 h42 v34 h-42 Z"/><ellipse cx="1410" cy="786" rx="34" ry="42"/><path d="M1451 880 Q1458 849 1530 842 Q1602 849 1609 880 Z"/><path d="M1508 828 h45 v36 h-45 Z"/><ellipse cx="1530" cy="806" rx="37" ry="45"/></g>
+    <g fill="#050306" transform="translate(0 2)"><path d="M138 880 Q145 842 215 835 Q285 842 292 880 Z"/><path d="M193 822 h44 v35 h-44 Z"/><ellipse cx="215" cy="800" rx="36" ry="44"/><path d="M265 880 Q271 816 335 810 Q399 816 405 880 Z"/><path d="M315 798 h40 v32 h-40 Z"/><ellipse cx="335" cy="778" rx="33" ry="40"/><path d="M374 880 Q381 850 455 843 Q529 850 536 880 Z"/><path d="M432 829 h46 v37 h-46 Z"/><ellipse cx="455" cy="806" rx="38" ry="46"/><path d="M508 880 Q514 825 580 819 Q646 825 652 880 Z"/><path d="M560 806 h41 v33 h-41 Z"/><ellipse cx="580" cy="786" rx="34" ry="41"/><path d="M624 880 Q631 856 705 849 Q779 856 786 880 Z"/><path d="M682 835 h46 v37 h-46 Z"/><ellipse cx="705" cy="812" rx="38" ry="46"/><path d="M956 880 Q963 855 1035 848 Q1107 855 1114 880 Z"/><path d="M1012 834 h45 v36 h-45 Z"/><ellipse cx="1035" cy="812" rx="37" ry="45"/><path d="M1088 880 Q1094 829 1160 823 Q1226 829 1232 880 Z"/><path d="M1140 810 h41 v33 h-41 Z"/><ellipse cx="1160" cy="790" rx="34" ry="41"/><path d="M1204 880 Q1211 854 1285 847 Q1359 854 1366 880 Z"/><path d="M1262 833 h46 v37 h-46 Z"/><ellipse cx="1285" cy="810" rx="38" ry="46"/><path d="M1336 880 Q1343 826 1410 820 Q1477 826 1484 880 Z"/><path d="M1389 807 h42 v34 h-42 Z"/><ellipse cx="1410" cy="786" rx="34" ry="42"/><path d="M1451 880 Q1458 849 1530 842 Q1602 849 1609 880 Z"/><path d="M1508 828 h45 v36 h-45 Z"/><ellipse cx="1530" cy="806" rx="37" ry="45"/></g>
+  </svg>
+  <path d="M580 160 L700 160 L620 420 L580 420 Z" fill="#fff" opacity=".04"/>
+  <path d="M900 160 L960 160 L880 420 L840 420 Z" fill="#fff" opacity=".03"/>
+  <!-- rack shelf under the window -->
+  <rect x="560" y="458" width="480" height="40" fill="#141519" stroke="#25272d" stroke-width="2"/>
+  <g fill="#3c3"><circle cx="590" cy="478" r="3"/><circle cx="604" cy="478" r="3"/></g>
+  <g fill="#c33"><circle cx="618" cy="478" r="3"/></g>
+  <rect x="660" y="468" width="200" height="20" fill="#0c0d10"/>
+  <text x="760" y="483" font-family="Courier New" font-size="14" fill="#3f9" text-anchor="middle">STREAM ● LIVE</text>
+  <rect x="880" y="468" width="140" height="20" fill="#0c0d10"/>
+  <g fill="#3f9"><rect x="888" y="474" width="8" height="8"/><rect x="900" y="474" width="8" height="8"/><rect x="912" y="474" width="8" height="8"/></g>
+  <g fill="#fc3"><rect x="924" y="474" width="8" height="8"/></g>
+  <!-- (posters on the wall are separate images: poster_dxd, poster_eva) -->
+  <!-- desk -->
+  <path d="M0 640 H1600 V900 H0 Z" fill="url(#desk)"/>
+  <rect x="0" y="636" width="1600" height="10" fill="#4a3c30"/>
+  <!-- mixing console -->
+  <path d="M420 690 L1180 690 L1200 880 L400 880 Z" fill="#101215" stroke="#2c3038" stroke-width="3"/>
+  <rect x="440" y="704" width="720" height="160" fill="url(#faders)"/>
+  <g>
+    <rect x="440" y="694" width="720" height="8" fill="#050607"/>
+    <g fill="#3c3"><rect x="452" y="696" width="10" height="4"/><rect x="522" y="696" width="10" height="4"/><rect x="592" y="696" width="10" height="4"/><rect x="662" y="696" width="10" height="4"/><rect x="732" y="696" width="10" height="4"/><rect x="802" y="696" width="10" height="4"/><rect x="872" y="696" width="10" height="4"/><rect x="942" y="696" width="10" height="4"/></g>
+    <g fill="#fc3"><rect x="466" y="696" width="10" height="4"/><rect x="606" y="696" width="10" height="4"/><rect x="886" y="696" width="10" height="4"/></g>
+    <g fill="#f33"><rect x="620" y="696" width="10" height="4"/></g>
+  </g>
+  <!-- camera monitor (click target) -->
+  <rect x="694" y="520" width="212" height="146" rx="10" fill="#202227" stroke="#3a3d44" stroke-width="4"/>
+  <rect x="708" y="532" width="184" height="108" fill="#0b1a12"/>
+  <g stroke="#173" stroke-width="1" opacity=".6"><path d="M708 540 H892 M708 552 H892 M708 564 H892 M708 576 H892 M708 588 H892 M708 600 H892 M708 612 H892 M708 624 H892"/></g>
+  <text x="800" y="592" font-family="Courier New" font-weight="bold" font-size="22" fill="#4f8" text-anchor="middle">▲ CAMS</text>
+  <circle cx="880" cy="652" r="4" fill="#3f9"/>
+  <rect x="780" y="666" width="40" height="20" fill="#202227"/>
+  <!-- right monitor speaker -->
+  <rect x="1078" y="520" width="110" height="128" rx="8" fill="#141519" stroke="#2a2c31" stroke-width="2"/>
+  <circle cx="1133" cy="556" r="18" fill="#08090b" stroke="#333" stroke-width="3"/>
+  <circle cx="1133" cy="610" r="28" fill="#08090b" stroke="#333" stroke-width="4"/>
+  <circle cx="1133" cy="610" r="8" fill="#222"/>
+  <!-- mug + energy can on desk -->
+  <path d="M1400 760 h40 v50 q-20 8 -40 0 z" fill="#c8102e"/>
+  <path d="M1440 772 q16 0 16 14 q0 14 -16 14" stroke="#c8102e" stroke-width="6" fill="none"/>
+  <text x="1420" y="792" font-family="Arial Black" font-size="12" fill="#fff" text-anchor="middle">KT</text>
+  <rect x="1500" y="748" width="34" height="62" rx="5" fill="#2a5bb8" stroke="#c9d6ee" stroke-width="2"/>
+  <rect x="1500" y="748" width="34" height="8" rx="3" fill="#c9ced6"/>
+  <!-- cables -->
+  <path d="M640 640 Q620 680 560 690 M960 640 Q1000 690 1100 700" stroke="#08090b" stroke-width="5" fill="none"/>
+  <!-- warm desk-lamp glow + vignette -->
+  <rect width="1600" height="900" fill="url(#lamp)"/>
+  <rect width="1600" height="900" fill="url(#vig)"/>
+</svg>

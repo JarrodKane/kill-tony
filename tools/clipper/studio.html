@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Clip Studio · Kill Tony Nights</title>
+<style>
+  :root {
+    --bg: #15131a; --panel: #1f1c26; --well: #120f17; --line: #2f2b3a; --text: #ece8f4; --dim: #a39db3;
+    --accent: #ff3b3b; --selected: #ffd23a; --saved: #2f7d4a; --saved-text: #9ff0b6; --missing: #ff9c8a;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; font: 14px/1.45 system-ui, sans-serif; background: var(--bg); color: var(--text); height: 100vh; display: grid; grid-template: 48px 1fr / 250px 1fr 400px; }
+  header { grid-column: 1 / -1; display: flex; align-items: center; gap: 18px; padding: 0 16px; background: #0d0b10; border-bottom: 1px solid var(--line); }
+  h1 { font: 900 18px 'Arial Black', sans-serif; margin: 0; }
+  h1 span { color: var(--accent); }
+  h2 { font-size: 13px; color: var(--dim); margin: 16px 0 8px; }
+  aside, main, section { overflow: auto; padding: 12px; }
+  aside { border-right: 1px solid var(--line); }
+  main { padding: 0 18px 60vh; }
+  section { border-left: 1px solid var(--line); background: var(--panel); }
+  button { font: inherit; cursor: pointer; border: 1px solid var(--line); background: #2a2633; color: var(--text); border-radius: 6px; padding: 5px 10px; white-space: nowrap; }
+  button:hover { border-color: #6a6280; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
+  button.danger { color: #ff9a9a; }
+  button:disabled { opacity: .4; cursor: default; }
+  input[type=text], input[type=number], textarea { font: inherit; background: var(--well); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; width: 100%; }
+  textarea { min-height: 84px; resize: vertical; }
+  .dim { color: var(--dim); font-size: 12.5px; }
+  .row { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+  .grow { flex: 1; }
+
+  .key { display: flex; gap: 14px; font-size: 13px; color: var(--dim); }
+  .key i { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; margin-right: 5px; }
+
+  .video { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 6px; cursor: pointer; background: var(--panel); font-size: 13px; }
+  .video.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+
+  .player { position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 12px 0 8px; }
+  video { width: 100%; max-height: 26vh; background: #000; border-radius: 8px; }
+  #target { background: #3b331d; color: #ffe08a; border-radius: 8px; padding: 8px 12px; margin-bottom: 8px; display: flex; gap: 10px; align-items: center; }
+  .marks { margin: 6px 0 0; }
+  kbd { font: 11px ui-monospace, monospace; border: 1px solid #6a6280; border-radius: 4px; padding: 0 4px; margin-left: 4px; opacity: .8; }
+  .word.playing { box-shadow: 0 2px 0 var(--accent); }
+  .gap { font-size: 12px; padding: 2px 8px; margin: 0 5px; border-radius: 12px; color: var(--dim); background: none; line-height: 1.3; }
+  .gap.saved { background: #1d4a2e; color: #d8ffe3; }
+  .gap.selected { background: var(--selected); color: #111; }
+  .video em { color: var(--selected); font-style: normal; }
+  #outdated { background: var(--selected); color: #1a1500; border-radius: 6px; padding: 4px 10px; font-weight: 700; }
+  .transcript { margin-top: 10px; user-select: none; font-size: 16px; line-height: 2; }
+  .transcript p { margin: 0 0 6px; position: relative; }
+  .time { color: var(--dim); font: 11px ui-monospace, monospace; margin-right: 6px; cursor: pointer; }
+  .word { padding: 3px 2px; border-radius: 3px; cursor: text; }
+  .word:hover { background: #3a3448; }
+  .word.saved { background: #1d4a2e; color: #d8ffe3; border-radius: 0; cursor: pointer; }
+  .word.saved:hover { background: var(--saved); }
+  .word.selected, .word.selected:hover { background: var(--selected); color: #111; border-radius: 0; cursor: text; }
+  .label { font-size: 11.5px; background: var(--saved); color: #fff; border: 0; border-radius: 5px 0 0 5px; padding: 3px 7px; margin-left: 4px; }
+  .handle { position: absolute; margin: 4px 0 0 -10px; width: 12px; height: 25px; background: var(--accent); border-radius: 4px; cursor: ew-resize; box-shadow: 0 0 0 2px #15131a; }
+  .word + .handle { margin-left: -3px; }
+  .handle:has(+ .word.selected) { margin-left: -10px; }
+  .empty { color: var(--dim); padding: 40px 10px; text-align: center; }
+
+  .tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+  .tabs button { padding: 6px 9px; font-size: 13px; }
+  .tabs button.on { background: #4a4360; border-color: #8a80a8; font-weight: 700; }
+  .moment { border: 1px solid var(--line); border-left: 5px solid var(--saved); border-radius: 8px; padding: 8px 10px; margin-bottom: 7px; background: #191620; }
+  .moment.missing { border-left-color: var(--accent); }
+  .moment .top { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+  .status { font-size: 12px; color: var(--saved-text); white-space: nowrap; }
+  .missing .status { color: var(--missing); font-weight: 700; }
+  .clip { display: flex; gap: 6px; align-items: flex-start; border-top: 1px solid var(--line); margin-top: 7px; padding-top: 7px; font-size: 13px; }
+  .clip .words { flex: 1; }
+  .clip button { padding: 2px 8px; font-size: 12px; }
+
+  .mode { border-radius: 8px; padding: 9px 12px; margin-bottom: 10px; font-weight: 700; background: var(--selected); color: #1a1500; display: flex; justify-content: space-between; align-items: center; }
+  .mode.editing { background: var(--saved); color: #fff; }
+  .picks { max-height: 34vh; overflow: auto; border: 1px solid var(--line); border-radius: 6px; padding: 6px; background: var(--well); }
+  .picks label { display: flex; gap: 7px; align-items: center; font-size: 13px; cursor: pointer; padding: 3px 4px; border-radius: 4px; }
+  .picks label:hover { background: #221e2a; }
+  .picks label.on { background: #3b331d; color: #ffe08a; }
+  .picks span { flex: 1; }
+  .picks h2 { margin: 8px 4px 2px; }
+  .message { padding: 8px 10px; border-radius: 6px; margin: 8px 0; font-size: 13px; background: #1d3b26; color: #b5f0c3; }
+  .message.error { background: #4a1c22; color: #ffc0c0; }
+  .nudge button { padding: 4px 7px; font-size: 12px; }
+  details { margin: 10px 0; }
+  summary { cursor: pointer; color: var(--dim); margin-bottom: 8px; }
+  .field { width: 62px; flex: none; color: var(--dim); font-size: 12.5px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>CLIP <span>STUDIO</span></h1>
+  <div class="key">
+    <span><i style="background:var(--selected)"></i>Selected now</span>
+    <span><i style="background:var(--saved)"></i>Already a clip (click it to edit)</span>
+    <span>New clip: drag across plain words, or use the buttons under the video</span>
+  </div>
+  <span id="outdated" hidden>Clip Studio was updated. Double-click "Clip Studio" in the game folder to reopen it.</span>
+</header>
+
+<aside>
+  <div class="row"><input type="text" id="url" placeholder="YouTube link"><button id="download">Get</button></div>
+  <div class="dim" id="downloadState"></div>
+  <input type="text" id="search" placeholder="Search words in every video" style="margin-top:14px">
+  <div id="results"></div>
+  <div class="row" style="margin-top:14px"><b class="grow">Videos</b><button id="refresh">Refresh</button></div>
+  <div id="videos"></div>
+</aside>
+
+<main>
+  <div class="player">
+    <div id="target" hidden><span class="grow"></span><button id="dropTarget">Cancel</button></div>
+    <div id="videoBar" hidden>
+      <div class="row"><b class="grow" id="videoTitle"></b><button class="danger" id="deleteVideo">Delete video</button></div>
+      <video id="player" controls preload="auto"></video>
+      <div class="row marks"><span class="dim grow">No words? Click a ♪ gap below, or play the video and press:</span><button id="markStart">Clip starts here<kbd>S</kbd></button><button id="markEnd">Clip ends here<kbd>E</kbd></button></div>
+    </div>
+  </div>
+  <div id="notice" class="empty"></div>
+  <div class="transcript" id="transcript"></div>
+</main>
+
+<section>
+  <div id="board">
+    <div id="boardMessage"></div>
+    <div class="tabs" id="filters"></div>
+    <div id="moments"></div>
+  </div>
+
+  <div id="editor" hidden>
+    <div class="mode" id="mode"><span></span><button id="close">Close</button></div>
+    <div id="message"></div>
+    <div class="row"><button id="preview">▶ Play<kbd>Space</kbd></button><span id="length" class="dim grow"></span></div>
+    <p class="dim" id="editHelp"></p>
+    <h2>Subtitle (sound effects don't show one)</h2>
+    <textarea id="text"></textarea>
+    <div class="row" style="margin-top:8px"><span class="field">Who says it</span><input type="text" id="who" placeholder="e.g. TONY"></div>
+    <h2>Plays in the game when...</h2>
+    <div class="picks" id="picks"></div>
+    <details>
+      <summary>Fine-tune timing, volume and file name</summary>
+      <div class="row"><span class="field">Start</span><input type="number" id="start" step="0.05"><span class="nudge row" style="margin:0"><button data-nudge="start:-0.1">-.1</button><button data-nudge="start:0.1">+.1</button></span></div>
+      <div class="row"><span class="field">End</span><input type="number" id="end" step="0.05"><span class="nudge row" style="margin:0"><button data-nudge="end:-0.1">-.1</button><button data-nudge="end:0.1">+.1</button></span></div>
+      <div class="row"><span class="field">Volume</span><input type="number" id="gain" step="1"><span class="dim" style="flex:none">+3 louder, -3 quieter</span></div>
+      <div class="row"><span class="field">File name</span><input type="text" id="slot"></div>
+    </details>
+    <div class="row"><button class="primary grow" id="save"></button><button class="danger" id="deleteClip">Delete</button></div>
+  </div>
+</section>
+
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const LONGEST_CLIP = 30;
+const SHORTEST_GAP = 1.2;   // seconds without words that get a ♪ button
+const MOST_RESULTS = 40;
+const MARKED_SECONDS = 2;   // length of a marked clip until its other end is marked
+const PEOPLE = {
+  pat: 'Pat', dedrick: 'Dedrick', frankie: 'Frankie', william: 'William', donnell: 'Donnell', tony: 'Tony', rogan: 'Joe Rogan',
+  fiona: 'Fiona', timmy: 'Timmy', jd: 'JD McCann', hans: 'Hans Kim', ari: 'Ari Matti', heidi: 'Heidi',
+  redban: 'Redban', adam: 'Adam Ray', nicole: 'Nicole',
+};
+const FILLER = new Set(('a an the and or but so to of in on at for is are was were be it its i im you your youre he she they we me my ' +
+  'this that these those just like um uh yeah okay oh what do did have has not no with as if then there all can will').split(' '));
+const FILTERS = { missing: 'Needs audio', filled: 'Has audio', unused: 'Unused clips' };
+
+let studio = { videos: [], clips: [], events: [] };
+let video = null;        // the open video
+let words = [];          // its transcript
+let gaps = [];           // the stretches between words: laughs, music, noises
+let selection = null;    // { first, last } word numbers
+let editing = null;      // the saved clip being changed, or null for a new one
+let target = null;       // the game moment the next new clip is for
+let filter = 'missing';
+let isChanged = false;
+let lastWho = '';
+let clipAudio = null, previewTimer = null;
+
+// ------------------------------------------------ helpers
+function element(tag, { className = '', text = '', onClick, ...rest } = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), { className, textContent: text, ...rest });
+  if (onClick) node.onclick = onClick;
+  node.append(...children);
+  return node;
+}
+async function call(path, body) {
+  const options = body && { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) };
+  return (await fetch(path, options)).json();
+}
+const clock = seconds => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
+const clipsFor = momentId => studio.clips.filter(clip => (clip.events || []).includes(momentId));
+const momentNamed = id => studio.events.find(moment => moment.id === id);
+const personIn = momentId => momentId.split(':').find(part => PEOPLE[part]);
+const isSound = momentId => momentId.startsWith('sound:');
+const isWorking = job => job && !job.startsWith('failed');
+const letters = text => text.toLowerCase().replace(/[^a-z0-9 ]/g, '');
+const videoOf = clip => studio.videos.find(({ key }) => key === clip.video);
+const quote = clip => (clip.text ? `"${clip.text}"` : `(${clip.slot.replace(/_/g, ' ')}, no words)`);
+
+function showMessage(box, text, isError) {
+  box.replaceChildren(...(text ? [element('div', { className: `message${isError ? ' error' : ''}`, text })] : []));
+}
+const okToLeave = () => !isChanged || confirm('You have changes you haven\'t saved. Throw them away?');
+
+// ------------------------------------------------ loading
+async function load() {
+  studio = await call('/api/state');
+  $('outdated').hidden = studio.outdated === false;
+  renderVideos();
+  renderBoard();
+  renderDownload();
+  if (video) await refreshVideo();
+  clearTimeout(load.timer);
+  if (isWorking(studio.download) || studio.videos.some(({ job }) => isWorking(job))) load.timer = setTimeout(load, 2500);
+}
+async function refreshVideo() {
+  const wasTranscribed = video.transcribed;
+  video = studio.videos.find(({ key }) => key === video.key) || null;
+  if (!video || video.transcribed !== wasTranscribed) await showVideo();
+  else if (video.transcribed) paintWords();
+  else renderNotice();
+}
+function renderDownload() {
+  $('downloadState').textContent = studio.download || 'Or drop .mp4 files into reference/video/ and press Refresh.';
+}
+
+// ------------------------------------------------ videos
+function isLikely(item) {
+  const person = target && personIn(target);
+  if (!person) return false;
+  const surname = PEOPLE[person].split(' ').pop();
+  return new RegExp(`\\b${surname}\\b`, 'i').test(item.title) ||
+    studio.clips.some(clip => clip.video === item.key && (clip.who || '').toLowerCase() === person);
+}
+function renderVideos() {
+  const likelyFirst = [...studio.videos].sort((a, b) => isLikely(b) - isLikely(a));
+  $('videos').replaceChildren(...likelyFirst.map(item => {
+    const state = item.transcribed ? `${item.clips} clip${item.clips === 1 ? '' : 's'}` : item.job || 'not transcribed yet';
+    return element('div', { className: `video${video && video.key === item.key ? ' on' : ''}`, onClick: () => pickVideo(item) },
+      ...(isLikely(item) ? [element('em', { text: `★ ${PEOPLE[personIn(target)]} is in this one` })] : []),
+      element('b', { text: item.title, style: 'display:block' }), element('div', { className: 'dim', text: state }));
+  }));
+}
+async function pickVideo(item) {
+  if (!okToLeave()) return;
+  closeEditor();
+  await openVideo(item);
+}
+async function openVideo(item) {
+  video = item;
+  lastWho = '';
+  renderVideos();
+  await showVideo();
+}
+async function showVideo() {
+  words = [];
+  gaps = [];
+  $('transcript').replaceChildren();
+  $('videoBar').hidden = !video;
+  renderNotice();
+  if (!video) return;
+  $('videoTitle').textContent = video.title;
+  $('player').src = `/media/${encodeURIComponent(video.key)}`;
+  if (video.transcribed) await showTranscript(video.key);
+}
+function renderNotice() {
+  const notice = $('notice');
+  notice.hidden = !!(video && video.transcribed);
+  if (!video) notice.textContent = 'Pick a video on the left, or press Edit on a clip on the right.';
+  else if (isWorking(video.job)) notice.textContent = `Whisper is ${video.job}`;
+  else {
+    notice.replaceChildren(element('p', { text: video.job || 'This video has no transcript yet.' }),
+      element('button', { className: 'primary', text: 'Transcribe with Whisper', onClick: transcribe }));
+  }
+}
+async function transcribe() {
+  await call('/api/transcribe', { video: video.key });
+  load();
+}
+const transcripts = {};
+function transcriptOf(key) {
+  transcripts[key] = transcripts[key] || call(`/api/transcript?video=${encodeURIComponent(key)}`);
+  return transcripts[key];
+}
+async function showTranscript(key) {
+  const { segments } = await transcriptOf(key);
+  if (!video || video.key !== key) return;
+  $('transcript').replaceChildren(...segments.map(drawSegment));
+  paintWords();
+}
+function drawSegment(segment) {
+  const line = element('p', {}, element('span', { className: 'time', text: clock(segment.start), title: 'Play from here', onClick: () => playFrom(segment.start) }));
+  segment.words.forEach(({ w, s, e }) => {
+    const gapStart = words.length ? words[words.length - 1].end : 0;
+    if (s - gapStart >= SHORTEST_GAP) line.append(drawGap(gapStart, s));
+    const node = element('span', { className: 'word', text: `${w} ` });
+    node.dataset.number = words.length;
+    words.push({ text: w, start: s, end: e, node });
+    line.append(node);
+  });
+  return line;
+}
+function drawGap(start, end) {
+  const gap = { start, end: Math.min(end, start + LONGEST_CLIP) };
+  gap.node = element('button', { className: 'gap', text: `♪ ${(end - start).toFixed(1)}s`, title: 'No words here: a laugh, music or a noise. Click to hear it and make it a clip.', onClick: () => clickGap(gap) });
+  gaps.push(gap);
+  return gap.node;
+}
+function clickGap(gap) {
+  if (gap.clip && !(editing && editing.slot === gap.clip.slot)) {
+    editClip(gap.clip);
+    return;
+  }
+  if (!gap.clip && !startNewClip()) return;
+  if (!gap.clip) setTimes(gap);
+  preview();
+}
+function playFrom(seconds) {
+  clearInterval(previewTimer);
+  $('player').currentTime = seconds;
+  $('player').play();
+}
+
+// ------------------------------------------------ searching every video
+async function search() {
+  const wanted = letters($('search').value).trim();
+  if (wanted.length < 3) {
+    $('results').replaceChildren();
+    return;
+  }
+  const searchable = studio.videos.filter(({ transcribed }) => transcribed);
+  const all = await Promise.all(searchable.map(({ key }) => transcriptOf(key)));
+  if (wanted !== letters($('search').value).trim()) return;
+  const hits = searchable.flatMap((item, number) => linesWith(wanted, all[number].segments).map(line => ({ item, line })));
+  const summary = hits.length > MOST_RESULTS ? `First ${MOST_RESULTS} of ${hits.length} lines` : `${hits.length} line${hits.length === 1 ? '' : 's'} found`;
+  $('results').replaceChildren(element('div', { className: 'dim', text: summary, style: 'margin:6px 0' }), ...hits.slice(0, MOST_RESULTS).map(drawHit));
+}
+// A phrase can run over into the next line.
+function linesWith(wanted, lines) {
+  return lines.filter(({ text }, number) => {
+    const own = letters(text), following = lines[number + 1] ? letters(lines[number + 1].text) : '';
+    const found = `${own} ${following}`.indexOf(wanted);
+    return found >= 0 && found < own.length;
+  });
+}
+function drawHit({ item, line }) {
+  return element('div', { className: 'video', onClick: () => openAt(item, line.start) },
+    element('div', { text: line.text }), element('div', { className: 'dim', text: `${clock(line.start)} · ${item.title}` }));
+}
+async function openAt(item, seconds) {
+  if (!okToLeave()) return;
+  closeEditor();
+  if (!video || video.key !== item.key) await openVideo(item);
+  const word = words.find(({ end }) => end > seconds);
+  if (word) word.node.scrollIntoView({ block: 'center' });
+  playFrom(seconds);
+}
+
+// ------------------------------------------------ painting the transcript
+const middle = ({ start, end }) => (start + end) / 2;
+const isAround = (span, seconds) => seconds >= span.start && seconds <= span.end;
+const sharesGap = (gap, clip) => isAround(clip, middle(gap)) || isAround(gap, middle(clip));
+function wordsIn(clip) {
+  const numbers = words.flatMap((word, number) => (isAround(clip, middle(word)) ? [number] : []));
+  return numbers.length ? { first: numbers[0], last: numbers[numbers.length - 1] } : null;
+}
+function paintWords() {
+  document.querySelectorAll('.label, .handle').forEach(node => node.remove());
+  const clips = studio.clips.filter(clip => video && clip.video === video.key);
+  words.forEach((word, number) => {
+    word.clip = clips.find(clip => isAround(clip, middle(word)));
+    word.node.classList.toggle('saved', !!word.clip);
+    word.node.classList.toggle('selected', !!selection && number >= selection.first && number <= selection.last);
+  });
+  const current = $('editor').hidden ? null : times();
+  gaps.forEach(gap => {
+    gap.clip = clips.find(clip => sharesGap(gap, clip));
+    gap.node.classList.toggle('saved', !!gap.clip);
+    gap.node.classList.toggle('selected', !!current && sharesGap(gap, current));
+  });
+  clips.forEach(labelClip);
+  if (selection) addHandles();
+}
+function labelClip(clip) {
+  const span = wordsIn(clip);
+  if (!span || (editing && editing.slot === clip.slot)) return;
+  const moments = (clip.events || []).map(id => (momentNamed(id) || { label: id }).label).join(', ');
+  words[span.first].node.before(element('button', { className: 'label', text: `✎ ${moments || 'not used in game'}`, title: 'Edit this clip', onClick: () => editClip(clip) }));
+}
+function addHandles() {
+  const handle = edge => {
+    const node = element('span', { className: 'handle', title: 'Drag to make the clip longer or shorter' });
+    node.dataset.edge = edge;
+    return node;
+  };
+  words[selection.first].node.before(handle('first'));
+  words[selection.last].node.after(handle('last'));
+}
+
+function showPlayingWord() {
+  const now = $('player').currentTime;
+  words.forEach(({ start, end, node }) => node.classList.toggle('playing', now >= start && now < end));
+}
+
+// ------------------------------------------------ selecting words
+// drag: { anchor } while making a new selection, { edge } while pulling a handle.
+let drag = null;
+$('transcript').addEventListener('mousedown', event => {
+  const { edge } = event.target.dataset;
+  const node = event.target.closest('.word');
+  if (edge) drag = { edge };
+  else if (node) drag = { anchor: Number(node.dataset.number), isClick: true };
+  else return;
+  event.preventDefault();
+});
+$('transcript').addEventListener('mouseover', event => {
+  const node = drag && event.target.closest('.word');
+  if (!node) return;
+  const number = Number(node.dataset.number);
+  if (drag.edge) pullHandle(number);
+  else if (number !== drag.anchor || !drag.isClick) dragNewSelection(number);
+});
+window.addEventListener('mouseup', () => {
+  const finished = drag;
+  drag = null;
+  if (finished && finished.isClick) clickWord(finished.anchor);
+  else if (finished) {
+    suggestDetails();
+    preview();
+  }
+});
+
+function pullHandle(number) {
+  const { first, last } = selection;
+  selectWords(drag.edge === 'first' ? { first: Math.min(number, last), last } : { first, last: Math.max(number, first) });
+}
+function dragNewSelection(number) {
+  if (drag.isClick && !startNewClip()) {
+    drag = null;
+    return;
+  }
+  drag.isClick = false;
+  selectWords({ first: Math.min(drag.anchor, number), last: Math.max(drag.anchor, number) });
+}
+function clickWord(number) {
+  const isSelected = selection && number >= selection.first && number <= selection.last;
+  if (isSelected) playFrom(words[number].start);
+  else if (words[number].clip) editClip(words[number].clip);
+  else if (startNewClip()) {
+    selectWords({ first: number, last: number });
+    suggestDetails();
+    preview();
+  }
+}
+
+// A little air around the words, without catching the ones next to them.
+function trimAround({ first, last }) {
+  const before = first > 0 ? words[first - 1].end : 0;
+  const after = last + 1 < words.length ? words[last + 1].start : words[last].end + 5;
+  const opens = words[first].start, closes = words[last].end;
+  return {
+    start: Math.max(opens - .25, before < opens ? before + .03 : opens - .05, 0),
+    end: Math.min(closes + .6, Math.max(after - .05, closes + .2)),
+  };
+}
+function markEdge(edge) {
+  if ($('editor').hidden) startNewClip();
+  const now = $('player').currentTime;
+  const marked = { ...times(), [edge]: now };
+  if (marked.end <= marked.start) Object.assign(marked, edge === 'start' ? { end: now + MARKED_SECONDS } : { start: Math.max(0, now - MARKED_SECONDS) });
+  setTimes(marked);
+  if (edge === 'end') preview();
+}
+const times = () => ({ start: Number($('start').value), end: Number($('end').value) });
+function setTimes({ start, end }) {
+  $('start').value = start.toFixed(2);
+  $('end').value = end.toFixed(2);
+  selection = wordsIn({ start, end });
+  isChanged = true;
+  if (!editing) $('text').value = selection ? textOf(selection) : '';
+  suggestDetails();
+  paintWords();
+  showLength();
+}
+const textOf = ({ first, last }) => words.slice(first, last + 1).map(({ text }) => text).join(' ');
+function selectWords(span) {
+  selection = span;
+  isChanged = true;
+  const { start, end } = trimAround(span);
+  $('start').value = start.toFixed(2);
+  $('end').value = end.toFixed(2);
+  $('text').value = textOf(span);
+  paintWords();
+  showLength();
+}
+
+// ------------------------------------------------ editor
+function openEditor(clip) {
+  editing = clip;
+  $('board').hidden = true;
+  $('editor').hidden = false;
+  $('mode').className = `mode${clip ? ' editing' : ''}`;
+  $('mode').firstElementChild.textContent = clip ? 'Editing a saved clip' : 'New clip';
+  $('save').textContent = clip ? 'Save changes (Enter)' : 'Save new clip (Enter)';
+  $('deleteClip').hidden = !clip;
+  showMessage($('message'), '');
+}
+function fillEditor({ start = '', end = '', text = '', who = '', gain = 0, slot = '', events = [] }) {
+  Object.entries({ start, end, text, who, gain, slot }).forEach(([id, value]) => { $(id).value = value; });
+  renderPicks(events);
+  showLength();
+}
+function startNewClip() {
+  if (editing || $('editor').hidden) {
+    if (!okToLeave()) return false;
+    openEditor(null);
+    fillEditor({ events: target ? [target] : [] });
+    setEditable(true);
+  }
+  return true;
+}
+async function editClip(clip) {
+  if (!okToLeave()) return;
+  isChanged = false;
+  selection = null;
+  const source = videoOf(clip);
+  openEditor(clip);
+  fillEditor(clip);
+  setEditable(!!source);
+  if (source && (!video || video.key !== source.key)) await openVideo(source);
+  if (source) selection = wordsIn(clip);
+  paintWords();
+  if (selection) words[selection.first].node.scrollIntoView({ block: 'center' });
+}
+// Without its video a clip can't be cut again, only its words and moments can change.
+function setEditable(hasVideo) {
+  ['start', 'end', 'gain', 'slot', 'markStart', 'markEnd'].forEach(id => { $(id).disabled = !hasVideo; });
+  document.querySelectorAll('[data-nudge]').forEach(button => { button.disabled = !hasVideo; });
+  $('editHelp').textContent = hasVideo
+    ? 'To make it longer or shorter, drag the red handles in the transcript or use the buttons under the video.'
+    : 'This clip\'s video isn\'t here, so you can only change the subtitle, who says it and when it plays.';
+}
+function closeEditor() {
+  isChanged = false;
+  editing = selection = null;
+  $('editor').hidden = true;
+  setEditable(true);
+  $('board').hidden = false;
+  clearInterval(previewTimer);
+  $('player').pause();
+  paintWords();
+}
+function showLength() {
+  const seconds = $('end').value - $('start').value;
+  $('length').textContent = seconds > 0 ? `${seconds.toFixed(1)} seconds${seconds > LONGEST_CLIP ? `: too long, the limit is ${LONGEST_CLIP}` : ''}` : '';
+  $('length').style.color = seconds > LONGEST_CLIP ? 'var(--missing)' : '';
+}
+
+function suggestDetails() {
+  if (editing) return;
+  if (!$('who').value) $('who').value = (target && personIn(target) || lastWho).toUpperCase();
+  const keywords = $('text').value.toLowerCase().replace(/['’]/g, '').split(/[^a-z0-9]+/).filter(word => word && !FILLER.has(word));
+  if (!keywords.length && target && isSound(target)) keywords.push(target.split(':')[1], 'clip');
+  const name = [$('who').value.toLowerCase().replace(/[^a-z0-9]+/g, '_'), ...keywords.slice(0, 3)].filter(Boolean).join('_') || 'clip';
+  $('slot').value = unusedName(name);
+}
+function unusedName(name) {
+  const isTaken = candidate => studio.clips.some(({ slot }) => slot === candidate);
+  let candidate = name;
+  for (let copy = 2; isTaken(candidate); copy++) candidate = `${name}_${copy}`;
+  return candidate;
+}
+
+// ------------------------------------------------ game moments
+function grouped(moments) {
+  const groups = new Map();
+  moments.forEach(moment => {
+    const group = PEOPLE[personIn(moment.id)] || (isSound(moment.id) ? 'Sound effects' : 'Everything else');
+    groups.set(group, [...(groups.get(group) || []), moment]);
+  });
+  const order = [...Object.values(PEOPLE), 'Sound effects', 'Everything else'];
+  return [...groups].sort(([a], [b]) => order.indexOf(a) - order.indexOf(b));
+}
+const statusOf = count => (count ? `${count} clip${count === 1 ? '' : 's'}` : 'needs audio');
+
+function renderPicks(chosen) {
+  const drawPick = ({ id, label }) => {
+    const box = element('input', { type: 'checkbox', value: id, checked: chosen.includes(id) });
+    const count = clipsFor(id).length;
+    const row = element('label', { className: `${count ? '' : 'missing'}${box.checked ? ' on' : ''}` },
+      box, element('span', { text: label }), element('small', { className: 'status', text: statusOf(count) }));
+    box.onchange = () => row.classList.toggle('on', box.checked);
+    return row;
+  };
+  $('picks').replaceChildren(...grouped(studio.events).flatMap(([name, moments]) => [element('h2', { text: name }), ...moments.map(drawPick)]));
+  const firstChosen = $('picks').querySelector('.on');
+  $('picks').scrollTop = firstChosen ? firstChosen.offsetTop - $('picks').offsetTop - 40 : 0;
+}
+const chosenMoments = () => [...$('picks').querySelectorAll('input:checked')].map(({ value }) => value);
+
+function renderBoard() {
+  const unused = studio.clips.filter(clip => !(clip.events || []).length);
+  const missing = studio.events.filter(({ id }) => !clipsFor(id).length);
+  const filled = studio.events.filter(({ id }) => clipsFor(id).length);
+  const counts = { missing: missing.length, filled: filled.length, unused: unused.length };
+  $('filters').replaceChildren(...Object.entries(FILTERS).map(([id, label]) =>
+    element('button', { className: id === filter ? 'on' : '', text: `${label} (${counts[id]})`, onClick: () => { filter = id; renderBoard(); } })));
+  if (filter === 'unused') $('moments').replaceChildren(...unused.map(drawClip));
+  else {
+    $('moments').replaceChildren(...grouped(filter === 'missing' ? missing : filled)
+      .flatMap(([name, moments]) => [element('h2', { text: name }), ...moments.map(drawMoment)]));
+  }
+}
+function drawMoment({ id, label }) {
+  const clips = clipsFor(id);
+  return element('div', { className: `moment${clips.length ? '' : ' missing'}` },
+    element('div', { className: 'top' },
+      element('div', {}, element('b', { text: label }), element('div', { className: 'status', text: `${isSound(id) ? 'Sound effect: ' : ''}${statusOf(clips.length)}` })),
+      element('button', { text: clips.length ? '+ Add another' : '+ Add audio', onClick: () => setTarget(id) })),
+    ...clips.map(drawClip));
+}
+function drawClip(clip) {
+  return element('div', { className: 'clip' },
+    element('button', { text: '▶', title: 'Play', onClick: () => playClip(clip.slot) }),
+    element('span', { className: 'words', text: `${clip.who ? `${clip.who}: ` : ''}${quote(clip)}` }),
+    element('button', { text: 'Edit', onClick: () => editClip(clip) }));
+}
+function setTarget(id) {
+  target = id;
+  renderVideos();
+  $('target').hidden = !id;
+  if (id) document.querySelector('aside').scrollTop = 0;
+  if (id) $('target').firstElementChild.textContent = `Pick a video, then drag across the words (or mark the start and end under the video) for: ${momentNamed(id).label}`;
+}
+
+// ------------------------------------------------ playing
+function playClip(slot) {
+  if (clipAudio) clipAudio.pause();
+  $('player').pause();
+  clipAudio = new Audio(`/audio/${encodeURIComponent(slot)}.mp3?t=${Date.now()}`);
+  clipAudio.play();
+}
+function togglePreview() {
+  if ($('player').paused) preview();
+  else $('player').pause();
+}
+function preview() {
+  if (editing && !videoOf(editing)) {
+    playClip(editing.slot);
+    return;
+  }
+  const player = $('player'), end = Number($('end').value);
+  if (clipAudio) clipAudio.pause();
+  playFrom(Number($('start').value));
+  previewTimer = setInterval(() => {
+    if (player.currentTime < end) return;
+    player.pause();
+    clearInterval(previewTimer);
+  }, 20);
+}
+
+// ------------------------------------------------ saving
+function cutClip() {
+  return call('/api/clip', {
+    video: video.key, start: Number($('start').value), end: Number($('end').value), gain: Number($('gain').value),
+    slot: $('slot').value, who: $('who').value, text: $('text').value, events: chosenMoments(),
+    oldSlot: editing ? editing.slot : undefined,
+  });
+}
+const saveDetails = () => call('/api/clip/events', { slot: editing.slot, events: chosenMoments(), text: $('text').value, who: $('who').value });
+
+async function save() {
+  if ($('save').disabled) return;
+  $('slot').value = $('slot').value.trim().toLowerCase().replace(/[ -]/g, '_').replace(/[^a-z0-9_]/g, '');
+  if (!editing && studio.clips.some(({ slot }) => slot === $('slot').value)) $('slot').value = unusedName($('slot').value);
+  $('save').disabled = true;
+  try {
+    const result = await (editing && !videoOf(editing) ? saveDetails() : cutClip());
+    if (result.error) showMessage($('message'), result.error, true);
+    else await finishSaving(result.slot || editing.slot);
+  } catch (error) {
+    showMessage($('message'), `Not saved. Is Clip Studio still running in Terminal? (${error.message})`, true);
+  } finally {
+    $('save').disabled = false;
+  }
+}
+async function finishSaving(slot) {
+  const labels = chosenMoments().map(id => momentNamed(id).label);
+  const filled = target;
+  lastWho = $('who').value;
+  setTarget(null);
+  closeEditor();
+  await load();
+  playClip(slot);
+  showMessage($('boardMessage'), labels.length ? `Saved. Plays when: ${labels.join(', ')}` : 'Saved, but it won\'t play in the game until you pick a moment for it.');
+  if (filled) offerNext(filled);
+}
+function offerNext(filled) {
+  const inOrder = grouped(studio.events).flatMap(([, moments]) => moments);
+  const place = inOrder.findIndex(({ id }) => id === filled);
+  const next = [...inOrder.slice(place + 1), ...inOrder.slice(0, place)].find(({ id }) => !clipsFor(id).length);
+  const go = (id, text, className = '') => element('button', { className, text, style: 'white-space:normal', onClick: () => {
+    showMessage($('boardMessage'), '');
+    setTarget(id);
+  } });
+  $('boardMessage').append(element('div', { className: 'row' },
+    ...(next ? [go(next.id, `Next: ${next.label}`, 'primary grow')] : []), go(filled, 'Add another')));
+}
+async function deleteClip() {
+  if (!confirm(`Delete this clip? It will be removed from the game.\n\n${quote(editing)}`)) return;
+  await call('/api/clip/delete', { slot: editing.slot });
+  closeEditor();
+  load();
+}
+async function deleteVideo() {
+  if (!confirm(`Delete the video "${video.title}" (${video.mb} MB)?\n\nIts ${video.clips} clips stay in the game, but you can't re-cut them.`)) return;
+  const result = await call('/api/video/delete', { video: video.key });
+  if (result.error) {
+    alert(result.error);
+    return;
+  }
+  closeEditor();
+  load();
+}
+async function downloadVideo() {
+  const result = await call('/api/download', { url: $('url').value });
+  if (result.error) {
+    $('downloadState').textContent = result.error;
+    return;
+  }
+  $('url').value = '';
+  load();
+}
+
+// ------------------------------------------------ buttons and keys
+Object.entries({
+  refresh: load, download: downloadVideo, deleteVideo, deleteClip, save, preview,
+  close: () => okToLeave() && closeEditor(),
+  dropTarget: () => setTarget(null),
+  markStart: () => markEdge('start'),
+  markEnd: () => markEdge('end'),
+}).forEach(([id, action]) => { $(id).onclick = () => action(); });
+$('editor').addEventListener('input', () => { isChanged = true; showLength(); });
+document.querySelectorAll('[data-nudge]').forEach(button => {
+  const [field, amount] = button.dataset.nudge.split(':');
+  button.onclick = () => {
+    $(field).value = Math.max(0, Number($(field).value) + Number(amount)).toFixed(2);
+    isChanged = true;
+    showLength();
+  };
+});
+window.addEventListener('keydown', event => {
+  const isEditing = !$('editor').hidden;
+  if (isEditing && event.key === 'Enter' && event.metaKey) save();
+  if (event.metaKey || event.ctrlKey || event.altKey || event.target.closest('input:not([type=checkbox]), textarea, button, summary')) return;
+  const keys = video ? { s: () => $('markStart').click(), e: () => $('markEnd').click() } : {};
+  if (isEditing) Object.assign(keys, { ' ': togglePreview, enter: save, escape: () => $('close').click() });
+  const action = keys[event.key.toLowerCase()];
+  if (!action || event.repeat) return;
+  event.preventDefault();
+  action();
+});
+// A clicked button would otherwise swallow the next Space or Enter.
+window.addEventListener('click', event => {
+  const clicked = event.target.closest('button, summary');
+  if (clicked && event.detail) clicked.blur();   // detail is 0 when it was pressed with a key
+});
+$('search').addEventListener('input', search);
+$('player').addEventListener('timeupdate', showPlayingWord);
+window.addEventListener('beforeunload', event => { if (isChanged) event.preventDefault(); });
+renderNotice();
+load();
+</script>
+</body>
+</html>

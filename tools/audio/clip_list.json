@@ -1,0 +1,3588 @@
+[
+ {
+  "slot": "pat_secrets",
+  "video": "FmjTWQSDdgU",
+  "start": 83.83,
+  "end": 85.86,
+  "text": "I got lots of secrets.",
+  "who": "PAT",
+  "events": [
+   "atDoor:pat"
+  ]
+ },
+ {
+  "slot": "pat_thankyou",
+  "video": "FmjTWQSDdgU",
+  "start": 61.89,
+  "end": 66.1,
+  "text": "And I really think it needed to be said. Okay, thank you.",
+  "who": "PAT",
+  "events": [
+   "blocked:pat"
+  ]
+ },
+ {
+  "slot": "pat_news",
+  "video": "FmjTWQSDdgU",
+  "start": 16.87,
+  "end": 19.4,
+  "text": "Alright, that's enough of the news this week.",
+  "who": "PAT",
+  "events": [
+   "blocked:pat"
+  ]
+ },
+ {
+  "slot": "pat_realdeal",
+  "video": "FmjTWQSDdgU",
+  "start": 67.07,
+  "end": 71.54,
+  "text": "The real deal, Pat O'Neill. Ladies and gentlemen.",
+  "who": "TONY",
+  "events": [
+   "blocked:pat"
+  ]
+ },
+ {
+  "slot": "tony_pat_joke",
+  "video": "V6CO8KZXxWQ",
+  "start": 84.39,
+  "end": 88.46,
+  "text": "Pat O'Neill has done it again. Joke, joke, joke, joke, joke.",
+  "who": "TONY",
+  "events": [
+   "blocked:pat"
+  ]
+ },
+ {
+  "slot": "dedrick_arrive",
+  "video": "wi1aPDQtNgw",
+  "start": 0,
+  "end": 1.7,
+  "text": "Can I open up to you?",
+  "who": "DEDRICK",
+  "events": [
+   "atDoor:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_ready",
+  "video": "B8bnunyh5FM",
+  "start": 0,
+  "end": 6.08,
+  "text": "This is my first time in my life I'm living by myself and this shit is bullshit. I was not ready for this.",
+  "who": "DEDRICK",
+  "events": [
+   "seen:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_keepgoing",
+  "video": "B8bnunyh5FM",
+  "start": 94.37,
+  "end": 97.52,
+  "text": "Can I keep going? Okay, yeah.",
+  "who": "DEDRICK",
+  "events": [
+   "atDoor:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_questions",
+  "video": "wi1aPDQtNgw",
+  "start": 47.77,
+  "end": 51.26,
+  "text": "So I hit him again, because I hate stupid questions, right?",
+  "who": "DEDRICK",
+  "events": [
+   "atDoor:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_blocked",
+  "video": "o9ceokGv_xs",
+  "start": 55.17,
+  "end": 57.3,
+  "text": "That's my time. I love y'all.",
+  "who": "DEDRICK",
+  "events": [
+   "blocked:dedrick",
+   "caught:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_blocked2",
+  "video": "wi1aPDQtNgw",
+  "start": 96.25,
+  "end": 98.52,
+  "text": "That's my time out, love y'all.",
+  "who": "DEDRICK",
+  "events": [
+   "blocked:dedrick",
+   "caught:dedrick"
+  ]
+ },
+ {
+  "slot": "tony_dedrick",
+  "video": "wi1aPDQtNgw",
+  "start": 103.11,
+  "end": 106.44,
+  "text": "Always working harder than he has to.",
+  "who": "TONY",
+  "events": [
+   "blocked:dedrick"
+  ]
+ },
+ {
+  "slot": "frankie_reddit",
+  "video": "iMdHyHomUgo",
+  "start": 0,
+  "end": 7.31,
+  "text": "You motherfuckers on Reddit are unbelievable. The death threats and shit that you gave me? Priceless.",
+  "who": "FRANKIE",
+  "events": [
+   "roast"
+  ]
+ },
+ {
+  "slot": "frankie_arrive",
+  "video": "iMdHyHomUgo",
+  "start": 7.11,
+  "end": 12.18,
+  "text": "Worst bucket pull? You've woken up a monster? You have no idea?",
+  "who": "FRANKIE",
+  "events": [
+   "atDoor:frankie"
+  ]
+ },
+ {
+  "slot": "frankie_foryou",
+  "video": "iMdHyHomUgo",
+  "start": 15.37,
+  "end": 17.7,
+  "text": "This is for you motherfuckers.",
+  "who": "FRANKIE",
+  "events": [
+   "atDoor:frankie",
+   "caught:frankie"
+  ]
+ },
+ {
+  "slot": "frankie_austin",
+  "video": "2VEqxkhjD0o",
+  "start": 10.73,
+  "end": 12.52,
+  "text": "What's up, Austin?",
+  "who": "FRANKIE",
+  "events": [
+   "atDoor:frankie"
+  ]
+ },
+ {
+  "slot": "frankie_story",
+  "video": "2VEqxkhjD0o",
+  "start": 42.23,
+  "end": 44.17,
+  "text": "It's not really a joke. It's just a story.",
+  "who": "FRANKIE",
+  "events": [
+   "blocked:frankie",
+   "caught:frankie"
+  ]
+ },
+ {
+  "slot": "tony_frank",
+  "video": "iMdHyHomUgo",
+  "start": 18.75,
+  "end": 24.32,
+  "text": "Frank, no one even remembers you.",
+  "who": "TONY",
+  "events": [
+   "roast"
+  ]
+ },
+ {
+  "slot": "tony_frank2",
+  "video": "iMdHyHomUgo",
+  "start": 24.57,
+  "end": 29.26,
+  "text": "I bet you didn't. No one remembered. We didn't even remember you.",
+  "who": "TONY",
+  "events": [
+   "blocked:frankie",
+   "roast"
+  ]
+ },
+ {
+  "slot": "tony_frank3",
+  "video": "iMdHyHomUgo",
+  "start": 45.05,
+  "end": 49.06,
+  "text": "Never before have me, Redban, and the band not remembered a human being.",
+  "who": "TONY",
+  "events": [
+   "blocked:frankie",
+   "roast"
+  ]
+ },
+ {
+  "slot": "boom_roasted",
+  "video": "RVr7UEmkLl4",
+  "start": 280.87,
+  "end": 281.91,
+  "text": "Boom roasted.",
+  "who": "TIMMY",
+  "events": [
+   "roast"
+  ]
+ },
+ {
+  "slot": "william_sob",
+  "video": "DK7REcgi3Ek",
+  "start": 13.83,
+  "end": 17.42,
+  "text": "You son of a bitch.",
+  "who": "TONY",
+  "events": [
+   "ignored:tony"
+  ]
+ },
+ {
+  "slot": "william_fatass",
+  "video": "kFUPjcMUTRg",
+  "start": 103.97,
+  "end": 107.27,
+  "text": "you fat ass, you nasty piece of shit.",
+  "who": "WILLIAM",
+  "events": [
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_rootbeer",
+  "video": "kFUPjcMUTRg",
+  "start": 107.07,
+  "end": 113.5,
+  "text": "You think I really want to fucking put root beer in my fucking chicken piccata, you fucking idiot.",
+  "who": "WILLIAM",
+  "events": [
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_cameo",
+  "video": "kFUPjcMUTRg",
+  "start": 154.64,
+  "end": 163.85,
+  "text": "Redban, why did you tell me to put my cameo money in the fucking Silicon Valley bank, you piece of shit? That was all my money, bitch.",
+  "who": "WILLIAM",
+  "events": [
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_stupid",
+  "video": "kFUPjcMUTRg",
+  "start": 198.68,
+  "end": 202.17,
+  "text": "Yeah, were you not listening to me? Stupid piece of shit.",
+  "who": "WILLIAM",
+  "events": [
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_dothis",
+  "video": "kFUPjcMUTRg",
+  "start": 419.14,
+  "end": 422.13,
+  "text": "Are we really going to fucking do this tonight? You dumb ass.",
+  "who": "WILLIAM",
+  "events": [
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_shutup",
+  "video": "kFUPjcMUTRg",
+  "start": 1131.18,
+  "end": 1135.45,
+  "text": "red band. I don't know if you noticed, but you might want to shut the fuck up tonight.",
+  "who": "WILLIAM",
+  "events": [
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_forget",
+  "video": "kFUPjcMUTRg",
+  "start": 1143.28,
+  "end": 1146.63,
+  "text": "You thought I was going to fucking forget that.",
+  "who": "WILLIAM",
+  "events": [
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_doagain",
+  "video": "kFUPjcMUTRg",
+  "start": 1150.86,
+  "end": 1153.13,
+  "text": "Do that again, bitch. Do that again.",
+  "who": "WILLIAM",
+  "events": [
+   "bounced"
+  ]
+ },
+ {
+  "slot": "william_car",
+  "video": "kFUPjcMUTRg",
+  "start": 1098.0,
+  "end": 1102.51,
+  "text": "Also for the record, good luck starting your fucking car tonight. Redban.",
+  "who": "WILLIAM",
+  "events": [
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_dumbass",
+  "video": "kFUPjcMUTRg",
+  "start": 492.24,
+  "end": 496.61,
+  "text": "Thanks dumb ass. I don't really care about your dumb ass opinion. Fucking idiot.",
+  "who": "WILLIAM",
+  "events": [
+   "atDoor:william",
+   "caught:william"
+  ]
+ },
+ {
+  "slot": "william_howyoudoit",
+  "video": "kFUPjcMUTRg",
+  "start": 16.17,
+  "end": 22.88,
+  "text": "That's how you do it, Tony! For anybody watching! That's how it happens!",
+  "who": "WILLIAM",
+  "events": [
+   "blocked:william",
+   "caught:william"
+  ]
+ },
+ {
+  "slot": "tony_william",
+  "video": "kFUPjcMUTRg",
+  "start": 1182.34,
+  "end": 1185.67,
+  "text": "William the great Montgomery everybody.",
+  "who": "TONY",
+  "events": [
+   "blocked:william",
+   "pulled:william"
+  ]
+ },
+ {
+  "slot": "redban_misbehaving",
+  "video": "NglkqaaYAWE",
+  "start": 6.79,
+  "end": 12.36,
+  "text": "Redban, Redban, you are misbehaving tonight. You're out of control.",
+  "who": "TONY",
+  "events": [
+   "gameOver"
+  ]
+ },
+ {
+  "slot": "tony_momentum",
+  "video": "kFUPjcMUTRg",
+  "start": 116.27,
+  "end": 123.86,
+  "text": "The momentum killer, Redban, ladies and gentlemen. Anytime there's too much laughter, he comes in and snuffs it out.",
+  "who": "TONY",
+  "events": [
+   "gameOver"
+  ]
+ },
+ {
+  "slot": "tony_notyournight",
+  "video": "kFUPjcMUTRg",
+  "start": 388.88,
+  "end": 392.14,
+  "text": "Sometimes you're great. Tonight was just not one of your nights.",
+  "who": "TONY",
+  "events": [
+   "gameOver"
+  ]
+ },
+ {
+  "slot": "timmy_buckle",
+  "video": "RVr7UEmkLl4",
+  "start": 53.73,
+  "end": 62.28,
+  "text": "Yeah, like you said, my name's Timmy No Brakes. And you might want to buckle the fuck up.",
+  "who": "TIMMY",
+  "events": [
+   "timmy:appear"
+  ]
+ },
+ {
+  "slot": "timmy_bestminute",
+  "video": "RVr7UEmkLl4",
+  "start": 517.73,
+  "end": 521.38,
+  "text": "Who's ready for the best fucking minute of their lives?",
+  "who": "TIMMY",
+  "events": [
+   "timmy:appear"
+  ]
+ },
+ {
+  "slot": "timmy_punchline",
+  "video": "RVr7UEmkLl4",
+  "start": 89.13,
+  "end": 94.16,
+  "text": "You guys ever heard of a fucking punch line? What the fuck?",
+  "who": "TIMMY",
+  "events": [
+   "cutterWrong"
+  ]
+ },
+ {
+  "slot": "timmy_bills",
+  "video": "RVr7UEmkLl4",
+  "start": 77.51,
+  "end": 82.8,
+  "text": "I was like, bitch, I got fucking bills to pay.",
+  "who": "TIMMY",
+  "events": [
+   "timmy:appear"
+  ]
+ },
+ {
+  "slot": "timmy_trumpet",
+  "video": "RVr7UEmkLl4",
+  "start": 744.71,
+  "end": 747.04,
+  "text": "When I hit a punch, give me some fucking trumpet.",
+  "who": "TIMMY",
+  "events": [
+   "cutterWrong"
+  ]
+ },
+ {
+  "slot": "timmy_getin",
+  "video": "RVr7UEmkLl4",
+  "start": 1122.03,
+  "end": 1124.46,
+  "text": "Get in, bitch!",
+  "who": "TIMMY",
+  "events": [
+   "timmy:appear"
+  ]
+ },
+ {
+  "slot": "timmy_noteasy",
+  "video": "RVr7UEmkLl4",
+  "start": 1187.07,
+  "end": 1189.96,
+  "text": "It's not easy, is it, bitch?",
+  "who": "TIMMY",
+  "events": [
+   "timmy:fail"
+  ]
+ },
+ {
+  "slot": "timmy_goldenbitch",
+  "video": "RVr7UEmkLl4",
+  "start": 362.69,
+  "end": 365.12,
+  "text": "I'll take that golden ticket, bitch.",
+  "who": "TIMMY",
+  "events": [
+   "used:goldenTicket"
+  ]
+ },
+ {
+  "slot": "golden_ticket",
+  "video": "RVr7UEmkLl4",
+  "start": 1210.09,
+  "end": 1214.54,
+  "text": "You are the newest official Golden Ticket winner of Kill Tony.",
+  "who": "TONY",
+  "events": [
+   "win",
+   "used:goldenTicket"
+  ]
+ },
+ {
+  "slot": "tony_comeback",
+  "video": "RVr7UEmkLl4",
+  "start": 1215.65,
+  "end": 1220.74,
+  "text": "You can come back any time you want.",
+  "who": "TONY",
+  "events": [
+   "win"
+  ]
+ },
+ {
+  "slot": "crowd_laugh",
+  "video": "RGlY3G8GClE",
+  "start": 10.7,
+  "end": 14.6,
+  "text": "",
+  "who": "",
+  "events": [
+   "laugh"
+  ]
+ },
+ {
+  "slot": "crowd_laugh2",
+  "video": "FmjTWQSDdgU",
+  "start": 35.5,
+  "end": 38.3,
+  "text": "",
+  "who": "",
+  "events": [
+   "laugh"
+  ]
+ },
+ {
+  "slot": "crowd_laugh3",
+  "video": "FmjTWQSDdgU",
+  "start": 24.6,
+  "end": 26.9,
+  "text": "",
+  "who": "",
+  "events": [
+   "laugh"
+  ]
+ },
+ {
+  "slot": "crowd_cheer",
+  "video": "RGlY3G8GClE",
+  "start": 14.6,
+  "end": 20.4,
+  "text": "",
+  "who": "",
+  "events": [
+   "cheer"
+  ]
+ },
+ {
+  "slot": "crowd_groan",
+  "video": "V6CO8KZXxWQ",
+  "start": 11.1,
+  "end": 12.0,
+  "text": "",
+  "who": "",
+  "events": [
+   "cutterWrong",
+   "sound:joke_groan:william"
+  ]
+ },
+ {
+  "slot": "crowd_groan2",
+  "video": "V6CO8KZXxWQ",
+  "start": 51.86,
+  "end": 53.8,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:pat_giggle:pat",
+   "cutterWrong"
+  ]
+ },
+ {
+  "slot": "kids_right_some",
+  "video": "ICxnbBWtZ8w",
+  "start": 387.4,
+  "end": 413.41,
+  "text": "The kids are not all right. Some of the kids are incredibly fat. Like, wow, man, that kid is going to die. Like soon. Who is feeding that kid? They got to be doing it on purpose. That is a foie gras child.",
+  "who": "",
+  "events": [
+   "visit:jd"
+  ]
+ },
+ {
+  "slot": "tony_over_ruined",
+  "video": "xAk5-rfZwdE",
+  "start": 13.65,
+  "end": 18.39,
+  "text": "We will, we will, fuck you.",
+  "who": "DONNELL",
+  "events": [
+   "atDoor:donnell"
+  ]
+ },
+ {
+  "slot": "tony_too_sensitive_crash",
+  "video": "OAVCqZGaUDk",
+  "start": 40.59,
+  "end": 43.91,
+  "text": "I'm too sensitive. I will crash out.",
+  "who": "DONNELL",
+  "events": [
+   "pleased:donnell",
+   "caught:donnell"
+  ]
+ },
+ {
+  "slot": "frankie_lost_292_turtle",
+  "video": "2VEqxkhjD0o",
+  "start": 36.01,
+  "end": 44.92,
+  "text": "I lost $292 on turtle races. I had no anticipation on telling that joke. It's not really a joke. It's just a story. But",
+  "who": "FRANKIE",
+  "events": [
+   "seen:frankie"
+  ]
+ },
+ {
+  "slot": "tony_motherfuckers_reddit_unbelievable",
+  "video": "iMdHyHomUgo",
+  "start": 0.0,
+  "end": 12.18,
+  "text": "You motherfuckers on Reddit are unbelievable. The death threats and shit that you gave me? Priceless. Worst bucket pull? You've woken up a monster? You have no idea?",
+  "who": "FRANKIE",
+  "events": [
+   "seen:frankie"
+  ]
+ },
+ {
+  "slot": "redban_unfucking_believable",
+  "video": "DK7REcgi3Ek",
+  "start": 21.25,
+  "end": 24.44,
+  "text": "Unfucking believable.",
+  "who": "",
+  "events": [
+   "laugh"
+  ]
+ },
+ {
+  "slot": "pat_folks_2",
+  "video": "V6CO8KZXxWQ",
+  "start": 0.53,
+  "end": 2.04,
+  "text": "Folks,",
+  "who": "PAT",
+  "events": [
+   "atDoor:pat"
+  ]
+ },
+ {
+  "slot": "got_tighten_up",
+  "video": "o9ceokGv_xs",
+  "start": 2.41,
+  "end": 9.04,
+  "text": "We got to tighten up because I went to go look for a car. And this is the first time my license been good.",
+  "who": "DEDRICK",
+  "events": [
+   "seen:dedrick"
+  ]
+ },
+ {
+  "slot": "happy_new_year",
+  "video": "6trmMoKd_fE",
+  "start": 10.43,
+  "end": 39.68,
+  "text": "Happy New Year! Happy New Year! I will never forget this.",
+  "who": "NICOLE AND ADAM",
+  "events": [
+   "winSong"
+  ]
+ },
+ {
+  "slot": "shit_crazy",
+  "video": "B8bnunyh5FM",
+  "start": 65.85,
+  "end": 67.17,
+  "text": "that shit was crazy.",
+  "who": "",
+  "events": [
+   "sound:item_hit"
+  ]
+ },
+ {
+  "slot": "dedrick_country_trash_driving",
+  "video": "o9ceokGv_xs",
+  "start": 27.95,
+  "end": 34.19,
+  "text": "Is this country so trash at driving that y 'all don't know what to do when the rain starts?",
+  "who": "DEDRICK",
+  "events": [
+   "seen:dedrick"
+  ]
+ },
+ {
+  "slot": "happy_new_year_2",
+  "video": "6trmMoKd_fE",
+  "start": 116.72,
+  "end": 124.12,
+  "text": "Happy New Year!",
+  "who": "NICOLE AND ADAM",
+  "events": [
+   "sound:adam_nicole_duet:adam"
+  ]
+ },
+ {
+  "slot": "happy_new_year_3",
+  "video": "6trmMoKd_fE",
+  "start": 124.14,
+  "end": 150.31,
+  "text": "Happy New Year! Thank you very much, see ya, y 'all!",
+  "who": "NICOLE AND ADAM",
+  "events": [
+   "sound:nicole_song:nicole"
+  ]
+ },
+ {
+  "slot": "sorry",
+  "video": "OAVCqZGaUDk",
+  "start": 57.89,
+  "end": 59.54,
+  "text": "Okay, sorry.",
+  "who": "TONY",
+  "events": [
+   "pleased:donnell"
+  ]
+ },
+ {
+  "slot": "asked_called_very",
+  "video": "OAVCqZGaUDk",
+  "start": 29.75,
+  "end": 34.96,
+  "text": "I asked, you called me very different. In your voice, you was like,",
+  "who": "DONNELL",
+  "events": [
+   "atDoor:donnell"
+  ]
+ },
+ {
+  "slot": "meow_clean",
+  "video": "soundboard",
+  "start": 0,
+  "end": 0.91,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:kitten_meow"
+  ]
+ },
+ {
+  "slot": "bear_roar_clip",
+  "video": "DXfYf27iBdc",
+  "start": 22.82,
+  "end": 23.93,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:bear_roar"
+  ]
+ },
+ {
+  "slot": "rogan_wild_animal",
+  "video": "SonLbRVSSsE",
+  "start": 0.0,
+  "end": 3.95,
+  "text": "We think it's okay to look at a wild animal in its eyes. That's how stupid we are.",
+  "who": "JOE ROGAN",
+  "events": [
+   "restless:rogan",
+   "seen:rogan",
+   "caught:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_were_cool",
+  "video": "SonLbRVSSsE",
+  "start": 5.35,
+  "end": 7.2,
+  "text": "We're cool. We're cool, man.",
+  "who": "JOE ROGAN",
+  "events": [
+   "calmed:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_silverback",
+  "video": "SonLbRVSSsE",
+  "start": 12.65,
+  "end": 15.12,
+  "text": "Fucking crazy 800-pound silverback!",
+  "who": "JOE ROGAN",
+  "events": [
+   "charging:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_in_your_face",
+  "video": "SonLbRVSSsE",
+  "start": 17.6,
+  "end": 19.02,
+  "text": "It's right in your face.",
+  "who": "JOE ROGAN",
+  "events": [
+   "atDoor:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_what_happened",
+  "video": "hAEu1zqtW7Y",
+  "start": 0.0,
+  "end": 1.4,
+  "text": "What happened to you?",
+  "who": "JOE ROGAN",
+  "events": [
+   "atDoor:rogan",
+   "caught:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_hard_pass",
+  "video": "QypAUQ_OEsk",
+  "start": 53.75,
+  "end": 57.95,
+  "text": "Pass, hard pass. I'd rather be a boy forever.",
+  "who": "JOE ROGAN",
+  "events": [
+   "blocked:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_scream",
+  "video": "SonLbRVSSsE",
+  "start": 11.2,
+  "end": 12.2,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:werewolf_howl:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_scream_2",
+  "video": "SonLbRVSSsE",
+  "start": 16.7,
+  "end": 17.62,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:werewolf_howl:rogan"
+  ]
+ },
+ {
+  "slot": "fiona_talk_about_it",
+  "video": "Pt7sYW1XGpg",
+  "start": 0.0,
+  "end": 2.0,
+  "text": "We can talk about it.",
+  "who": "FIONA",
+  "events": [
+   "fiona:arrive",
+   "seen:fiona"
+  ]
+ },
+ {
+  "slot": "fiona_look_at_that",
+  "video": "eOz2gENNR-E",
+  "start": 41.45,
+  "end": 43.3,
+  "text": "Ooh, look at that.",
+  "who": "FIONA",
+  "events": [
+   "fiona:arrive",
+   "seen:fiona"
+  ]
+ },
+ {
+  "slot": "fiona_tripped_him",
+  "video": "Znkuo-qowq8",
+  "start": 40.1,
+  "end": 42.6,
+  "text": "I tripped him.",
+  "who": "FIONA",
+  "events": [
+   "fiona:turnAway"
+  ]
+ },
+ {
+  "slot": "fiona_disrespect",
+  "video": "Znkuo-qowq8",
+  "start": 30.3,
+  "end": 32.3,
+  "text": "The disrespect.",
+  "who": "FIONA",
+  "events": [
+   "fiona:turnAway"
+  ]
+ },
+ {
+  "slot": "fiona_take_my_word",
+  "video": "Pt7sYW1XGpg",
+  "start": 28.2,
+  "end": 30.6,
+  "text": "Take my word for it.",
+  "who": "FIONA",
+  "events": [
+   "fiona:leave"
+  ]
+ },
+ {
+  "slot": "fiona_beep",
+  "video": "PL8i2obsAMM",
+  "start": 22.06,
+  "end": 22.6,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:fiona_horn:fiona"
+  ]
+ },
+ {
+  "slot": "donnell_did_i_not",
+  "video": "OAVCqZGaUDk",
+  "start": 43.93,
+  "end": 45.05,
+  "text": "Did I not say that?",
+  "who": "DONNELL",
+  "events": [
+   "ignored:donnell",
+   "caught:donnell"
+  ]
+ },
+ {
+  "slot": "ari_war_is_coming",
+  "video": "CwPH12ggKeU",
+  "start": 0.0,
+  "end": 20.2,
+  "text": "Are we doing good? You shouldn't. Because war is coming. Fuck. Just my luck. As soon as I get citizenship, drafted.",
+  "who": "ARI MATTI",
+  "events": [
+   "visit:ari"
+  ]
+ },
+ {
+  "slot": "ari_cafe",
+  "video": "CjANG3Hv_cw",
+  "start": 0.0,
+  "end": 25.5,
+  "text": "I went to the cafe yesterday and I overheard a couple having an argument. You know when you like pause your own music? They're going at it. And then I look who the couple is. It's two gay guys going at it. Shit was crazy. They like both made sense.",
+  "who": "ARI MATTI",
+  "events": [
+   "visit:ari"
+  ]
+ },
+ {
+  "slot": "redban_whoopi",
+  "video": "7KBXFrYlw7o",
+  "start": 35.75,
+  "end": 38.0,
+  "text": "Shut your Whoopi Goldberg ass up!",
+  "who": "REDBAN",
+  "events": [
+   "sound:redban_scream:redban"
+  ]
+ },
+ {
+  "slot": "band_fanfare",
+  "video": "RVr7UEmkLl4",
+  "start": 1219.4,
+  "end": 1223.15,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:six_am",
+   "sound:walk_on"
+  ]
+ },
+ {
+  "slot": "band_hit",
+  "video": "RVr7UEmkLl4",
+  "start": 1219.5,
+  "end": 1220.2,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:edit_band"
+  ]
+ },
+ {
+  "slot": "chair_drag",
+  "video": "PL8i2obsAMM",
+  "start": 66.9,
+  "end": 68.7,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:hide:redban"
+  ]
+ },
+ {
+  "slot": "dryer_slam",
+  "video": "PL8i2obsAMM",
+  "start": 69.78,
+  "end": 70.7,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:door_bang"
+  ]
+ },
+ {
+  "slot": "door_shut",
+  "video": "PL8i2obsAMM",
+  "start": 104.23,
+  "end": 105.0,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:door_close"
+  ]
+ },
+ {
+  "slot": "footsteps_real",
+  "video": "STaKjU625tw",
+  "start": 0.52,
+  "end": 4.1,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:footsteps"
+  ],
+  "gain": -3.0
+ },
+ {
+  "slot": "gong",
+  "video": "PL8i2obsAMM",
+  "start": 40.57,
+  "end": 42.8,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:hour_chime"
+  ]
+ },
+ {
+  "slot": "doorbell",
+  "video": "PL8i2obsAMM",
+  "start": 63.4,
+  "end": 64.1,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:edit_bell"
+  ]
+ },
+ {
+  "slot": "zip",
+  "video": "PL8i2obsAMM",
+  "start": 195.93,
+  "end": 196.45,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:item_throw"
+  ]
+ },
+ {
+  "slot": "pop",
+  "video": "dFGHrYjRd7U",
+  "start": 4.97,
+  "end": 5.3,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:item_pickup"
+  ]
+ },
+ {
+  "slot": "grab_rubbish",
+  "video": "SiLVGLCgh7g",
+  "start": 3.6,
+  "end": 3.92,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:mess_clean"
+  ]
+ },
+ {
+  "slot": "bottle_clink",
+  "video": "PL8i2obsAMM",
+  "start": 35.72,
+  "end": 36.2,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:task_complete"
+  ]
+ },
+ {
+  "slot": "wine_pop",
+  "video": "PL8i2obsAMM",
+  "start": 38.15,
+  "end": 38.8,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:achievement"
+  ],
+  "gain": -3.0
+ },
+ {
+  "slot": "bag_rummage",
+  "video": "SiLVGLCgh7g",
+  "start": 3.5,
+  "end": 4.15,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:edit_bucket"
+  ]
+ },
+ {
+  "slot": "fahh",
+  "video": "VP6eZu3SAak",
+  "start": 0.89,
+  "end": 2.1,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:edit_wrong"
+  ],
+  "gain": -3.0
+ },
+ {
+  "slot": "dial_up",
+  "video": "yf_HewGcPAY",
+  "start": 7.9,
+  "end": 10.6,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:pc_post"
+  ]
+ },
+ {
+  "slot": "squeaky_toy",
+  "video": "scps4ddCQ-w",
+  "start": 0.4,
+  "end": 1.35,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:lucia_squeak"
+  ]
+ },
+ {
+  "slot": "dedrick_because_baby_remember",
+  "video": "wi1aPDQtNgw",
+  "start": 12.61,
+  "end": 17.2,
+  "text": "It's because the baby remember all the nut punches you gave his father.",
+  "who": "DEDRICK",
+  "events": [
+   "sound:gargle:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_hate_stupid_questions",
+  "video": "wi1aPDQtNgw",
+  "start": 51.09,
+  "end": 53.33,
+  "text": "I hate stupid questions.",
+  "who": "DEDRICK",
+  "events": [
+   "sound:gargle:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_love_trail_mix",
+  "video": "wi1aPDQtNgw",
+  "start": 62.83,
+  "end": 64.34,
+  "text": "Oh yeah, I love trail mix.",
+  "who": "DEDRICK",
+  "events": [
+   "sound:gargle:dedrick"
+  ]
+ },
+ {
+  "slot": "said_want_bone",
+  "video": "B8bnunyh5FM",
+  "start": 23.41,
+  "end": 26.91,
+  "text": "He said, you want a bone -in couch or you want a boneless couch?",
+  "who": "",
+  "events": [
+   "sound:gargle:dedrick"
+  ]
+ },
+ {
+  "slot": "laugh_short",
+  "video": "FmjTWQSDdgU",
+  "start": 24.65,
+  "end": 25.4,
+  "text": "",
+  "who": "",
+  "events": [
+   "sound:edit_laugh"
+  ]
+ },
+ {
+  "slot": "dedrick_couch_money",
+  "video": "B8bnunyh5FM",
+  "start": 11.2,
+  "end": 14.0,
+  "text": "And why didn't y'all tell me couch costs car money?",
+  "who": "DEDRICK",
+  "events": [
+   "seen:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_dry_smoothie",
+  "video": "wi1aPDQtNgw",
+  "start": 67.4,
+  "end": 70.3,
+  "text": "It's like a dry smoothie, right? It's a dry smoothie.",
+  "who": "DEDRICK",
+  "events": [
+   "seen:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_rain",
+  "video": "o9ceokGv_xs",
+  "start": 23.85,
+  "end": 27.85,
+  "text": "Is this country so weak? We don't know what the fuck rain looks like.",
+  "who": "DEDRICK",
+  "events": [
+   "seen:dedrick"
+  ]
+ },
+ {
+  "slot": "frankie_look_lovely",
+  "video": "2VEqxkhjD0o",
+  "start": 13.25,
+  "end": 15.9,
+  "text": "Doing okay? You look lovely.",
+  "who": "FRANKIE",
+  "events": [
+   "seen:frankie"
+  ]
+ },
+ {
+  "slot": "frankie_homies",
+  "video": "2VEqxkhjD0o",
+  "start": 16.15,
+  "end": 20.0,
+  "text": "Freeing my homies out of Penn State. They didn't do a damn thing wrong.",
+  "who": "FRANKIE",
+  "events": [
+   "seen:frankie"
+  ]
+ },
+ {
+  "slot": "frankie_turtle_racing",
+  "video": "2VEqxkhjD0o",
+  "start": 26.4,
+  "end": 31.5,
+  "text": "I watched turtle racing the other day with a girl that I met on the Hinge.",
+  "who": "FRANKIE",
+  "events": [
+   "seen:frankie"
+  ]
+ },
+ {
+  "slot": "pat_butterfingers",
+  "video": "FmjTWQSDdgU",
+  "start": 20.15,
+  "end": 24.9,
+  "text": "Other day I was playing catch with my nephew, and my brother dropped him. Butterfingers!",
+  "who": "PAT",
+  "events": [
+   "seen:pat"
+  ]
+ },
+ {
+  "slot": "pat_looking_for_somebody",
+  "video": "V6CO8KZXxWQ",
+  "start": 58.2,
+  "end": 63.95,
+  "text": "Things always scare the shit out of me. Till I see they're looking for somebody else.",
+  "who": "PAT",
+  "events": [
+   "seen:pat"
+  ]
+ },
+ {
+  "slot": "pat_need_a_dad",
+  "video": "hAEu1zqtW7Y",
+  "start": 2.85,
+  "end": 4.6,
+  "text": "I need a dad, Joe, please.",
+  "who": "PAT",
+  "events": [
+   "seen:pat"
+  ]
+ },
+ {
+  "slot": "pat_needed_to_be_said",
+  "video": "FmjTWQSDdgU",
+  "start": 64.25,
+  "end": 65.5,
+  "text": "Okay, thank you.",
+  "who": "PAT",
+  "events": [
+   "caught:pat"
+  ]
+ },
+ {
+  "slot": "pat_love_numbers",
+  "video": "V6CO8KZXxWQ",
+  "start": 82.3,
+  "end": 84.4,
+  "text": "I love numbers. Okay, thank you.",
+  "who": "PAT",
+  "events": [
+   "caught:pat"
+  ]
+ },
+ {
+  "slot": "donnell_this_desk",
+  "video": "OAVCqZGaUDk",
+  "start": 45.4,
+  "end": 48.3,
+  "text": "And I sat here, and we didn't have this desk.",
+  "who": "DONNELL",
+  "events": [
+   "seen:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_my_podcast",
+  "video": "OAVCqZGaUDk",
+  "start": 37.1,
+  "end": 39.6,
+  "text": "\"Donnell, could you come and do my podcast?\"",
+  "who": "DONNELL",
+  "events": [
+   "seen:donnell"
+  ]
+ },
+ {
+  "slot": "rogan_fangs",
+  "video": "SonLbRVSSsE",
+  "start": 19.05,
+  "end": 21.2,
+  "text": "He's got fangs, and he only eats vegetables.",
+  "who": "JOE ROGAN",
+  "events": [
+   "seen:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_geographic",
+  "video": "SonLbRVSSsE",
+  "start": 7.25,
+  "end": 11.2,
+  "text": "We're from National Geographic Society. We just come to make sure your baby's okay.",
+  "who": "JOE ROGAN",
+  "events": [
+   "seen:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_volcano",
+  "video": "QypAUQ_OEsk",
+  "start": 24.85,
+  "end": 26.65,
+  "text": "What, is there a fucking volcano in there?",
+  "who": "JOE ROGAN",
+  "events": [
+   "seen:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_52000",
+  "video": "QypAUQ_OEsk",
+  "start": 43.15,
+  "end": 45.0,
+  "text": "So 52,000 years from now?",
+  "who": "JOE ROGAN",
+  "events": [
+   "seen:rogan"
+  ]
+ },
+ {
+  "slot": "william_dr_pepper",
+  "video": "kFUPjcMUTRg",
+  "start": 54.2,
+  "end": 56.95,
+  "text": "I've also been cooking with Dr. Pepper, Tony.",
+  "who": "WILLIAM",
+  "events": [
+   "seen:william"
+  ]
+ },
+ {
+  "slot": "william_oreos",
+  "video": "kFUPjcMUTRg",
+  "start": 203.5,
+  "end": 207.3,
+  "text": "What's all over your shirt, Redban? Are those crumbs from Oreos?",
+  "who": "WILLIAM",
+  "events": [
+   "seen:william"
+  ]
+ },
+ {
+  "slot": "fiona_joke_hardest_part",
+  "video": "Pt7sYW1XGpg",
+  "start": 3.85,
+  "end": 30.8,
+  "text": "So I've been in a wheelchair for a few years now. And the most common question I get, people want to know what is the hardest part about living life from a wheelchair. And the hardest part is just how unaware everyone is of what a great s*** I have. Take my word for it.",
+  "who": "FIONA",
+  "events": [
+   "fiona:joke"
+  ]
+ },
+ {
+  "slot": "fiona_joke_walk",
+  "video": "Pt7sYW1XGpg",
+  "start": 31.7,
+  "end": 54.5,
+  "text": "Y'all know how men will brag about, like, ah, I f***ed her so good she couldn't walk the next day? Well, I'm looking for a man who can f*** me so good that I can.",
+  "who": "FIONA",
+  "events": [
+   "fiona:joke"
+  ]
+ },
+ {
+  "slot": "fiona_joke_baby",
+  "video": "Znkuo-qowq8",
+  "start": 12.7,
+  "end": 42.65,
+  "text": "He was sitting on the floor in front of me, maintaining eye contact. And in this moment, this f***ing baby decides to stand up and take his first steps. The disrespect. Why don't we f***ing learn how to read a room before we vlog? You know? I tripped him.",
+  "who": "FIONA",
+  "events": [
+   "fiona:joke"
+  ]
+ },
+ {
+  "slot": "fiona_joke_2x_speed",
+  "video": "eOz2gENNR-E",
+  "start": 6.8,
+  "end": 33.5,
+  "text": "All they're supposed to do is stop me from getting worse. So the question is, have you noticed nothing? And the only real evidence I have that it might be working is every time I post a video online, there are always hundreds of people that comment, if you put this in 2x speed, she's cured, you know?",
+  "who": "FIONA",
+  "events": [
+   "fiona:joke"
+  ]
+ },
+ {
+  "slot": "tony_looking_up",
+  "video": "kFUPjcMUTRg",
+  "start": 338.12,
+  "end": 341.2,
+  "text": "What could you possibly be looking up while he's doing that setup?",
+  "who": "TONY",
+  "events": [
+   "ignored:tony"
+  ]
+ },
+ {
+  "slot": "tony_suck_at_your_job",
+  "video": "kFUPjcMUTRg",
+  "start": 367.3,
+  "end": 368.4,
+  "text": "You suck at your job.",
+  "who": "TONY",
+  "events": [
+   "ignored:tony"
+  ]
+ },
+ {
+  "slot": "tony_all_you_do_is_bomb",
+  "video": "kFUPjcMUTRg",
+  "start": 371.2,
+  "end": 374.9,
+  "text": "Nobody gives a shit. All you do is bomb.",
+  "who": "TONY",
+  "events": [
+   "ignored:tony"
+  ]
+ },
+ {
+  "slot": "tony_crush_momentum",
+  "video": "kFUPjcMUTRg",
+  "start": 331.55,
+  "end": 336.7,
+  "text": "He will literally do anything to crush any momentum or setup of anything that anyone else has done.",
+  "who": "TONY",
+  "events": [
+   "seen:tony"
+  ]
+ },
+ {
+  "slot": "tony_vitamin_d",
+  "video": "GB73Y37MOKc",
+  "start": 16.5,
+  "end": 19.85,
+  "text": "He has a vitamin D deficiency, William. Be nice to him.",
+  "who": "TONY",
+  "events": [
+   "seen:tony"
+  ]
+ },
+ {
+  "slot": "tony_water_weight",
+  "video": "GB73Y37MOKc",
+  "start": 35.7,
+  "end": 39.3,
+  "text": "This is the first time Redban's ever lost water weight, everybody. It's exciting.",
+  "who": "TONY",
+  "events": [
+   "seen:tony"
+  ]
+ },
+ {
+  "slot": "tony_there_you_go",
+  "video": "kFUPjcMUTRg",
+  "start": 728.85,
+  "end": 730.0,
+  "text": "There you go.",
+  "who": "TONY",
+  "events": [
+   "pleased:tony"
+  ]
+ },
+ {
+  "slot": "tony_pulls_pat",
+  "video": "gK8jk_LB2AE",
+  "start": 0.85,
+  "end": 4.6,
+  "text": "Let's get another bucket pull up here. Make some noise for Pat O'Neill, everybody.",
+  "who": "TONY",
+  "events": [
+   "pulled:pat"
+  ]
+ },
+ {
+  "slot": "tony_pulls_dedrick",
+  "video": "DXfYf27iBdc",
+  "start": 59.25,
+  "end": 61.8,
+  "text": "Make some noise for Dedrick Flynn, everybody.",
+  "who": "TONY",
+  "events": [
+   "pulled:dedrick"
+  ]
+ },
+ {
+  "slot": "tony_pulls_frankie",
+  "video": "2VEqxkhjD0o",
+  "start": 0.0,
+  "end": 2.3,
+  "text": "Together for Frank Magoo!",
+  "who": "TONY",
+  "events": [
+   "pulled:frankie"
+  ]
+ },
+ {
+  "slot": "tony_out_here",
+  "video": "1FO06YVbYPw",
+  "start": 332.1,
+  "end": 334.6,
+  "text": "What in the world are you doing out here?",
+  "who": "TONY",
+  "events": [
+   "atDoor:tony",
+   "sound:tony_put_that_back:timmy"
+  ]
+ },
+ {
+  "slot": "tony_jesus_brian",
+  "video": "1FO06YVbYPw",
+  "start": 523.6,
+  "end": 525.3,
+  "text": "Jesus Christ, Brian!",
+  "who": "TONY",
+  "events": [
+   "atDoor:tony",
+   "ignored:tony"
+  ]
+ },
+ {
+  "slot": "tony_hit_the_sounds",
+  "video": "1FO06YVbYPw",
+  "start": 1202.95,
+  "end": 1205.7,
+  "text": "Can you hit the sound effects or something like that?",
+  "who": "TONY",
+  "events": [
+   "atDoor:tony"
+  ]
+ },
+ {
+  "slot": "tony_fucking_idiot",
+  "video": "1FO06YVbYPw",
+  "start": 712.4,
+  "end": 718.3,
+  "text": "Fucking idiot. Jesus Christ. Unbelievable, this fucking guy.",
+  "who": "TONY",
+  "events": [
+   "ignored:tony"
+  ]
+ },
+ {
+  "slot": "tony_stop_saying_it",
+  "video": "1FO06YVbYPw",
+  "start": 1145.95,
+  "end": 1148.5,
+  "text": "Whatever you're saying, stop saying it.",
+  "who": "TONY",
+  "events": [
+   "ignored:tony"
+  ]
+ },
+ {
+  "slot": "tony_french_toast",
+  "video": "1FO06YVbYPw",
+  "start": 603.3,
+  "end": 606.8,
+  "text": "Plays the French horn and the French toast, ladies and gentlemen.",
+  "who": "TONY",
+  "events": [
+   "seen:tony"
+  ]
+ },
+ {
+  "slot": "tony_boneless_ribs",
+  "video": "1FO06YVbYPw",
+  "start": 620.6,
+  "end": 623.1,
+  "text": "Plays the tromboneless ribs.",
+  "who": "TONY",
+  "events": [
+   "seen:tony"
+  ]
+ },
+ {
+  "slot": "tony_crumpet",
+  "video": "1FO06YVbYPw",
+  "start": 626.75,
+  "end": 629.3,
+  "text": "Plays the trumpet and the crumpet.",
+  "who": "TONY",
+  "events": [
+   "seen:tony"
+  ]
+ },
+ {
+  "slot": "tony_sesame_street",
+  "video": "1FO06YVbYPw",
+  "start": 369.6,
+  "end": 373.7,
+  "text": "When you were growing up, Sesame Street wasn't even paved yet.",
+  "who": "TONY",
+  "events": [
+   "seen:tony"
+  ]
+ },
+ {
+  "slot": "tony_self_destruct",
+  "video": "1FO06YVbYPw",
+  "start": 893.1,
+  "end": 897.1,
+  "text": "It's like you purposefully just self-destruct. It's almost incredible.",
+  "who": "TONY",
+  "events": [
+   "seen:tony",
+   "gameOver"
+  ]
+ },
+ {
+  "slot": "tony_audio_horrible",
+  "video": "1FO06YVbYPw",
+  "start": 1017.75,
+  "end": 1019.8,
+  "text": "The audio is horrible on this podcast.",
+  "who": "TONY",
+  "events": [
+   "seen:tony",
+   "cutterWrong"
+  ]
+ },
+ {
+  "slot": "tony_very_good_at_that",
+  "video": "1FO06YVbYPw",
+  "start": 1069.35,
+  "end": 1070.6,
+  "text": "Very good at that, Brian.",
+  "who": "TONY",
+  "events": [
+   "pleased:tony"
+  ]
+ },
+ {
+  "slot": "tony_thats_redban",
+  "video": "1FO06YVbYPw",
+  "start": 37.4,
+  "end": 40.2,
+  "text": "Unbelievable. That's Brian Redban, everybody.",
+  "who": "TONY",
+  "events": [
+   "gameOver"
+  ]
+ },
+ {
+  "slot": "pat_folks_shout",
+  "video": "gK8jk_LB2AE",
+  "start": 11.5,
+  "end": 12.4,
+  "text": "Folks!",
+  "who": "PAT",
+  "events": [
+   "atDoor:pat"
+  ]
+ },
+ {
+  "slot": "pat_sneak_up",
+  "video": "gK8jk_LB2AE",
+  "start": 79.6,
+  "end": 82.3,
+  "text": "Fucking sneak up behind them!",
+  "who": "PAT",
+  "events": [
+   "atDoor:pat"
+  ]
+ },
+ {
+  "slot": "pat_cant_be_homeless",
+  "video": "gK8jk_LB2AE",
+  "start": 278.5,
+  "end": 279.95,
+  "text": "I can't be homeless. I'm sorry.",
+  "who": "PAT",
+  "events": [
+   "seen:pat",
+   "atDoor:pat"
+  ]
+ },
+ {
+  "slot": "pat_more_than_anything",
+  "video": "gK8jk_LB2AE",
+  "start": 367.2,
+  "end": 368.8,
+  "text": "More than anything in the world.",
+  "who": "PAT",
+  "events": [
+   "seen:pat",
+   "caught:pat"
+  ]
+ },
+ {
+  "slot": "pat_how_about_you",
+  "video": "gK8jk_LB2AE",
+  "start": 99.2,
+  "end": 101.0,
+  "text": "Eh, alright. How about you?",
+  "who": "PAT",
+  "events": [
+   "atDoor:pat"
+  ]
+ },
+ {
+  "slot": "dedrick_get_in_there",
+  "video": "B8bnunyh5FM",
+  "start": 72.95,
+  "end": 74.65,
+  "text": "Right, how am I gonna get in there?",
+  "who": "DEDRICK",
+  "events": [
+   "atDoor:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_not_ready",
+  "video": "B8bnunyh5FM",
+  "start": 4.55,
+  "end": 6.05,
+  "text": "I was not ready for this.",
+  "who": "DEDRICK",
+  "events": [
+   "atDoor:dedrick",
+   "blocked:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_woo_woo",
+  "video": "o9ceokGv_xs",
+  "start": 34.1,
+  "end": 35.5,
+  "text": "You hit the woo, woo, woo.",
+  "who": "DEDRICK",
+  "events": [
+   "sound:gargle:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_get_to_see_it",
+  "video": "wi1aPDQtNgw",
+  "start": 25.0,
+  "end": 26.65,
+  "text": "Now you get to see it.",
+  "who": "DEDRICK",
+  "events": [
+   "sound:gargle:dedrick",
+   "atDoor:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_trail_mix_popping",
+  "video": "wi1aPDQtNgw",
+  "start": 82.3,
+  "end": 83.6,
+  "text": "And trail mix is popping.",
+  "who": "DEDRICK",
+  "events": [
+   "sound:gargle:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_shit_from_outside",
+  "video": "wi1aPDQtNgw",
+  "start": 92.45,
+  "end": 94.0,
+  "text": "It's just shit from outside.",
+  "who": "DEDRICK",
+  "events": [
+   "sound:gargle:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_license",
+  "video": "o9ceokGv_xs",
+  "start": 8.95,
+  "end": 10.55,
+  "text": "I finally got my license back good.",
+  "who": "DEDRICK",
+  "events": [
+   "sound:gargle:dedrick"
+  ]
+ },
+ {
+  "slot": "frankie_woken_monster",
+  "video": "iMdHyHomUgo",
+  "start": 8.6,
+  "end": 12.1,
+  "text": "You've woken up a monster. You have no idea.",
+  "who": "FRANKIE",
+  "events": [
+   "atDoor:frankie",
+   "caught:frankie"
+  ]
+ },
+ {
+  "slot": "frankie_until_now",
+  "video": "iMdHyHomUgo",
+  "start": 12.1,
+  "end": 14.95,
+  "text": "I wasn't even entertaining comedy until now.",
+  "who": "FRANKIE",
+  "events": [
+   "atDoor:frankie"
+  ]
+ },
+ {
+  "slot": "frankie_craziest",
+  "video": "2VEqxkhjD0o",
+  "start": 60.4,
+  "end": 63.65,
+  "text": "It was just the craziest experience of my life. It really was.",
+  "who": "FRANKIE",
+  "events": [
+   "blocked:frankie",
+   "seen:frankie"
+  ]
+ },
+ {
+  "slot": "donnell_shut_up",
+  "video": "qJ9m5NlP1ps",
+  "start": 318.0,
+  "end": 319.0,
+  "text": "Shut the fuck up!",
+  "who": "DONNELL",
+  "events": [
+   "ignored:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_stop_touching",
+  "video": "qJ9m5NlP1ps",
+  "start": 319.8,
+  "end": 321.15,
+  "text": "Stop touching me!",
+  "who": "DONNELL",
+  "events": [
+   "ignored:donnell",
+   "atDoor:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_tissue",
+  "video": "qJ9m5NlP1ps",
+  "start": 351.9,
+  "end": 353.7,
+  "text": "Can I get a tissue?",
+  "who": "DONNELL",
+  "events": [
+   "atDoor:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_over_for_me",
+  "video": "qJ9m5NlP1ps",
+  "start": 537.5,
+  "end": 540.1,
+  "text": "It's over for me, Tony. It really is.",
+  "who": "DONNELL",
+  "events": [
+   "atDoor:donnell",
+   "seen:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_comeback",
+  "video": "qJ9m5NlP1ps",
+  "start": 541.75,
+  "end": 543.5,
+  "text": "I thought this was the comeback, Tony.",
+  "who": "DONNELL",
+  "events": [
+   "seen:donnell",
+   "atDoor:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_set_me_up",
+  "video": "qJ9m5NlP1ps",
+  "start": 133.65,
+  "end": 136.45,
+  "text": "I was trying to be nice, so you set me up, son.",
+  "who": "DONNELL",
+  "events": [
+   "ignored:donnell",
+   "caught:donnell"
+  ]
+ },
+ {
+  "slot": "rogan_expert",
+  "video": "PvtQjT3OyD8",
+  "start": 6.9,
+  "end": 9.3,
+  "text": "How about you let him answer, since he's the fucking expert?",
+  "who": "JOE ROGAN",
+  "events": [
+   "restless:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_boom",
+  "video": "TsFTwjPIqjI",
+  "start": 3.6,
+  "end": 6.4,
+  "text": "Three, two, one, boom!",
+  "who": "JOE ROGAN",
+  "events": [
+   "charging:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_pull_up_bail",
+  "video": "TsFTwjPIqjI",
+  "start": 106.5,
+  "end": 108.9,
+  "text": "Everybody's got to be able to just pull up and bail.",
+  "who": "JOE ROGAN",
+  "events": [
+   "blocked:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_werewolf_movie",
+  "video": "l33dTQBW43w",
+  "start": 5.5,
+  "end": 9.8,
+  "text": "A good werewolf movie. It's been a long time.",
+  "who": "JOE ROGAN",
+  "events": [
+   "seen:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_too_big",
+  "video": "l33dTQBW43w",
+  "start": 22.1,
+  "end": 24.2,
+  "text": "When Rick Baker saw it, he said it's too big.",
+  "who": "JOE ROGAN",
+  "events": [
+   "seen:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_hungry_wolves",
+  "video": "2Pl0f_b8PqA",
+  "start": 160.7,
+  "end": 165.5,
+  "text": "Those guys are just hungry wolves, sniffing the phone line for weakness.",
+  "who": "JOE ROGAN",
+  "events": [
+   "seen:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_whats_wrong",
+  "video": "2Pl0f_b8PqA",
+  "start": 200.7,
+  "end": 202.3,
+  "text": "What's wrong? What's wrong?",
+  "who": "JOE ROGAN",
+  "events": [
+   "atDoor:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_panic",
+  "video": "2Pl0f_b8PqA",
+  "start": 91.45,
+  "end": 95.3,
+  "text": "I fucking panic. I panic and I give in.",
+  "who": "JOE ROGAN",
+  "events": [
+   "calmed:rogan"
+  ]
+ },
+ {
+  "slot": "william_extra_one",
+  "video": "kFUPjcMUTRg",
+  "start": 1091.5,
+  "end": 1095.5,
+  "text": "I got an extra one for you, Redban, you piece of shit.",
+  "who": "WILLIAM",
+  "events": [
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_dolphin",
+  "video": "kFUPjcMUTRg",
+  "start": 952.4,
+  "end": 956.3,
+  "text": "What, are we going to hear about the dolphin pussy again? You dumbass.",
+  "who": "WILLIAM",
+  "events": [
+   "seen:william",
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_shaking_head",
+  "video": "GB73Y37MOKc",
+  "start": 0.0,
+  "end": 4.3,
+  "text": "Why are you shaking your head, Redban, you dumbass? You look dumber than ever over there.",
+  "who": "WILLIAM",
+  "events": [
+   "seen:william",
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "adam_sleeper_hold",
+  "video": "rPvBPodP7Ds",
+  "start": 760.95,
+  "end": 764.4,
+  "text": "If you play that fucking cat, Redban, I'll put you in a fucking sleeper hold.",
+  "who": "ADAM",
+  "events": [
+   "sound:adam_ray:adam"
+  ]
+ },
+ {
+  "slot": "adam_dont_fuck_with_me",
+  "video": "rPvBPodP7Ds",
+  "start": 63.9,
+  "end": 65.2,
+  "text": "Don't fuck with me, motherfucker.",
+  "who": "ADAM",
+  "events": [
+   "sound:adam_ray:adam"
+  ]
+ },
+ {
+  "slot": "adam_get_out_of_here",
+  "video": "rPvBPodP7Ds",
+  "start": 849.6,
+  "end": 851.75,
+  "text": "Oh, get the fuck out of here.",
+  "who": "ADAM",
+  "events": [
+   "sound:adam_ray:adam"
+  ]
+ },
+ {
+  "slot": "adam_lets_go",
+  "video": "rPvBPodP7Ds",
+  "start": 916.5,
+  "end": 919.9,
+  "text": "Let's fucking go. Let's fucking go.",
+  "who": "ADAM",
+  "events": [
+   "sound:adam_ray:adam"
+  ]
+ },
+ {
+  "slot": "jd_happy_easter",
+  "video": "ICxnbBWtZ8w",
+  "start": 264.7,
+  "end": 270.5,
+  "text": "I just drunk drove my family home. Not a single issue. Happy Easter.",
+  "who": "JD",
+  "events": [
+   "visit:jd"
+  ]
+ },
+ {
+  "slot": "jd_window",
+  "video": "ICxnbBWtZ8w",
+  "start": 1345.6,
+  "end": 1356.7,
+  "text": "A woman bending over is a window to the future. A man bending over is a window to the past.",
+  "who": "JD",
+  "events": [
+   "visit:jd"
+  ]
+ },
+ {
+  "slot": "jd_angus",
+  "video": "ICxnbBWtZ8w",
+  "start": 1320.3,
+  "end": 1336.4,
+  "text": "This is a poem called Angus. Who is a flash in the pan now, cunt? I hear you've given up and now you're managing a restaurant.",
+  "who": "JD",
+  "events": [
+   "visit:jd"
+  ]
+ },
+ {
+  "slot": "jd_mediocrity",
+  "video": "ICxnbBWtZ8w",
+  "start": 1187.8,
+  "end": 1204.7,
+  "text": "I take my mediocrity and run it down the field. I can't believe that they keep giving me the fucking ball. I am not going to pass it. It is not that sort of game.",
+  "who": "JD",
+  "events": [
+   "winPoem"
+  ]
+ },
+ {
+  "slot": "jd_amateur_theatre",
+  "video": "ICxnbBWtZ8w",
+  "start": 1437.7,
+  "end": 1455.2,
+  "text": "It takes a certain amount of love and decency to watch a poetry reading or amateur theatre, and to get something out of it, and not sneer, and not hate the smallness of it all. I don't personally have it in me.",
+  "who": "JD",
+  "events": [
+   "winPoem"
+  ]
+ },
+ {
+  "slot": "jd_nixon",
+  "video": "ICxnbBWtZ8w",
+  "start": 716.5,
+  "end": 735.4,
+  "text": "Richard Milhous Nixon was a truly great man, and I wish he had been told that more often. Because people were cruel to Richard Milhous Nixon, whose only crime was loving America too much.",
+  "who": "JD",
+  "events": [
+   "winPoem"
+  ]
+ },
+ {
+  "slot": "tony_pulls_donnell",
+  "video": "HRkJRG8UbXk",
+  "start": 370.3,
+  "end": 372.65,
+  "text": "The great Donnell Rawlings!",
+  "who": "TONY",
+  "events": [
+   "pulled:donnell"
+  ]
+ },
+ {
+  "slot": "tony_pulls_rogan",
+  "video": "tXW0SFv1C-U",
+  "start": 197.7,
+  "end": 201.42,
+  "text": "Austin's own! Make some fucking noise for Joe Rogan!",
+  "who": "TONY",
+  "events": [
+   "pulled:rogan"
+  ]
+ },
+ {
+  "slot": "donnell_worst_guest",
+  "video": "HRkJRG8UbXk",
+  "start": 372.75,
+  "end": 380.3,
+  "text": "I am so happy to be ranked the worst guest in the history of the Kill Tony universe.",
+  "who": "DONNELL",
+  "events": [
+   "seen:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_this_title",
+  "video": "HRkJRG8UbXk",
+  "start": 381.2,
+  "end": 384.1,
+  "text": "I worked years to get this title.",
+  "who": "DONNELL",
+  "events": [
+   "pleased:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_allergic",
+  "video": "HRkJRG8UbXk",
+  "start": 398.8,
+  "end": 403.4,
+  "text": "You have single-handedly made me allergic to everything white, Tony.",
+  "who": "DONNELL",
+  "events": [
+   "seen:donnell",
+   "caught:donnell"
+  ]
+ },
+ {
+  "slot": "redban_live_from",
+  "video": "HRkJRG8UbXk",
+  "start": 36.6,
+  "end": 43.33,
+  "text": "Hey, this is Redban, coming to you live from the Comedy Mothership here in Austin, Texas, for a brand new episode of Kill Tony.",
+  "who": "REDBAN",
+  "events": [
+   "nightIntro:1"
+  ]
+ },
+ {
+  "slot": "tony_absolute_chaos",
+  "video": "HRkJRG8UbXk",
+  "start": 282.47,
+  "end": 289.86,
+  "text": "One of them known for absolute chaos, known for absolutely running off sometimes.",
+  "who": "TONY",
+  "events": [
+   "nightIntro:2"
+  ]
+ },
+ {
+  "slot": "tony_joe_of_the_jre",
+  "video": "tXW0SFv1C-U",
+  "start": 247.69,
+  "end": 253.2,
+  "text": "And Joe Rogan of the JRE, the number one show around the world.",
+  "who": "TONY",
+  "events": [
+   "nightIntro:3"
+  ]
+ },
+ {
+  "slot": "tony_best_night",
+  "video": "tXW0SFv1C-U",
+  "start": 78.93,
+  "end": 81.86,
+  "text": "Who's ready for the best fucking night of their lives, huh?",
+  "who": "TONY",
+  "events": [
+   "nightIntro:4",
+   "nightIntro:6"
+  ]
+ },
+ {
+  "slot": "tony_start_the_show",
+  "video": "HRkJRG8UbXk",
+  "start": 255.05,
+  "end": 258.36,
+  "text": "You guys ready to start tonight's fucking show or what?",
+  "who": "TONY",
+  "events": [
+   "nightIntro:4"
+  ]
+ },
+ {
+  "slot": "tony_best_band",
+  "video": "tXW0SFv1C-U",
+  "start": 123.81,
+  "end": 126.75,
+  "text": "How about one more time for the best damn band in the land!",
+  "who": "TONY",
+  "events": [
+   "winBow"
+  ]
+ },
+ {
+  "slot": "shane_wake_up",
+  "video": "crOZlPH7SfQ",
+  "start": 549.95,
+  "end": 552.4,
+  "text": "Come on, folks! Wake up!",
+  "who": "SHANE",
+  "events": [
+   "shane:coming"
+  ]
+ },
+ {
+  "slot": "shane_stay_with_us",
+  "video": "crOZlPH7SfQ",
+  "start": 573.1,
+  "end": 575.1,
+  "text": "Stay with us, people! Come on! Damn, dude.",
+  "who": "SHANE",
+  "events": [
+   "shane:coming"
+  ]
+ },
+ {
+  "slot": "shane_gotta_stop",
+  "video": "crOZlPH7SfQ",
+  "start": 620.9,
+  "end": 622.9,
+  "text": "We gotta stop this motherfucker!",
+  "who": "SHANE",
+  "events": [
+   "shane:coming"
+  ]
+ },
+ {
+  "slot": "shane_what_are_you_doing",
+  "video": "crOZlPH7SfQ",
+  "start": 267.35,
+  "end": 268.7,
+  "text": "What are you doing?",
+  "who": "SHANE",
+  "events": [
+   "shane:looking",
+   "caught:shane"
+  ]
+ },
+ {
+  "slot": "shane_he_wishes",
+  "video": "cWiuCRo7nbE",
+  "start": 393.45,
+  "end": 396.6,
+  "text": "This guy, he wishes I even touched him once.",
+  "who": "SHANE",
+  "events": [
+   "shane:leave"
+  ]
+ },
+ {
+  "slot": "shane_couple_drinks",
+  "video": "cWiuCRo7nbE",
+  "start": 407.85,
+  "end": 413.1,
+  "text": "I had a couple drinks. I get a little hazy. I touch some guys. I touch some guys sometimes.",
+  "who": "SHANE",
+  "events": [
+   "seen:shane"
+  ]
+ },
+ {
+  "slot": "shane_irish",
+  "video": "crOZlPH7SfQ",
+  "start": 465.75,
+  "end": 471.9,
+  "text": "Pretty glaringly Irish, but whatever. You don't see me wearing shirts about it.",
+  "who": "SHANE",
+  "events": [
+   "seen:shane"
+  ]
+ },
+ {
+  "slot": "shane_worst_night",
+  "video": "crOZlPH7SfQ",
+  "start": 263.8,
+  "end": 265.9,
+  "text": "This is the worst night of this guy's life.",
+  "who": "SHANE",
+  "events": [
+   "caught:shane"
+  ]
+ },
+ {
+  "slot": "tony_shane_gillis",
+  "video": "crOZlPH7SfQ",
+  "start": 331.05,
+  "end": 334.3,
+  "text": "Ladies and gentlemen, Shane Gillis!",
+  "who": "TONY",
+  "events": [
+   "nightIntro:5"
+  ]
+ },
+ {
+  "slot": "hans_firefighters",
+  "video": "Yxk045edpKA",
+  "start": 83.9,
+  "end": 100.3,
+  "text": "I saw an ad for firefighters, and it had an Asian dude and a woman. If I'm ever in a fire, and I see an Asian dude and a woman come in to rescue me, I'm going to kill myself.",
+  "who": "HANS",
+  "events": [
+   "visit:hans"
+  ]
+ },
+ {
+  "slot": "hans_wrong_family",
+  "video": "Yxk045edpKA",
+  "start": 164.8,
+  "end": 181.2,
+  "text": "Just got back from Korea. If you thought we all looked the same before the pandemic, try telling us apart with masks on. I was living with the wrong family for three days.",
+  "who": "HANS",
+  "events": [
+   "visit:hans"
+  ]
+ },
+ {
+  "slot": "hans_harvard",
+  "video": "Yxk045edpKA",
+  "start": 396.9,
+  "end": 406.3,
+  "text": "As you can tell by my confidence, I'm dating a white woman. It's pretty impressive for me. It's like one of you guys getting into Harvard.",
+  "who": "HANS",
+  "events": [
+   "visit:hans"
+  ]
+ },
+ {
+  "slot": "hans_no_ass",
+  "video": "Yxk045edpKA",
+  "start": 484.2,
+  "end": 503.6,
+  "text": "But yeah, I'm working out right now because I have no ass. Yeah, it sucks having no ass. My underwear is touching my butthole right now. Yeah, I sat on a quarter. It penetrated me.",
+  "who": "HANS",
+  "events": [
+   "visit:hans"
+  ]
+ },
+ {
+  "slot": "ari_draft",
+  "video": "CwPH12ggKeU",
+  "start": 30.2,
+  "end": 51.0,
+  "text": "Just yesterday, you guys know that America raised its age limit to 42 for the draft. And prior marijuana convictions don't matter. Wow, what an army you're building. Bunch of 40-year-old losers.",
+  "who": "ARI MATTI",
+  "events": [
+   "visit:ari"
+  ]
+ },
+ {
+  "slot": "ari_everyone_goes",
+  "video": "CwPH12ggKeU",
+  "start": 56.0,
+  "end": 70.1,
+  "text": "You know, in Estonia, we don't have any limits. We have compulsory military service. We're too small to pick. Everyone goes. Wheelchair people. We send them. Oh yeah, we put a grenade in your lap.",
+  "who": "ARI MATTI",
+  "events": [
+   "visit:ari"
+  ]
+ },
+ {
+  "slot": "fiona_threat",
+  "video": "lZ9Cv3AnlWo",
+  "start": 94.6,
+  "end": 97.6,
+  "text": "That's not a joke, that's a threat.",
+  "who": "FIONA",
+  "events": [
+   "fiona:arrive",
+   "fiona:turnAway"
+  ]
+ },
+ {
+  "slot": "fiona_anyone_can_do_it",
+  "video": "lsfgwRZwkbY",
+  "start": 260.9,
+  "end": 262.9,
+  "text": "Anyone can do it.",
+  "who": "FIONA",
+  "events": [
+   "fiona:turnAway"
+  ]
+ },
+ {
+  "slot": "fiona_army_crawl",
+  "video": "lsfgwRZwkbY",
+  "start": 277.4,
+  "end": 281.8,
+  "text": "No, I think I'm just going to, like, army crawl or something.",
+  "who": "FIONA",
+  "events": [
+   "fiona:leave"
+  ]
+ },
+ {
+  "slot": "fiona_crawled_away",
+  "video": "lsfgwRZwkbY",
+  "start": 446.2,
+  "end": 450.0,
+  "text": "No, I army crawled away from him.",
+  "who": "FIONA",
+  "events": [
+   "fiona:leave"
+  ]
+ },
+ {
+  "slot": "fiona_make_a_wish",
+  "video": "lsfgwRZwkbY",
+  "start": 112.8,
+  "end": 122.8,
+  "text": "I really used the hell out of my Make-A-Wish. I'm marrying John Cena.",
+  "who": "FIONA",
+  "events": [
+   "seen:fiona"
+  ]
+ },
+ {
+  "slot": "fiona_teach_him",
+  "video": "lsfgwRZwkbY",
+  "start": 303.1,
+  "end": 306.6,
+  "text": "I'm excited to teach him how to use it.",
+  "who": "FIONA",
+  "events": [
+   "seen:fiona"
+  ]
+ },
+ {
+  "slot": "rogan_fangs_designed",
+  "video": "SonLbRVSSsE",
+  "start": 22.4,
+  "end": 24.35,
+  "text": "Only designed to fuck you up!",
+  "who": "JOE ROGAN",
+  "events": [
+   "atDoor:rogan",
+   "caught:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_broke_its_back",
+  "video": "6bSwif8KzWI",
+  "start": 34.85,
+  "end": 38.95,
+  "text": "The bear caught up to the moose and broke its back with a slap.",
+  "who": "JOE ROGAN",
+  "events": [
+   "restless:rogan",
+   "seen:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_moose_is_fucked",
+  "video": "6bSwif8KzWI",
+  "start": 41.3,
+  "end": 43.0,
+  "text": "And the moose is fucked.",
+  "who": "JOE ROGAN",
+  "events": [
+   "caught:rogan"
+  ]
+ },
+ {
+  "slot": "shane_on_the_road",
+  "video": "crOZlPH7SfQ",
+  "start": 515.45,
+  "end": 518.2,
+  "text": "What the fuck are you doing out on the road?",
+  "who": "SHANE",
+  "events": [
+   "shane:looking"
+  ]
+ },
+ {
+  "slot": "shane_italian",
+  "video": "crOZlPH7SfQ",
+  "start": 441.7,
+  "end": 446.0,
+  "text": "Who the fuck wants to be Italian? It's a crazy race to appropriate.",
+  "who": "SHANE",
+  "events": [
+   "seen:shane"
+  ]
+ },
+ {
+  "slot": "william_real_sweet",
+  "video": "kFUPjcMUTRg",
+  "start": 99.79,
+  "end": 101.88,
+  "text": "But thanks, Redban. You're real sweet.",
+  "who": "WILLIAM",
+  "events": [
+   "blocked:william"
+  ]
+ },
+ {
+  "slot": "william_dont_do_this",
+  "video": "kFUPjcMUTRg",
+  "start": 516.32,
+  "end": 519.43,
+  "text": "Don't do this to me on the fucking ending, man.",
+  "who": "WILLIAM",
+  "events": [
+   "blocked:william"
+  ]
+ },
+ {
+  "slot": "william_worse_than_ever",
+  "video": "kFUPjcMUTRg",
+  "start": 502.24,
+  "end": 504.83,
+  "text": "Fucking idiot. You look worse than ever.",
+  "who": "WILLIAM",
+  "events": [
+   "caught:william"
+  ]
+ },
+ {
+  "slot": "tony_thank_you_brian",
+  "video": "1FO06YVbYPw",
+  "start": 703.13,
+  "end": 706.34,
+  "text": "Thank you, Brian. Thank you.",
+  "who": "TONY",
+  "events": [
+   "pleased:tony"
+  ]
+ },
+ {
+  "slot": "shane_juicing",
+  "video": "crOZlPH7SfQ",
+  "start": 540.65,
+  "end": 543.0,
+  "text": "I'm sorry, I thought you were juicing those things up.",
+  "who": "SHANE",
+  "events": [
+   "shane:leave"
+  ]
+ },
+ {
+  "slot": "heidi_creepy",
+  "video": "DRXuO9tD3Hi",
+  "start": 13.85,
+  "end": 16.5,
+  "text": "You are literally the only one who's ever been creepy.",
+  "who": "HEIDI",
+  "events": [
+   "heidi:found"
+  ]
+ },
+ {
+  "slot": "heidi_stop_doing_that",
+  "video": "pPGXbaNqU4I",
+  "start": 1172.5,
+  "end": 1175.05,
+  "text": "Just stop doing that. Just shut up.",
+  "who": "HEIDI",
+  "events": [
+   "heidi:found"
+  ]
+ },
+ {
+  "slot": "heidi_jamaica",
+  "video": "DRXuO9tD3Hi",
+  "start": 28.05,
+  "end": 32.45,
+  "text": "I'm not going to Jamaica with you, okay? For the millionth time!",
+  "who": "HEIDI",
+  "events": [
+   "heidi:found"
+  ]
+ },
+ {
+  "slot": "heidi_fantastic",
+  "video": "pPGXbaNqU4I",
+  "start": 2881.1,
+  "end": 2887.2,
+  "text": "You look fantastic. I absolutely love every time you come out, you look better and better. You're so photogenic.",
+  "who": "HEIDI",
+  "events": [
+   "visit:heidi"
+  ]
+ },
+ {
+  "slot": "heidi_makeup_artist",
+  "video": "pPGXbaNqU4I",
+  "start": 2877.2,
+  "end": 2879.15,
+  "text": "We have the same makeup artist.",
+  "who": "HEIDI",
+  "events": [
+   "visit:heidi"
+  ]
+ },
+ {
+  "slot": "heidi_love_you",
+  "video": "pPGXbaNqU4I",
+  "start": 5093.7,
+  "end": 5094.85,
+  "text": "I do love you.",
+  "who": "HEIDI",
+  "events": [
+   "heidi:calm"
+  ],
+  "gain": 10.0
+ },
+ {
+  "slot": "heidi_better",
+  "video": "pPGXbaNqU4I",
+  "start": 2882.55,
+  "end": 2885.75,
+  "text": "I absolutely love every time you come out, you look better and better.",
+  "who": "HEIDI",
+  "events": [
+   "heidi:calm"
+  ]
+ },
+ {
+  "slot": "heidi_roof",
+  "video": "pPGXbaNqU4I",
+  "start": 710.0,
+  "end": 712.7,
+  "text": "Tony, did you sign up to get thrown off the roof?",
+  "who": "HEIDI",
+  "events": [
+   "heidi:calm"
+  ]
+ },
+ {
+  "slot": "dedrick_miss_you",
+  "video": "rI6ZMsG0z-Y",
+  "start": 182.52,
+  "end": 183.92,
+  "text": "I fucking miss you.",
+  "who": "DEDRICK",
+  "events": [
+   "atDoor:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_call_me",
+  "video": "WS-Matoi_QA",
+  "start": 228.44,
+  "end": 229.33,
+  "text": "What'd you call me?",
+  "who": "DEDRICK",
+  "events": [
+   "atDoor:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_name_wrong",
+  "video": "WS-Matoi_QA",
+  "start": 244.31,
+  "end": 245.47,
+  "text": "You called my name wrong.",
+  "who": "DEDRICK",
+  "events": [
+   "atDoor:dedrick",
+   "caught:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_know_everything",
+  "video": "WS-Matoi_QA",
+  "start": 506.36,
+  "end": 507.75,
+  "text": "Now I know everything.",
+  "who": "DEDRICK",
+  "events": [
+   "atDoor:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_escaped",
+  "video": "Cx4viR1mPCU",
+  "start": 143.21,
+  "end": 146.54,
+  "text": "I escaped Boston to come here.",
+  "who": "DEDRICK",
+  "events": [
+   "atDoor:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_dont_care",
+  "video": "WS-Matoi_QA",
+  "start": 296.87,
+  "end": 297.96,
+  "text": "I don't care. I don't care.",
+  "who": "DEDRICK",
+  "events": [
+   "blocked:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_baked_beans",
+  "video": "WS-Matoi_QA",
+  "start": 309.69,
+  "end": 310.99,
+  "text": "Fuck baked beans.",
+  "who": "DEDRICK",
+  "events": [
+   "blocked:dedrick",
+   "sound:gargle:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_done",
+  "video": "rI6ZMsG0z-Y",
+  "start": 162.68,
+  "end": 164.13,
+  "text": "I'm done. I'm done.",
+  "who": "DEDRICK",
+  "events": [
+   "blocked:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_tired",
+  "video": "Cx4viR1mPCU",
+  "start": 279.39,
+  "end": 280.89,
+  "text": "I'm so fucking tired.",
+  "who": "DEDRICK",
+  "events": [
+   "blocked:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_gone",
+  "video": "Cx4viR1mPCU",
+  "start": 125.32,
+  "end": 126.96,
+  "text": "That's my time. I'm gone.",
+  "who": "DEDRICK",
+  "events": [
+   "blocked:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_be_ready",
+  "video": "WS-Matoi_QA",
+  "start": 592.26,
+  "end": 594.61,
+  "text": "You got to be ready when your name is called.",
+  "who": "DEDRICK",
+  "events": [
+   "caught:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_done_with_you",
+  "video": "08Y6mIKLElY",
+  "start": 233.02,
+  "end": 234.09,
+  "text": "I'm done with you.",
+  "who": "DEDRICK",
+  "events": [
+   "blocked:dedrick",
+   "caught:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_struggle",
+  "video": "WS-Matoi_QA",
+  "start": 73.03,
+  "end": 74.13,
+  "text": "You don't know the struggle.",
+  "who": "DEDRICK",
+  "events": [
+   "sound:gargle:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_hard_week",
+  "video": "WS-Matoi_QA",
+  "start": 75.02,
+  "end": 76.64,
+  "text": "I been having a hard week.",
+  "who": "DEDRICK",
+  "events": [
+   "sound:gargle:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_money",
+  "video": "rI6ZMsG0z-Y",
+  "start": 380.56,
+  "end": 381.81,
+  "text": "I'm making so much money.",
+  "who": "DEDRICK",
+  "events": [
+   "sound:gargle:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_wrong",
+  "video": "08Y6mIKLElY",
+  "start": 120.57,
+  "end": 121.77,
+  "text": "That shit is wrong.",
+  "who": "DEDRICK",
+  "events": [
+   "sound:gargle:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_test",
+  "video": "rI6ZMsG0z-Y",
+  "start": 146.86,
+  "end": 149.27,
+  "text": "That's not a test they give humans.",
+  "who": "DEDRICK",
+  "events": [
+   "seen:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_drugs",
+  "video": "rI6ZMsG0z-Y",
+  "start": 201.1,
+  "end": 203.53,
+  "text": "But it is better than drugs. I used to sell them.",
+  "who": "DEDRICK",
+  "events": [
+   "seen:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_tv_wars",
+  "video": "Cx4viR1mPCU",
+  "start": 81.32,
+  "end": 86.8,
+  "text": "I survived the big booty TV remote wars of the 90s.",
+  "who": "DEDRICK",
+  "events": [
+   "seen:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_stole_it",
+  "video": "08Y6mIKLElY",
+  "start": 96.84,
+  "end": 98.93,
+  "text": "Nobody came, so I stole it.",
+  "who": "DEDRICK",
+  "events": [
+   "seen:dedrick"
+  ]
+ },
+ {
+  "slot": "dedrick_cute",
+  "video": "08Y6mIKLElY",
+  "start": 220.3,
+  "end": 223.96,
+  "text": "This chain was on Amazon. I make it look good because I'm cute.",
+  "who": "DEDRICK",
+  "events": [
+   "seen:dedrick"
+  ]
+ },
+ {
+  "slot": "frankie_better",
+  "video": "waPaa8SAxlM",
+  "start": 90.2,
+  "end": 93.02,
+  "text": "It's so much better than the last time I was up here.",
+  "who": "FRANKIE",
+  "events": [
+   "atDoor:frankie"
+  ]
+ },
+ {
+  "slot": "frankie_saw_you_all",
+  "video": "waPaa8SAxlM",
+  "start": 220.62,
+  "end": 222.32,
+  "text": "As soon as I saw you all, I was like, no.",
+  "who": "FRANKIE",
+  "events": [
+   "blocked:frankie"
+  ]
+ },
+ {
+  "slot": "frankie_garbage",
+  "video": "waPaa8SAxlM",
+  "start": 211.22,
+  "end": 213.59,
+  "text": "The jokes that I had written down were just garbage.",
+  "who": "FRANKIE",
+  "events": [
+   "blocked:frankie"
+  ]
+ },
+ {
+  "slot": "frankie_love_all",
+  "video": "waPaa8SAxlM",
+  "start": 70.06,
+  "end": 75.01,
+  "text": "I love all of you.",
+  "who": "FRANKIE",
+  "events": [
+   "blocked:frankie",
+   "caught:frankie"
+  ]
+ },
+ {
+  "slot": "frankie_parlay",
+  "video": "waPaa8SAxlM",
+  "start": 171.52,
+  "end": 175.59,
+  "text": "If you parlay them a lot longer than you would think.",
+  "who": "FRANKIE",
+  "events": [
+   "seen:frankie"
+  ]
+ },
+ {
+  "slot": "frankie_crackheads",
+  "video": "waPaa8SAxlM",
+  "start": 138.86,
+  "end": 142.29,
+  "text": "I remember when this show was a bunch of crackheads coming in from California.",
+  "who": "FRANKIE",
+  "events": [
+   "atDoor:frankie",
+   "seen:frankie"
+  ]
+ },
+ {
+  "slot": "tony_hating_you",
+  "video": "waPaa8SAxlM",
+  "start": 97.55,
+  "end": 100.15,
+  "text": "I remember hating you so much.",
+  "who": "TONY",
+  "events": [
+   "roast"
+  ]
+ },
+ {
+  "slot": "tony_didnt_do_anything",
+  "video": "waPaa8SAxlM",
+  "start": 151.72,
+  "end": 153.79,
+  "text": "You didn't do anything, Frank.",
+  "who": "TONY",
+  "events": [
+   "roast",
+   "blocked:frankie"
+  ]
+ },
+ {
+  "slot": "tony_no_joke_book",
+  "video": "waPaa8SAxlM",
+  "start": 332.86,
+  "end": 334.82,
+  "text": "No joke book. Get out of here.",
+  "who": "TONY",
+  "events": [
+   "roast"
+  ]
+ },
+ {
+  "slot": "tony_being_weird",
+  "video": "waPaa8SAxlM",
+  "start": 313.92,
+  "end": 318.07,
+  "text": "What are you doing? Why are you looking at me like I'm the one being weird?",
+  "who": "TONY",
+  "events": [
+   "atDoor:tony"
+  ]
+ },
+ {
+  "slot": "tony_to_yourself",
+  "video": "waPaa8SAxlM",
+  "start": 214.7,
+  "end": 217.05,
+  "text": "So why are you doing this to yourself?",
+  "who": "TONY",
+  "events": [
+   "atDoor:tony"
+  ]
+ },
+ {
+  "slot": "tony_mission",
+  "video": "waPaa8SAxlM",
+  "start": 208.26,
+  "end": 210.85,
+  "text": "You understand the mission, right?",
+  "who": "TONY",
+  "events": [
+   "atDoor:tony"
+  ]
+ },
+ {
+  "slot": "tony_kill_you",
+  "video": "LUgoX-dbog4",
+  "start": 125.01,
+  "end": 126.27,
+  "text": "And I'm gonna kill you.",
+  "who": "TONY",
+  "events": [
+   "ignored:tony"
+  ]
+ },
+ {
+  "slot": "tony_insane",
+  "video": "LUgoX-dbog4",
+  "start": 102.97,
+  "end": 106.5,
+  "text": "These fucking people out here are driving me completely fucking insane.",
+  "who": "TONY",
+  "events": [
+   "seen:tony"
+  ]
+ },
+ {
+  "slot": "tony_how_dare_you",
+  "video": "pPGXbaNqU4I",
+  "start": 715.5,
+  "end": 716.83,
+  "text": "How dare you?",
+  "who": "TONY",
+  "events": [
+   "ignored:tony"
+  ]
+ },
+ {
+  "slot": "pat_before_they_get_you",
+  "video": "GIYZ0pJ1fjY",
+  "start": 63.04,
+  "end": 66.53,
+  "text": "Gotta get them before they get you, you know?",
+  "who": "PAT",
+  "events": [
+   "atDoor:pat"
+  ]
+ },
+ {
+  "slot": "pat_problems",
+  "video": "RYjWvTix5cU",
+  "start": 51.6,
+  "end": 55.07,
+  "text": "We've got problems in this country folks.",
+  "who": "PAT",
+  "events": [
+   "atDoor:pat",
+   "seen:pat"
+  ]
+ },
+ {
+  "slot": "pat_what_year",
+  "video": "RYjWvTix5cU",
+  "start": 95.04,
+  "end": 97.65,
+  "text": "Whoa! What year is it?",
+  "who": "PAT",
+  "events": [
+   "atDoor:pat"
+  ]
+ },
+ {
+  "slot": "pat_thats_better",
+  "video": "RYjWvTix5cU",
+  "start": 114.86,
+  "end": 116.82,
+  "text": "That's better. Okay.",
+  "who": "PAT",
+  "events": [
+   "blocked:pat"
+  ]
+ },
+ {
+  "slot": "pat_eye_contact",
+  "video": "xvZPBgg0KCA",
+  "start": 259.74,
+  "end": 261.97,
+  "text": "I'm scared to make eye contact with them.",
+  "who": "PAT",
+  "events": [
+   "blocked:pat"
+  ]
+ },
+ {
+  "slot": "pat_mirrors",
+  "video": "xvZPBgg0KCA",
+  "start": 286.69,
+  "end": 288.31,
+  "text": "I don't enjoy mirrors either.",
+  "who": "PAT",
+  "events": [
+   "seen:pat",
+   "blocked:pat"
+  ]
+ },
+ {
+  "slot": "pat_well_i_do",
+  "video": "RYjWvTix5cU",
+  "start": 264.36,
+  "end": 267.13,
+  "text": "Well, I do.",
+  "who": "PAT",
+  "events": [
+   "caught:pat"
+  ]
+ },
+ {
+  "slot": "pat_breathe",
+  "video": "RYjWvTix5cU",
+  "start": 224.62,
+  "end": 228.31,
+  "text": "Cocaine closes your nose and I like to breathe when I sleep.",
+  "who": "PAT",
+  "events": [
+   "seen:pat"
+  ]
+ },
+ {
+  "slot": "pat_bidet",
+  "video": "xvZPBgg0KCA",
+  "start": 40.28,
+  "end": 44.97,
+  "text": "I don't have a bidet. Just a dog.",
+  "who": "PAT",
+  "events": [
+   "seen:pat"
+  ]
+ },
+ {
+  "slot": "william_did_you_say",
+  "video": "AbOFh_I2Xk4",
+  "start": 127.9,
+  "end": 130.05,
+  "text": "The fuck did you just say?",
+  "who": "WILLIAM",
+  "events": [
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_talking_about",
+  "video": "AbOFh_I2Xk4",
+  "start": 418.0,
+  "end": 420.35,
+  "text": "What the fuck are you talking about?",
+  "who": "WILLIAM",
+  "events": [
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_going_on",
+  "video": "AbOFh_I2Xk4",
+  "start": 493.88,
+  "end": 495.91,
+  "text": "What is going on in here?",
+  "who": "WILLIAM",
+  "events": [
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_three_hours",
+  "video": "AbOFh_I2Xk4",
+  "start": 528.26,
+  "end": 529.93,
+  "text": "Three fucking hours!",
+  "who": "WILLIAM",
+  "events": [
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_apologize",
+  "video": "AbOFh_I2Xk4",
+  "start": 403.44,
+  "end": 406.07,
+  "text": "You told me not to be aggressive with the guests. I apologize.",
+  "who": "WILLIAM",
+  "events": [
+   "blocked:william"
+  ]
+ },
+ {
+  "slot": "william_feel_idiot",
+  "video": "AbOFh_I2Xk4",
+  "start": 234.32,
+  "end": 236.11,
+  "text": "I feel like a fucking idiot.",
+  "who": "WILLIAM",
+  "events": [
+   "blocked:william"
+  ]
+ },
+ {
+  "slot": "william_never_stop",
+  "video": "HHtGXQGKIZI",
+  "start": 1010.26,
+  "end": 1012.12,
+  "text": "I ain't ever gonna stop, bro!",
+  "who": "WILLIAM",
+  "events": [
+   "blocked:william"
+  ]
+ },
+ {
+  "slot": "william_shut_up_all",
+  "video": "AbOFh_I2Xk4",
+  "start": 579.02,
+  "end": 580.33,
+  "text": "Shut the fuck up!",
+  "who": "WILLIAM",
+  "events": [
+   "caught:william"
+  ]
+ },
+ {
+  "slot": "william_on_edge",
+  "video": "AbOFh_I2Xk4",
+  "start": 516.34,
+  "end": 519.26,
+  "text": "I literally am horribly on edge right now.",
+  "who": "WILLIAM",
+  "events": [
+   "seen:william"
+  ]
+ },
+ {
+  "slot": "william_prune",
+  "video": "HHtGXQGKIZI",
+  "start": 191.36,
+  "end": 195.3,
+  "text": "I've been drinking on prune juice, which is like a miracle drink.",
+  "who": "WILLIAM",
+  "events": [
+   "seen:william"
+  ]
+ },
+ {
+  "slot": "william_look_okay",
+  "video": "HHtGXQGKIZI",
+  "start": 312.2,
+  "end": 315.65,
+  "text": "Have you been doing better? I can't tell if you look okay or not.",
+  "who": "WILLIAM",
+  "events": [
+   "seen:william",
+   "atDoor:william"
+  ]
+ },
+ {
+  "slot": "william_wonderful_joke",
+  "video": "HHtGXQGKIZI",
+  "start": 601.38,
+  "end": 604.06,
+  "text": "That's a wonderful joke! And nobody's laughing?",
+  "who": "WILLIAM",
+  "events": [
+   "bounced"
+  ]
+ },
+ {
+  "slot": "william_why_say",
+  "video": "AbOFh_I2Xk4",
+  "start": 206.04,
+  "end": 207.55,
+  "text": "Why would you say that?",
+  "who": "WILLIAM",
+  "events": [
+   "bounced"
+  ]
+ },
+ {
+  "slot": "donnell_emotional",
+  "video": "Srvx1QW-At0",
+  "start": 289.8,
+  "end": 291.73,
+  "text": "Can I tell you some emotional shit?",
+  "who": "DONNELL",
+  "events": [
+   "atDoor:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_one_minute",
+  "video": "Srvx1QW-At0",
+  "start": 356.26,
+  "end": 360.75,
+  "text": "Tony, can you give me one minute uninterrupted?",
+  "who": "DONNELL",
+  "events": [
+   "atDoor:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_say_this",
+  "video": "Srvx1QW-At0",
+  "start": 555.88,
+  "end": 557.23,
+  "text": "I just want to say this.",
+  "who": "DONNELL",
+  "events": [
+   "atDoor:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_moment",
+  "video": "Srvx1QW-At0",
+  "start": 662.68,
+  "end": 664.56,
+  "text": "I'm trying to have a moment.",
+  "who": "DONNELL",
+  "events": [
+   "ignored:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_enough",
+  "video": "Srvx1QW-At0",
+  "start": 253.7,
+  "end": 255.99,
+  "text": "Enough is enough.",
+  "who": "DONNELL",
+  "events": [
+   "ignored:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_love_you",
+  "video": "Srvx1QW-At0",
+  "start": 873.34,
+  "end": 874.21,
+  "text": "I love you, bro.",
+  "who": "DONNELL",
+  "events": [
+   "pleased:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_friendship",
+  "video": "Srvx1QW-At0",
+  "start": 835.38,
+  "end": 837.52,
+  "text": "I appreciate our friendship.",
+  "who": "DONNELL",
+  "events": [
+   "pleased:donnell"
+  ]
+ },
+ {
+  "slot": "donnell_therapist",
+  "video": "Srvx1QW-At0",
+  "start": 303.66,
+  "end": 305.22,
+  "text": "I'm seeing a therapist now.",
+  "who": "DONNELL",
+  "events": [
+   "seen:donnell"
+  ]
+ },
+ {
+  "slot": "rogan_not_alone",
+  "video": "2Pl0f_b8PqA",
+  "start": 268.48,
+  "end": 270.3,
+  "text": "You should not be alone right now.",
+  "who": "JOE ROGAN",
+  "events": [
+   "atDoor:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_mile",
+  "video": "2Pl0f_b8PqA",
+  "start": 272.49,
+  "end": 274.1,
+  "text": "I'm like a mile from your house.",
+  "who": "JOE ROGAN",
+  "events": [
+   "charging:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_not_you",
+  "video": "2Pl0f_b8PqA",
+  "start": 265.52,
+  "end": 267.61,
+  "text": "Listen, it's not you.",
+  "who": "JOE ROGAN",
+  "events": [
+   "blocked:rogan"
+  ]
+ },
+ {
+  "slot": "rogan_always_love",
+  "video": "2Pl0f_b8PqA",
+  "start": 221.18,
+  "end": 224.0,
+  "text": "And I always love you. No matter what happens between us.",
+  "who": "JOE ROGAN",
+  "events": [
+   "calmed:rogan"
+  ]
+ },
+ {
+  "slot": "hans_ted_cruz",
+  "video": "nx0zE2KeUPw",
+  "start": 13.8,
+  "end": 41.2,
+  "text": "It's good to be here. I got kind of nervous when all those Democrats left the state earlier this month. Because usually when politicians leave Texas, it means there's a natural disaster coming. A lot of people have a Nancy Pelosi stock tracker. I have a Ted Cruz weather app. Whenever he's in Cancun, you know how to layer up.",
+  "who": "HANS",
+  "events": [
+   "visit:hans"
+  ]
+ },
+ {
+  "slot": "hans_texan",
+  "video": "LUgoX-dbog4",
+  "start": 15.7,
+  "end": 28.6,
+  "text": "Howdy, y'all. I think I'm Texan now. I stopped using my turn signal. I took it out. There's just a holster there.",
+  "who": "HANS",
+  "events": [
+   "visit:hans"
+  ]
+ },
+ {
+  "slot": "hans_sex_life",
+  "video": "nx0zE2KeUPw",
+  "start": 110.9,
+  "end": 114.9,
+  "text": "I feel great. I'm ready to tell you about my sex life.",
+  "who": "HANS",
+  "events": [
+   "visit:hans"
+  ]
+ }
+]

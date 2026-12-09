@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 50">
+  <!-- Stage mess: a spilled beer, foam and all. -->
+  <path d="M8 34 Q4 22 24 20 Q34 8 56 14 Q80 6 96 18 Q118 20 112 34 Q116 46 90 44 Q70 50 50 44 Q20 50 8 34 Z" fill="#c89a2a" opacity=".85" stroke="#7a5a10" stroke-width="1.5"/>
+  <path d="M30 30 q20 -8 50 -4" stroke="#ffe7a0" stroke-width="3" fill="none" opacity=".7"/>
+  <g fill="#fff8e8" stroke="#d8c8a0"><circle cx="40" cy="24" r="4"/><circle cx="48" cy="22" r="3"/><circle cx="84" cy="30" r="3.5"/></g>
+  <path d="M92 6 l14 26 q4 4 8 0 l-8 -30 Z" fill="#7a4a10" stroke="#3a2008" stroke-width="1.5"/>
+  <rect x="88" y="0" width="10" height="8" rx="2" fill="#d8d0c0" transform="rotate(-25 93 4)"/>
+</svg>

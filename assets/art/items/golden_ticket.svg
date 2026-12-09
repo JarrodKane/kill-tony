@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 80">
+  <!-- Golden ticket -->
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".45" stop-color="#f2c230"/><stop offset="1" stop-color="#9c6d0a"/></linearGradient></defs>
+  <path d="M6 10 H134 V30 A10 10 0 0 0 134 50 V70 H6 V50 A10 10 0 0 0 6 30 Z" fill="url(#g)" stroke="#6b4a05" stroke-width="3"/>
+  <path d="M104 12 V68" stroke="#6b4a05" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="55" y="36" font-family="Georgia, serif" font-weight="bold" font-size="14" fill="#5a3c00" text-anchor="middle">GOLDEN</text>
+  <text x="55" y="54" font-family="Georgia, serif" font-weight="bold" font-size="14" fill="#5a3c00" text-anchor="middle">TICKET</text>
+  <path d="M120 30 l3 7 l7 1 l-5 5 l1 7 l-6 -3 l-6 3 l1 -7 l-5 -5 l7 -1 z" fill="#fff8d0" stroke="#6b4a05" stroke-width="1.2"/>
+</svg>

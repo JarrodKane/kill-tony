@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="none">
+  <!-- Overlay: stage spotlight beam on the mic (shown when the spotlight toggle is on) -->
+  <defs>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff4c8" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity=".18"/></linearGradient>
+    <radialGradient id="pool" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe6a8" stop-opacity=".75"/><stop offset="1" stop-color="#ffb84a" stop-opacity="0"/></radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <path d="M868 62 L900 62 L1040 700 L760 700 Z" fill="url(#beam)" filter="url(#soft)"/>
+  <ellipse cx="900" cy="700" rx="170" ry="40" fill="url(#pool)"/>
+  <ellipse cx="884" cy="64" rx="20" ry="7" fill="#fffbe6"/>
+</svg>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- The whole cast, moving. Open it in a browser to check the art in js/toons/. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kill Tony Nights: the cast</title>
+<style>
+  body { margin: 0; padding: 16px; background: #5b4a4c; color: #fff; font: 16px system-ui, sans-serif; }
+  nav { display: flex; gap: 8px; margin-bottom: 8px; }
+  button { padding: 8px 16px; font: inherit; cursor: pointer; }
+  main { display: flex; flex-wrap: wrap; gap: 4px; }
+  figure { margin: 0; text-align: center; }
+  canvas { height: 360px; display: block; }
+</style>
+</head>
+<body>
+<nav></nav>
+<main></main>
+<script src="../js/toons/motion.js"></script>
+<script src="../js/toons/ink.js"></script>
+<script src="../js/toons/faces.js"></script>
+<script src="../js/toons/person.js"></script>
+<script src="../js/toons/prints.js"></script>
+<script src="../js/toons/comics.js"></script>
+<script src="../js/toons/skinwalker.js"></script>
+<script src="../js/toons/podcast_joe.js"></script>
+<script src="../js/toons/wolf.js"></script>
+<script src="../js/toons/rage_joe.js"></script>
+<script src="../js/toons/rider.js"></script>
+<script src="../js/toons/fiona.js"></script>
+<script src="../js/toons/redban.js"></script>
+<script src="../js/toons/stage.js"></script>
+<script>
+  const MOODS = { Idle: 'idle', 'At the door': 'door', Singing: 'sing', Yelling: 'angry', Charging: 'charge' };
+  const main = document.querySelector('main'), nav = document.querySelector('nav');
+
+  function addCharacter([id, { faces }]) {
+    const figure = main.appendChild(document.createElement('figure'));
+    const canvas = figure.appendChild(document.createElement('canvas'));
+    canvas.dataset.toon = id;
+    figure.appendChild(document.createElement('figcaption')).textContent = id;
+    return Promise.all(faces.map(face => Toons.Faces.load(face, `../assets/art/faces/${face}.webp`)));
+  }
+  function addMoodButton([label, mood]) {
+    const button = nav.appendChild(document.createElement('button'));
+    button.textContent = label;
+    button.addEventListener('click', () =>
+      main.querySelectorAll('canvas').forEach(canvas => { canvas.dataset.mood = mood; }));
+  }
+
+  Object.entries(MOODS).forEach(addMoodButton);
+  Promise.all(Object.entries(Toons.characters).map(addCharacter)).then(() => {
+    document.body.dataset.ready = 'yes';
+    if (location.hash !== '#still') Toons.Stage.play();
+  });
+</script>
+</body>
+</html>

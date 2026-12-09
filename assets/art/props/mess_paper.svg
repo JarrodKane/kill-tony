@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 50">
+  <!-- Stage mess: a crumpled set list. -->
+  <path d="M10 26 L6 14 L18 8 L30 4 L44 8 L54 18 L52 32 L44 44 L28 46 L14 40 Z" fill="#f2ecdc" stroke="#7a7060" stroke-width="1.5"/>
+  <path d="M18 8 L24 24 L6 14 M30 4 L24 24 L44 8 M54 18 L34 26 L52 32 M44 44 L34 26 L28 46 M14 40 L24 24 L10 26 M24 24 L34 26" stroke="#b0a890" stroke-width="1" fill="none"/>
+  <path d="M14 30 h10 M30 14 h10 M36 34 h10" stroke="#2a4ab0" stroke-width="1.4"/>
+</svg>

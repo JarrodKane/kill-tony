@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 176">
+  <!-- Desk PC, logged into the r/killtony forum (generic forum UI, no real logos) -->
+  <rect x="96" y="132" width="28" height="26" fill="#2a2d33"/>
+  <path d="M60 158 H160 L168 172 H52 Z" fill="#1f2227" stroke="#0c0d10" stroke-width="2"/>
+  <rect x="6" y="6" width="208" height="130" rx="8" fill="#16181c" stroke="#3a3d44" stroke-width="3"/>
+  <rect x="16" y="16" width="188" height="110" fill="#dae0e6"/>
+  <rect x="16" y="16" width="188" height="18" fill="#c8102e"/>
+  <circle cx="28" cy="25" r="6" fill="#fff"/><circle cx="28" cy="25" r="3" fill="#c8102e"/>
+  <text x="40" y="29.5" font-family="Verdana, Arial" font-size="11" font-weight="bold" fill="#fff">r/killtony</text>
+  <rect x="24" y="40" width="172" height="20" rx="3" fill="#fff"/>
+  <rect x="30" y="46" width="90" height="4" fill="#9aa"/><rect x="30" y="53" width="60" height="3" fill="#ccd"/>
+  <rect x="24" y="64" width="172" height="20" rx="3" fill="#fff"/>
+  <rect x="30" y="70" width="110" height="4" fill="#9aa"/><rect x="30" y="77" width="70" height="3" fill="#ccd"/>
+  <rect x="24" y="88" width="172" height="20" rx="3" fill="#fff"/>
+  <rect x="30" y="94" width="80" height="4" fill="#9aa"/>
+  <rect x="140" y="112" width="58" height="12" rx="6" fill="#ff4500"/>
+  <rect x="20" y="162" width="0" height="0"/>
+</svg>

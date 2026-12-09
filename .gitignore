@@ -1,0 +1,8 @@
+# Never commit or publish these: photos and videos of real people/shows,
+# and the build output (rebuild it with tools/build.sh).
+reference/
+dist/
+.DS_Store
+__pycache__/
+.vercel/
+.env*

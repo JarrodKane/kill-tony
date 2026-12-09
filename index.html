@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Kill Tony Nights</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Free browser horror game: survive 12 AM to 6 AM in Redban's sound booth. Unofficial Kill Tony fan project.">
+  <meta name="theme-color" content="#120406">
+  <!-- Link previews (Reddit, Discord, X). tools/build.sh fills in SITE_URL. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kill Tony Nights">
+  <meta property="og:description" content="Survive 12 AM to 6 AM in Redban's sound booth. A free, unofficial Kill Tony fan horror game.">
+  <meta property="og:image" content="SITE_URL/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="SITE_URL/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="SITE_URL/assets/og.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!-- Add to Home Screen on iPhone = fullscreen, no browser bars -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="rotate"><div class="rot-phone">📱</div><div>Turn your phone sideways</div><small>The booth only fits in landscape.</small></div>
+<div id="viewport">
+  <div id="game">
+
+    <!-- ============ OFFICE: the sound booth ============ -->
+    <div id="office" class="layer">
+      <img class="bg" data-art="office" alt="">
+      <div class="doorway" id="doorway-left">
+        <div class="door-actors"></div>
+        <div class="door-shade"></div>
+        <img class="door-panel" data-art="door" alt="">
+      </div>
+      <div class="doorway" id="doorway-right">
+        <div class="door-actors"></div>
+        <div class="door-shade"></div>
+        <img class="door-panel" data-art="door" alt="">
+      </div>
+      <button class="door-btn" id="door-btn-left" data-side="left" title="Left door (A)"><span>DOOR</span><small>A</small></button>
+      <button class="door-btn" id="door-btn-right" data-side="right" title="Right door (D)"><span>DOOR</span><small>D</small></button>
+      <img class="poster" id="poster-dxd" data-art="poster_dxd" alt="">
+      <img class="poster" id="poster-eva" data-art="poster_eva" alt="">
+      <div id="cap-rack" title="Cap stand: click to wear a cap (C)"><img data-art="cap_rack" alt=""><div class="caps"></div></div>
+      <div id="pc" title="The booth PC (E): KT Cutter, r/killtony"><img data-art="reddit_pc" alt=""></div>
+      <div id="todo" title="Jobs that earn you things to throw"></div>
+      <div id="monitor-hit" title="Camera monitor (Space)"></div>
+      <div id="lucia" title="I love Lucia"><img data-art="lucia_toy" alt=""></div>
+      <button id="band-btn" title="The band (B)">BAND <small>B</small></button>
+      <div id="office-dark"></div>
+    </div>
+
+    <!-- ============ BOOTH PC (desktop + apps, see js/pc.js) ============ -->
+    <div id="pc-screen" class="layer">
+      <div class="pc-window">
+        <div class="pc-bar"><button class="pc-back" onclick="KT.PC.home()">◀ DESKTOP</button><span class="pc-url"></span><button class="pc-close" onclick="KT.PC.close()">✕ CLOSE (Esc)</button></div>
+        <div class="pc-body"></div>
+      </div>
+    </div>
+
+    <!-- ============ CAMERAS ============ -->
+    <div id="cams" class="layer">
+      <div id="feed">
+        <div class="roomwrap">
+          <img class="bg" alt="">
+          <div class="overlays"></div>
+          <div class="hotspots"></div>
+          <div class="actors"></div>
+        </div>
+        <canvas id="noise" width="320" height="180"></canvas>
+        <div class="scanlines"></div>
+        <div class="vignette"></div>
+        <div class="cam-label"><span class="rec">● REC</span> <span class="cam-name"></span></div>
+        <div class="cam-time"></div>
+        <div class="signal">SIGNAL WEAK</div>
+      </div>
+      <div id="cam-map"><div class="map-title">VENUE CCTV</div></div>
+    </div>
+
+    <!-- ============ UNDER THE DESK (hiding, see js/hide.js) ============ -->
+    <div id="hide" class="layer">
+      <div id="hide-feet"></div>
+      <img class="bg" data-art="under_desk" alt="">
+      <img id="hide-can" data-art="zap_can" alt="">
+      <div class="breath"><span>HOLD YOUR BREATH</span><div><i id="hide-breath"></i></div></div>
+    </div>
+
+    <div id="cutscene" class="layer"></div>
+
+    <!-- ============ HUD ============ -->
+    <div id="hud" class="layer">
+      <div id="clock"><div id="clock-time">12 AM</div><div id="clock-up"></div><div id="clock-night">Night 1</div></div>
+      <div id="power">
+        <div class="p-label">STREAM POWER <b id="power-value">100%</b></div>
+        <div class="p-bar"><div id="power-fill"></div></div>
+        <div class="p-usage">USAGE <span id="usage"><i></i><i></i><i></i><i></i><i></i></span></div>
+      </div>
+      <div id="inventory"></div>
+      <div id="cap-status"></div>
+      <button id="cam-toggle"><span id="cam-toggle-label">▲ CAMERAS</span> <small>SPACE</small></button>
+      <button id="hide-btn" title="Hide under the desk (H)"><span id="hide-label">HIDE</span> <small>H</small></button>
+      <button id="pause-btn" aria-label="Pause">II</button>
+      <div id="subtitles"></div>
+      <div id="bigline"></div>
+      <div id="hint"></div>
+      <div id="hour-banner"></div>
+      <div id="toasts"></div>
+      <div id="achievements"></div>
+    </div>
+
+    <div id="fx" class="layer"></div>
+    <div id="jumpscare" class="layer"></div>
+
+    <!-- ============ SCREENS ============ -->
+    <div id="screens">
+      <section class="screen" id="screen-title">
+        <div class="lineup" aria-hidden="true"></div>
+        <div class="logo"><span class="l1">KILL TONY</span><span class="l2">NIGHTS</span></div>
+        <div class="tagline">Six hours. One sound booth. Stream power is running low.</div>
+        <div class="menu">
+          <button data-go="select">PLAY</button>
+          <button id="btn-how">HOW TO PLAY</button>
+          <button id="btn-full">⛶ FULLSCREEN</button>
+        </div>
+        <div id="howto">
+          <p><b>You are Redban</b>, stuck in the sound booth. Survive from 12 AM to 6 AM.</p>
+          <p class="keys"><kbd>SPACE</kbd> cameras <kbd>A</kbd> <kbd>D</kbd> doors <kbd>E</kbd> PC <kbd>1-4</kbd> throw <kbd>C</kbd> cap <kbd>H</kbd> hide <kbd>P</kbd> pause</p>
+          <p><b>Power:</b> cameras and doors drain it. At 0 the doors die and all you can do is hide.</p>
+          <p><b>TO-DO note:</b> clean the stage (CAM 1A) and edit clips (PC) to earn things to throw.</p>
+          <p><b>Hide</b> under the desk and whoever's at the door gives up, but you can't hold your breath for long.</p>
+          <div class="who">
+            <div><canvas data-toon="pat" data-detail="1"></canvas><p><b>Pat</b><br>Watching him brings him closer. Yells "FOLKS!" at your door.</p></div>
+            <div><canvas data-toon="dedrick" data-detail="1"></canvas><p><b>Dedrick</b><br>Mumbles from the side he's coming from. Shut that door.</p></div>
+            <div><canvas data-toon="frankie_2" data-detail="1"></canvas><p><b>Frankie</b><br>Always in a new disguise. Roast him on r/killtony.</p></div>
+            <div><canvas data-toon="william" data-detail="1"></canvas><p><b>William</b><br>Can't be stunned, and always looks under the desk. Use a door.</p></div>
+            <div><canvas data-toon="donnell" data-detail="1"></canvas><p><b>Donnell</b><br>Night 2. Just wants to talk. Door open, look at him: no cameras, PC or hiding.</p></div>
+            <div><canvas data-toon="rogan" data-detail="1"></canvas><p><b>Joe Rogan</b><br>Night 3. Watch his podcast on CAM 2B. If you hear a howl, shut that door.</p></div>
+            <div><canvas data-toon="tony" data-detail="1"></canvas><p><b>Tony</b><br>Night 4. Look busy: door open, get on the cameras or KT Cutter. No Reddit.</p></div>
+            <div><canvas data-toon="fiona" data-detail="1"></canvas><p><b>Fiona</b><br>On your side. Once a night she guards your left door.</p></div>
+            <div><canvas data-toon="shane" data-detail="1"></canvas><p><b>Shane Gillis</b><br>Night 5. Wants you to come drink. When he yells, hide. Doors don't stop him.</p></div>
+          </div>
+        </div>
+        <div class="disclaimer">Unofficial fan project. Not affiliated with Kill Tony.</div>
+      </section>
+
+      <section class="screen" id="screen-select">
+        <h2>CHOOSE A NIGHT</h2>
+        <div class="nights"></div>
+        <div class="secrets"></div>
+        <button class="back" data-go="title">◀ BACK</button>
+      </section>
+
+      <section class="screen" id="screen-loading"><div class="big blink">LOADING…</div></section>
+
+      <section class="screen" id="screen-intro">
+        <canvas id="intro-star" aria-hidden="true"></canvas>
+        <div class="big" id="intro-time">12 AM</div>
+        <div class="sub" id="intro-night">Night 1</div>
+      </section>
+
+      <section class="screen" id="screen-gameover">
+        <canvas id="go-art"></canvas>
+        <div class="big red">YOU GOT KILLED</div>
+        <div class="sub" id="go-who"></div>
+        <div class="line" id="go-line"></div>
+        <div class="go-stats" id="go-stats"></div>
+        <div class="tip" id="go-tip"></div>
+        <div class="menu">
+          <button id="btn-retry">TRY AGAIN</button>
+          <button class="btn-share">SHARE</button>
+          <button data-go="select">NIGHT SELECT</button>
+        </div>
+      </section>
+
+      <section class="screen" id="screen-win">
+        <!-- Nicole and Dr. Phil sing in the new year; the score sits beside them -->
+        <div class="ny-scene" aria-hidden="true">
+          <img class="ny-bg" id="ny-bg" alt=""><img class="ny-bg ny-spot" id="ny-spot" alt="">
+          <div class="ny-banner" id="ny-banner"></div>
+          <div class="ny-singer ny-nicole"><canvas id="ny-nicole"></canvas></div>
+          <div class="ny-singer ny-adam"><canvas id="ny-adam"></canvas></div>
+          <!-- or, on the last night, everyone takes a bow -->
+          <div class="bow-cast" id="bow-cast"></div>
+          <svg class="ny-crowd" viewBox="0 0 1000 180"><g style="animation-delay:-0.0s"><circle cx="40" cy="84" r="36"/><path d="M-32 190 Q-24 118 40 110 Q104 118 112 190 Z"/></g><g style="animation-delay:-0.37s"><circle cx="150" cy="104" r="36"/><path d="M78 190 Q86 138 150 130 Q214 138 222 190 Z"/><path d="M202 174 L212 52" stroke="#040305" stroke-width="20" stroke-linecap="round"/></g><g style="animation-delay:-0.74s"><circle cx="262" cy="82" r="36"/><path d="M190 190 Q198 116 262 108 Q326 116 334 190 Z"/></g><g style="animation-delay:-0.21s"><circle cx="380" cy="106" r="36"/><path d="M308 190 Q316 140 380 132 Q444 140 452 190 Z"/></g><g style="animation-delay:-0.58s"><circle cx="496" cy="88" r="36"/><path d="M424 190 Q432 122 496 114 Q560 122 568 190 Z"/><path d="M548 158 L558 36" stroke="#040305" stroke-width="20" stroke-linecap="round"/></g><g style="animation-delay:-0.05s"><circle cx="612" cy="106" r="36"/><path d="M540 190 Q548 140 612 132 Q676 140 684 190 Z"/></g><g style="animation-delay:-0.42s"><circle cx="730" cy="84" r="36"/><path d="M658 190 Q666 118 730 110 Q794 118 802 190 Z"/></g><g style="animation-delay:-0.79s"><circle cx="846" cy="104" r="36"/><path d="M774 190 Q782 138 846 130 Q910 138 918 190 Z"/><path d="M898 174 L908 52" stroke="#040305" stroke-width="20" stroke-linecap="round"/></g><g style="animation-delay:-0.26s"><circle cx="960" cy="86" r="36"/><path d="M888 190 Q896 120 960 112 Q1024 120 1032 190 Z"/></g></svg>
+          <div class="ny-confetti" id="ny-confetti"></div>
+        </div>
+        <!-- or JD McCann reads a poem in Hosier Lane -->
+        <div class="lane-scene" aria-hidden="true">
+          <img class="lane-photo" id="lane-photo" alt="">
+          <canvas class="lane-jd" id="lane-jd"></canvas>
+          <div class="lane-words" id="lane-words"></div>
+          <div class="lane-title">JD McCANN <small>live from Hosier Lane, Melbourne</small></div>
+        </div>
+        <div class="win-panel">
+          <div class="big six"><span id="win-clock">5:59</span> AM</div>
+          <div class="sub" id="win-night"></div>
+          <div class="score-box" id="win-score"></div>
+          <div class="menu"><button id="btn-next"></button><button data-go="select">CONTINUE</button><button class="btn-share">SHARE</button></div>
+        </div>
+      </section>
+
+      <section class="screen" id="screen-pause">
+        <div class="big" id="pause-title">PAUSED</div>
+        <div class="menu">
+          <button id="btn-resume">RESUME</button>
+          <button id="btn-quit">QUIT TO TITLE</button>
+        </div>
+        <form id="cheat-box">
+          <input id="cheat-input" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Secret command">
+          <div id="cheat-reply"></div>
+        </form>
+      </section>
+    </div>
+
+    <div id="debug"></div>
+  </div>
+</div>
+
+<!-- Config (edit these to tune the game) -->
+<script src="config/settings.js"></script>
+<script src="config/art.js"></script>
+<script src="config/build.js"></script>
+<script src="config/rooms.js"></script>
+<script src="config/monsters.js"></script>
+<script src="config/nights.js"></script>
+<script src="config/items.js"></script>
+<script src="config/desk.js"></script>
+<script src="config/fiona.js"></script>
+<script src="config/shane.js"></script>
+<script src="config/visitors.js"></script>
+<script src="config/tasks.js"></script>
+<script src="config/flavour.js"></script>
+<script src="config/hints.js"></script>
+<script src="config/scoring.js"></script>
+<script src="config/voicemail.js"></script>
+<script src="config/voices.js"></script>
+<script src="config/clips.js"></script>
+<script src="config/mouths.js"></script>
+<script src="config/events.js"></script>
+
+<!-- Engine -->
+<script src="js/core.js"></script>
+<script src="js/web_clip.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/lipsync.js"></script>
+<script src="js/toons/motion.js"></script>
+<script src="js/toons/ink.js"></script>
+<script src="js/toons/faces.js"></script>
+<script src="js/toons/person.js"></script>
+<script src="js/toons/prints.js"></script>
+<script src="js/toons/comics.js"></script>
+<script src="js/toons/skinwalker.js"></script>
+<script src="js/toons/podcast_joe.js"></script>
+<script src="js/toons/wolf.js"></script>
+<script src="js/toons/rage_joe.js"></script>
+<script src="js/toons/rider.js"></script>
+<script src="js/toons/fiona.js"></script>
+<script src="js/toons/redban.js"></script>
+<script src="js/toons/stage.js"></script>
+<script src="js/art.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/fiona.js"></script>
+<script src="js/shane.js"></script>
+<script src="js/redban.js"></script>
+<script src="js/overheard.js"></script>
+<script src="js/visitors.js"></script>
+<script src="js/monsters/monsters.js"></script>
+<script src="js/monsters/pat.js"></script>
+<script src="js/monsters/frankie.js"></script>
+<script src="js/monsters/dedrick.js"></script>
+<script src="js/monsters/william.js"></script>
+<script src="js/monsters/needy.js"></script>
+<script src="js/monsters/donnell.js"></script>
+<script src="js/monsters/tony.js"></script>
+<script src="js/monsters/rogan.js"></script>
+<script src="js/bucket.js"></script>
+<script src="js/items.js"></script>
+<script src="js/events.js"></script>
+<script src="js/eggs.js"></script>
+<script src="js/heidi.js"></script>
+<script src="js/cameras.js"></script>
+<script src="js/office.js"></script>
+<script src="js/pc.js"></script>
+<script src="js/hide.js"></script>
+<script src="js/band_button.js"></script>
+<script src="js/tasks.js"></script>
+<script src="js/hints.js"></script>
+<script src="js/stats.js"></script>
+<script src="js/voicemail.js"></script>
+<script src="js/voices.js"></script>
+<script src="js/juice.js"></script>
+<script src="js/endings.js"></script>
+<script src="js/screens.js"></script>
+<script src="js/cheats.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

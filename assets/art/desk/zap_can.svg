@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90">
+  <!-- Redban's emergency can, taped under the desk (easter egg). -->
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f46"/><stop offset=".3" stop-color="#23262b"/><stop offset="1" stop-color="#050506"/></linearGradient></defs>
+  <path d="M20 22 L32 14 H132 L144 22 V68 L132 76 H32 L20 68 Z" fill="url(#g)" stroke="#000" stroke-width="3"/><rect x="56" y="14" width="54" height="62" fill="#7dff3a"/><text x="83" y="55" font-family="Impact,Arial Black" font-size="27" fill="#101214" text-anchor="middle">ZAP</text>
+  <ellipse cx="145" cy="45" rx="6" ry="24" fill="#c3c8cf"/><path d="M32 2 l16 -2 l3 88 l-17 2 Z M116 0 l16 3 l-3 86 l-16 -2 Z" fill="#b9bec6" opacity=".92"/></svg>

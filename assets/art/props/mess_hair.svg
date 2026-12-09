@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 40">
+  <!-- Stage mess: a clump of dark hair. Everyone knows whose. -->
+  <path d="M10 30 Q8 16 24 14 Q34 4 48 12 Q64 12 60 26 Q64 36 46 36 Q30 40 18 36 Q8 36 10 30 Z" fill="#20140e" stroke="#0a0604" stroke-width="1.5"/>
+  <g stroke="#2a1a12" stroke-width="1.2" fill="none">
+    <path d="M14 28 q-6 -6 -10 -2 M22 16 q-2 -10 -8 -12 M40 10 q4 -8 10 -8 M58 22 q8 -2 10 4 M50 36 q6 4 12 2 M26 36 q-4 4 -10 2"/>
+  </g>
+  <path d="M22 26 q12 -6 30 -2" stroke="#4a3426" stroke-width="1" fill="none"/>
+</svg>

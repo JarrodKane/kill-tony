@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 50">
+  <!-- Stage mess: a crushed can on its side. -->
+  <path d="M8 18 L52 12 Q56 14 54 20 L58 26 L54 34 Q54 40 50 40 L10 42 Q4 40 6 34 L10 28 L6 22 Q4 18 8 18 Z" fill="#c8102e" stroke="#4a0410" stroke-width="2"/>
+  <path d="M10 28 L54 26 M12 22 l40 -4" stroke="#ff8a8a" stroke-width="1.5" opacity=".7"/>
+  <ellipse cx="57" cy="27" rx="5" ry="10" fill="#d8dde4" stroke="#6a7078" stroke-width="1.5"/>
+  <text x="30" y="36" font-family="Arial Black" font-size="9" fill="#fff" text-anchor="middle">ULTRA</text>
+</svg>

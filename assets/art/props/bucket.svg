@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- The bucket -->
+  <defs><linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#6d7279"/><stop offset=".35" stop-color="#dfe3e8"/><stop offset=".6" stop-color="#a3a9b0"/><stop offset="1" stop-color="#555a60"/></linearGradient></defs>
+  <path d="M14 26 Q50 2 86 26" stroke="#8a9098" stroke-width="3" fill="none"/>
+  <path d="M12 28 L22 94 Q50 100 78 94 L88 28 Z" fill="url(#m)" stroke="#3d4146" stroke-width="2"/>
+  <ellipse cx="50" cy="28" rx="38" ry="9" fill="#2a2d31" stroke="#9aa0a7" stroke-width="3"/>
+  <path d="M15 46 Q50 54 85 46 M18 70 Q50 78 82 70" stroke="#7d838a" stroke-width="2" fill="none"/>
+  <path d="M30 32 l4 2 M44 30 l6 3 M60 31 l3 2" stroke="#e9e2c8" stroke-width="3"/>
+</svg>

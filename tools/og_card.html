@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!-- Share card for link previews (Reddit, Discord, X). Rendered to assets/og.png by tools/build.sh.
+     Uses only the game's own art. -->
+<html><head><meta charset="utf-8"><style>
+  body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: radial-gradient(ellipse at 50% 110%, #5a0a12, #120406 60%, #000); font-family: Impact, 'Arial Black', sans-serif; position: relative; }
+  .grain { position: absolute; inset: 0; background: repeating-linear-gradient(0deg, #ffffff06 0 2px, transparent 2px 4px); }
+  canvas { position: absolute; bottom: -20px; filter: drop-shadow(0 0 30px #000); }
+  .pat { left: -10px; height: 640px; }
+  .will { right: -20px; height: 600px; filter: brightness(.85) drop-shadow(0 0 30px #000); }
+  .logo { position: absolute; left: 0; right: 0; top: 150px; text-align: center; line-height: .9; }
+  .l1 { font-size: 150px; color: #e8232b; letter-spacing: 4px; text-shadow: 7px 7px 0 #000, 0 0 50px #f006; }
+  .l2 { font-size: 104px; color: #f2ede4; letter-spacing: 26px; text-shadow: 6px 6px 0 #000; }
+  .tag { position: absolute; left: 0; right: 0; bottom: 60px; text-align: center; font: bold 30px 'Courier New', monospace; color: #ffe46b; text-shadow: 0 0 8px #000, 2px 2px 0 #000; }
+  .rec { position: absolute; top: 28px; left: 36px; font: bold 28px 'Courier New', monospace; color: #ff3b3b; }
+  .fan { position: absolute; top: 32px; right: 36px; font: 18px 'Courier New', monospace; color: #fff9; }
+</style></head><body>
+  <canvas class="pat" data-toon="pat_skinwalker" data-mood="door"></canvas>
+  <canvas class="will" data-toon="william" data-mood="scare"></canvas>
+  <div class="logo"><div class="l1">KILL TONY</div><div class="l2">NIGHTS</div></div>
+  <div class="tag">Survive 12 AM to 6 AM in Redban's sound booth.</div>
+  <div class="rec">● REC  CAM 5L</div>
+  <div class="fan">free browser game · unofficial fan project</div>
+  <div class="grain"></div>
+  <script src="../js/toons/motion.js"></script>
+  <script src="../js/toons/ink.js"></script>
+  <script src="../js/toons/faces.js"></script>
+  <script src="../js/toons/person.js"></script>
+  <script src="../js/toons/prints.js"></script>
+  <script src="../js/toons/comics.js"></script>
+  <script src="../js/toons/skinwalker.js"></script>
+  <script src="../js/toons/stage.js"></script>
+  <script>
+    Promise.all(['pat_skinwalker', 'william'].map(face => Toons.Faces.load(face, `../assets/art/faces/${face}.webp`)))
+      .then(() => { Toons.Stage.drawAll(1.2); document.body.dataset.ready = 'yes'; });
+  </script>
+</body></html>
