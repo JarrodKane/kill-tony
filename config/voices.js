@@ -80,6 +80,10 @@ KTConfig.voices = {
     'cutterWrong':       { label: 'Mistake in KT Cutter',              chance: 0.6 },
     'timmy:appear':      { label: 'Timmy shows up on the fridge cam',  chance: 0.9 },
     'timmy:fail':        { label: 'Timmy got away with a can',         chance: 1 },
+    'menu:play':         { label: 'Menu: you press PLAY',              caption: false },
+    'menu:how':          { label: 'Menu: you open HOW TO PLAY',        caption: false },
+    'menu:locked':       { label: 'Menu: you click a locked night',    caption: false },
+    'menu:quit':         { label: 'Menu: you quit to the title',       caption: false },
     'nightIntro:1':      { label: 'Night 1 starts (12 AM screen)',     chance: 1 },
     'nightIntro:2':      { label: 'Night 2 starts (12 AM screen)',     chance: 1 },
     'nightIntro:3':      { label: 'Night 3 starts (12 AM screen)',     chance: 1 },
@@ -137,6 +141,8 @@ KTConfig.voices = {
     'sound:edit_bucket':               { label: 'KT Cutter: BUCKET button' },
     'sound:edit_wrong':                { label: 'KT Cutter: wrong button' },
     'sound:pc_post':                   { label: 'You send a Reddit post' },
+    'sound:ui_click':                  { label: 'Menu: you click a button (very short)' },
+    'sound:night_start':               { label: 'Menu: you pick a night (under a second)' },
     'sound:achievement':               { label: 'Achievement unlocked' },
     'sound:lucia_squeak':              { label: 'You squeak the Lucia bobblehead' }
   }

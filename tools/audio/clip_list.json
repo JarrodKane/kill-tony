@@ -107,7 +107,8 @@
   "who": "DEDRICK",
   "events": [
    "blocked:dedrick",
-   "caught:dedrick"
+   "caught:dedrick",
+   "menu:quit"
   ]
  },
  {
@@ -1006,7 +1007,8 @@
   "text": "",
   "who": "",
   "events": [
-   "sound:edit_band"
+   "sound:edit_band",
+   "sound:night_start"
   ]
  },
  {
@@ -1095,7 +1097,8 @@
   "text": "",
   "who": "",
   "events": [
-   "sound:item_pickup"
+   "sound:item_pickup",
+   "sound:ui_click"
   ]
  },
  {
@@ -1627,7 +1630,8 @@
   "text": "Can you hit the sound effects or something like that?",
   "who": "TONY",
   "events": [
-   "atDoor:tony"
+   "atDoor:tony",
+   "menu:how"
   ]
  },
  {
@@ -1807,7 +1811,8 @@
   "text": "Right, how am I gonna get in there?",
   "who": "DEDRICK",
   "events": [
-   "atDoor:dedrick"
+   "atDoor:dedrick",
+   "menu:locked"
   ]
  },
  {
@@ -2325,7 +2330,8 @@
   "text": "You guys ready to start tonight's fucking show or what?",
   "who": "TONY",
   "events": [
-   "nightIntro:4"
+   "nightIntro:4",
+   "menu:play"
   ]
  },
  {
@@ -2871,7 +2877,8 @@
   "text": "I'm so fucking tired.",
   "who": "DEDRICK",
   "events": [
-   "blocked:dedrick"
+   "blocked:dedrick",
+   "menu:quit"
   ]
  },
  {
@@ -2882,7 +2889,8 @@
   "text": "That's my time. I'm gone.",
   "who": "DEDRICK",
   "events": [
-   "blocked:dedrick"
+   "blocked:dedrick",
+   "menu:quit"
   ]
  },
  {
@@ -2893,7 +2901,8 @@
   "text": "You got to be ready when your name is called.",
   "who": "DEDRICK",
   "events": [
-   "caught:dedrick"
+   "caught:dedrick",
+   "menu:play"
   ]
  },
  {
@@ -3106,7 +3115,8 @@
   "text": "No joke book. Get out of here.",
   "who": "TONY",
   "events": [
-   "roast"
+   "roast",
+   "menu:locked"
   ]
  },
  {
@@ -3128,7 +3138,8 @@
   "text": "So why are you doing this to yourself?",
   "who": "TONY",
   "events": [
-   "atDoor:tony"
+   "atDoor:tony",
+   "menu:play"
   ]
  },
  {
@@ -3139,7 +3150,8 @@
   "text": "You understand the mission, right?",
   "who": "TONY",
   "events": [
-   "atDoor:tony"
+   "atDoor:tony",
+   "menu:how"
   ]
  },
  {
@@ -3172,7 +3184,8 @@
   "text": "How dare you?",
   "who": "TONY",
   "events": [
-   "ignored:tony"
+   "ignored:tony",
+   "menu:locked"
   ]
  },
  {

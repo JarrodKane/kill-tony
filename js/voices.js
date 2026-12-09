@@ -97,7 +97,7 @@
   }
 
   const SIDES = [-1, 1];
-  const LOADS_WHEN_PLAYED = /^(visit:|fiona:joke|win|nightIntro|sound:(nicole_song|adam_nicole_duet))/;
+  const LOADS_WHEN_PLAYED = /^(menu:|visit:|fiona:joke|win|nightIntro|sound:(nicole_song|adam_nicole_duet))/;
   // 'atDoor:pat' needs Pat. 'laugh' and 'sound:door_bang' don't need anyone.
   function isTonight(moment, night) {
     const isHere = { ...Object.fromEntries(Object.keys(KTConfig.monsters).map(id => [id, !!night.monsters[id]])), fiona: !!night.fiona, shane: !!night.shane };

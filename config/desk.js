@@ -11,7 +11,7 @@ KTConfig.desk = {
   bandButton: {
     danceSeconds: 45,
     line: '♪ WALK-ON MUSIC! William struts all the way back to the stage. ♪',
-    achievement: { id: 'walkon', title: 'Walk-On Music', clue: 'William only wants one thing.', text: 'Finally played William\'s song.' }
+    achievement: { id: 'walkon', title: 'Walk-On Music', text: 'Finally played William\'s song.' }
   },
 
   redditPc: {

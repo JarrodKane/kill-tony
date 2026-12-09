@@ -28,7 +28,7 @@
 //   { type:'power', add }             { type:'modifier', key:'powerDrain', mult }
 //   { type:'cap' }   (a spare cap for the rack)
 //   { type:'camFuzz', room|'random', seconds }
-//   { type:'achievement', id, title, clue (shown until it's found), text }
+//   { type:'achievement', id, title, text }
 //   { type:'flashArt', art, seconds } { type:'hearts' }
 //   { type:'bigLine', text, seconds } { type:'subtitle', text }
 //   { type:'signal', name }           { type:'fire', id }   (fire another event)
@@ -86,7 +86,7 @@ KTConfig.events = [
       freezeMultiplier: 2,
       adamSpot: { x: 65, y: 80, h: 39 },
       toast: 'DUET! Adam Ray joins Nicole on stage. Everyone stays frozen twice as long!',
-      achievement: { id: 'duet', title: 'Duet of the Night', clue: 'Two secrets at the same time.', text: 'Adam Ray and Nicole Tran sang together.' }
+      achievement: { id: 'duet', title: 'Duet of the Night', text: 'Adam Ray and Nicole Tran sang together.' }
     }
   },
 
@@ -111,7 +111,7 @@ KTConfig.events = [
       onSuccess: [
         { type: 'modifier', key: 'powerDrain', mult: 0.75 },
         { type: 'toast', text: 'BUFF: Stream power drains 25% slower for the rest of the night.' },
-        { type: 'achievement', id: 'okiedokie', title: 'Okie-Dokie', clue: 'Somebody\'s stealing beer.', text: 'Caught Timmy No Brakes red-handed.' }
+        { type: 'achievement', id: 'okiedokie', title: 'Okie-Dokie', text: 'Caught Timmy No Brakes red-handed.' }
       ],
       onFail: [
         { type: 'camFuzz', room: 'random', seconds: 30 },
@@ -141,7 +141,7 @@ KTConfig.events = [
       calmLine: 'Heidi gave Tony a beer. He won\'t check on you for a while.',
       actions: [
         { type: 'toast', text: 'Heidi was behind the fridge. She\'s bringing you a beer.' },
-        { type: 'achievement', id: 'heidi', title: 'Beer Run', clue: 'Read the note on the fridge. Then knock.', text: 'Found Heidi behind the fridge.' }
+        { type: 'achievement', id: 'heidi', title: 'Beer Run', text: 'Found Heidi behind the fridge.' }
       ]
     },
     preload: ['heidi']
@@ -178,7 +178,7 @@ KTConfig.events = [
         { type: 'hearts' },
         { type: 'power', add: 3 },
         { type: 'toast', text: 'Lucia loves you too. (+3% stream power)' },
-        { type: 'achievement', id: 'lucia', title: 'Lucia Superfan', clue: 'Lucia likes attention.', text: 'Clicked the Lucia toy seven times.' }
+        { type: 'achievement', id: 'lucia', title: 'Lucia Superfan', text: 'Clicked the Lucia toy seven times.' }
       ]
     }
   },
@@ -213,7 +213,7 @@ KTConfig.events = [
         { type: 'sound', name: 'edit_bell' },
         { type: 'power', add: 5 },
         { type: 'bigLine', text: 'The slip says "REDBAN, 60 SECONDS." You got pulled.', seconds: 3.5 },
-        { type: 'achievement', id: 'bucketpull', title: 'Bucket Pull', clue: 'Knock, knock. Who\'s in the stall?', text: 'Took what came through the hole. (+5% stream power)' }
+        { type: 'achievement', id: 'bucketpull', title: 'Bucket Pull', text: 'Took what came through the hole. (+5% stream power)' }
       ]
     },
     preload: ['hole_hand']
@@ -230,7 +230,7 @@ KTConfig.events = [
       actions: [
         { type: 'sound', name: 'item_pickup' },
         { type: 'power', add: 8 },
-        { type: 'achievement', id: 'zap', title: 'Emergency Can', clue: 'Look up while you hide.', text: 'Found Redban\'s stash under the desk. (+8% stream power)' }
+        { type: 'achievement', id: 'zap', title: 'Emergency Can', text: 'Found Redban\'s stash under the desk. (+8% stream power)' }
       ]
     },
     preload: ['zap_can', 'under_desk']

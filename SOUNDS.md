@@ -113,6 +113,7 @@ show: fine for a personal fan project, but don't sell or publish the game with t
 | `item_hit` | A thrown item lands |
 | `heartbeat` | Power is low (loops) |
 | `ui_click` | Menu buttons |
+| `night_start` | You pick a night |
 | `crowd_cheer` | 6 AM (applause after Pat's set) |
 | `voicemail_beep` | Tony's voicemail starts |
 | `ambience` | Booth hum under the whole night (loops) |

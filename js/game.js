@@ -34,8 +34,7 @@
       this.bindKeys();
       this.keepFocusOffButtons();
       this.fit();
-      window.addEventListener('resize', () => this.fit());
-      window.addEventListener('orientationchange', () => setTimeout(() => this.fit(), 200));
+      new ResizeObserver(() => this.fit()).observe($('viewport'));
       $('btn-full').addEventListener('click', () => this.fullscreen());
       $('pause-btn').addEventListener('click', event => {
         event.stopPropagation();
@@ -57,7 +56,8 @@
     },
 
     fit() {
-      const s = Math.min(innerWidth / 1600, innerHeight / 900);
+      const { clientWidth, clientHeight } = $('viewport');
+      const s = Math.min(clientWidth / 1600, clientHeight / 900);
       $('game').style.transform = `scale(${s})`;
       document.body.classList.toggle('small', s < 0.62);
       document.body.classList.toggle('touch', matchMedia('(pointer: coarse)').matches);
@@ -89,6 +89,7 @@
       if (!nc || !nc.playable) return;
       KT.Sound.unlock();
       KT.Sound.stopAll();
+      KT.playSound('night_start');
       this.running = false;
       KT.Screens.show('loading');
       await KT.Art.preload(this.artFor(nc));

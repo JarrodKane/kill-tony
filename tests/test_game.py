@@ -471,12 +471,46 @@ class RedditTest(BoothTestCase):
 
 
 class SelectScreenTest(BoothTestCase):
-    def test_secrets_show_a_clue_until_found(self):
-        found, clues = self.run_js("""
-            KT.Screens.renderSecrets({ lucia: {} });
-            const count = selector => document.querySelectorAll(selector).length;
-            return [count('.secret.found'), count('.secret:not(.found)')];""")
-        self.assertEqual([found, clues], [1, 6])
+    def secrets_board(self, found):
+        return self.run_js(f"KT.Screens.renderSecrets({found}); return document.querySelector('.secrets').textContent;")
+
+    def test_only_found_secrets_are_listed(self):
+        self.assertEqual(self.secrets_board('{}'), '')
+        self.assertEqual(self.secrets_board("{ lucia: { title: 'Lucia Superfan' } }"), 'SECRETS FOUND★ Lucia Superfan')
+
+    def test_how_to_play_leaves_out_later_nights(self):
+        self.run_js("KT.Screens.show('title'); KT.Screens.toggleHowTo();")
+        self.assertTrue(self.page.is_visible('#howto [data-toon=pat]'))
+        self.assertFalse(self.page.is_visible('#howto [data-toon=shane]'))
+
+    def test_the_menu_talks(self):
+        said = self.run_js("""
+            const said = [];
+            KT.Voices.say = moment => said.push(moment);
+            KT.Screens.show('title');
+            document.querySelector('.lineup [data-toon=tony]').click();
+            document.getElementById('btn-play').click();
+            document.querySelector('.night-card.locked').click();
+            return said;""")
+        self.assertEqual(said, ['seen:tony', 'menu:play', 'menu:locked'])
+
+
+class LayoutTest(BoothTestCase):
+    def test_the_game_fits_a_resized_window(self):
+        self.page.set_viewport_size({'width': 1746, 'height': 971})
+        self.page.wait_for_function('Math.abs(document.getElementById("game").getBoundingClientRect().height - 971) < 1')
+
+    def test_every_clip_fits_in_kt_cutter(self):
+        too_tall = self.run_js("""
+            const clips = Object.values(KTConfig.flavour.nights).flatMap(night => night.clips || []);
+            const cutter = KT.PC.apps.cutter, body = document.querySelector('.pc-body');
+            KT.PC.open('cutter');
+            return clips.filter(clip => {
+              cutter.clipName = () => clip;
+              KT.PC.refresh();
+              return body.scrollHeight > body.clientHeight;
+            });""")
+        self.assertEqual(too_tall, [])
 
 
 class FionaTest(BoothTestCase):

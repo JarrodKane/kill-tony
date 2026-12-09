@@ -22,7 +22,7 @@ KTConfig.voicemail = {
         { seconds: 3.8, text: 'You hear the kitten, you\'ve got one hour left. Get caught and it\'s the angry West Hollywood bear.' },
         { seconds: 4.0, text: 'Do the stuff on your sticky note. Clean the stage, cut a clip. You get things to throw.' },
         { seconds: 3.4, text: 'If you hear gargling, that\'s Dedrick. Shut the door on that side. Don\'t ask.' },
-        { seconds: 3.6, text: 'And William can\'t be stunned. Don\'t even try. He just wants his walk-on music.' },
+        { seconds: 3.0, text: 'And William can\'t be stunned. Don\'t even try.' },
         { seconds: 2.8, text: 'Make it to six. Love you, buddy. Bye.' }
       ]
     },
@@ -33,7 +33,7 @@ KTConfig.voicemail = {
         { seconds: 3.4, text: 'Donnell Rawlings is here. He\'s sensitive. He\'s gonna come up and talk to you.' },
         { seconds: 3.8, text: 'Do NOT shut the door on him. Look at him. Let him talk. Ignore him and he crashes out.' },
         { seconds: 3.4, text: 'Pat got off the stairs, by the way. He could be anywhere now. Just follow the glare.' },
-        { seconds: 3.8, text: 'And William\'s coming early. Still whining about his walk-on music. The BAND, Redban. Nobody ever plays it.' },
+        { seconds: 3.8, text: 'And William\'s coming early. Still whining about his walk-on music.' },
         { seconds: 3.8, text: 'Good news: Fiona Cauley\'s at the bar. She\'ll come guard your left door for a bit. Everybody\'s scared of her.' },
         { seconds: 2.8, text: 'Okay, gotta go. Don\'t fuck this up.' }
       ]

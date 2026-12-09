@@ -7,16 +7,9 @@
   const KT = window.KT, U = KT.util;
   const $ = id => document.getElementById(id);
 
-  const TITLE_CAST = ['frankie_2', 'dedrick', 'pat_skinwalker', 'rogan', 'donnell', 'william', 'shane', 'fiona', 'heidi', 'hans', 'ari', 'jd', 'timmy'];
+  const TITLE_CAST = ['frankie_2', 'dedrick', 'pat_skinwalker', 'rogan', 'donnell', 'william', 'shane', 'fiona'];
   const EACH_SIDE_OF_TONY = 3;
   const ROAR_RATE = 0.78;   // a deeper roar that lasts the whole jumpscare
-
-  // Everything in the config with a clue.
-  function secretsIn(value) {
-    if (!value || typeof value !== 'object') return [];
-    return value.clue ? [value] : Object.values(value).flatMap(secretsIn);
-  }
-  const allSecrets = () => secretsIn([KTConfig.desk, KTConfig.events]);
 
   KT.Screens = {
     init() {
@@ -24,15 +17,18 @@
         e.stopPropagation();
         KT.Sound.unlock();
         KT.Sound.stopAll();
+        KT.playSound('ui_click');   // again: stopAll just cut it off
         this.show(b.dataset.go);
       }));
-      $('btn-how').addEventListener('click', () => $('howto').classList.toggle('on'));
+      $('btn-play').addEventListener('click', () => this.speak('menu:play'));
+      $('btn-how').addEventListener('click', () => this.toggleHowTo());
       $('btn-next').addEventListener('click', () => KT.Game.startNight(KT.state.night + 1));
       $('btn-retry').addEventListener('click', () => KT.Game.startNight(KT.state.night));
       document.querySelectorAll('.btn-share').forEach(b => b.addEventListener('click', () => this.share(b)));
       $('btn-resume').addEventListener('click', () => KT.Game.pause(false));
-      $('btn-quit').addEventListener('click', () => { KT.Game.quit(); this.show('title'); });
+      $('btn-quit').addEventListener('click', () => { KT.Game.quit(); this.show('title'); this.speak('menu:quit'); });
     },
+    speak(moment) { KT.Voices.say(moment, { force: true }); },
 
     show(id) {
       if (id !== 'win') this._winT = null;
@@ -41,13 +37,19 @@
       if (id === 'select') this.renderSelect();
       if (id === 'title') this.lineUpCast();
     },
-    // Tony in the middle, and somebody different around him every time.
+    // Nobody from a night you haven't reached.
+    toggleHowTo() {
+      const { unlocked } = KT.Progress.get();
+      document.querySelectorAll('#howto [data-from]').forEach(person => { person.hidden = person.dataset.from > unlocked; });
+      if ($('howto').classList.toggle('on')) this.speak('menu:how');
+    },
+    // Tony in the middle, and somebody different around him every time. Click one to hear them.
     lineUpCast() {
       const lineup = document.querySelector('.lineup');
       const guests = U.shuffled(TITLE_CAST).slice(0, EACH_SIDE_OF_TONY * 2);
       guests.splice(EACH_SIDE_OF_TONY, 0, 'tony');
       lineup.innerHTML = '';
-      guests.forEach(toon => KT.Art.picture(toon, '', lineup));
+      guests.forEach(toon => KT.Art.picture(toon, '', lineup).addEventListener('click', () => this.speak(`seen:${toon.split('_')[0]}`)));
     },
     hideAll() { this.show(null); },
 
@@ -61,21 +63,22 @@
         const card = U.el('button', 'night-card' + (ok ? '' : ' locked'), box);
         if (n.star) KT.Art.picture(n.star, 'n-star', card);
         U.el('div', 'n-name', card, n.name);
-        if (n.playable) U.el('div', 'n-tag', card, n.tagline || '');
+        if (ok) U.el('div', 'n-tag', card, n.tagline || '');
         const status = !n.playable ? 'COMING SOON' : !unlocked ? 'LOCKED' : (prog.wins[n.id] ? '✓ SURVIVED' : 'PLAY');
         U.el('div', 'n-status', card, status);
         const best = (prog.best || {})[n.id];
         if (best) U.el('div', 'n-best', card, `Best ${best.toLocaleString()}`);
-        if (ok) card.addEventListener('click', () => KT.Game.startNight(n.id));
+        card.addEventListener('click', () => (ok ? KT.Game.startNight(n.id) : this.speak('menu:locked')));
       });
       this.renderSecrets(prog.achievements);
     },
+    // Only what you've found. No list of what's left to find.
     renderSecrets(found) {
       const box = document.querySelector('#screen-select .secrets');
-      const secrets = allSecrets();
+      const titles = Object.values(found).map(({ title }) => title);
       box.innerHTML = '';
-      U.el('div', 'secrets-title', box, `SECRETS ${secrets.filter(({ id }) => found[id]).length} / ${secrets.length}`);
-      secrets.forEach(({ id, title, clue }) => U.el('div', found[id] ? 'secret found' : 'secret', box, found[id] ? `★ ${title}` : `??? ${clue}`));
+      if (titles.length) U.el('div', 'secrets-title', box, 'SECRETS FOUND');
+      titles.forEach(title => U.el('div', 'secret', box, `★ ${title}`));
     },
 
     intro(nc, done) {
@@ -123,7 +126,7 @@
       $('go-stats').textContent = `Jobs done ${ss.jobs} · Hits ${ss.throws} · Doors held ${ss.blocks}`;
       this.shareText = `${m.name} got me at ${U.hourLabel(st.hour)} in Kill Tony Nights 💀 Can you survive the booth?`;
       $('go-line').textContent = m.cfg.killLine || '';
-      $('go-tip').textContent = U.pick(TIPS);
+      $('go-tip').textContent = U.pick(tipsUpTo(st.night));
       KT.Sound.stopAll();
       this.show('gameover');
       this.lastWords(m);
@@ -207,29 +210,40 @@
     }
   };
 
-  const TIPS = [
-    'Tip: watching Pat makes him come closer. Check on him, then look away.',
-    'Tip: hear Dedrick mumbling? He\'s on his way. Shut the door on THAT side.',
-    'Tip: joke books bounce off William. Doors and the golden ticket work.',
-    'Tip: Frankie hates his own subreddit. Roast him from the booth PC.',
-    'Tip: cameras and doors drain stream power. Don\'t leave them on.',
-    'Tip: do the jobs on the TO-DO note. Every job pays out something to throw.',
-    'Tip: you can only carry two joke books. Throw one to make room for the next.',
-    'Tip: press 1-4 (or click the item) and Redban throws it at whoever is closest.',
-    'Tip: your first KT Cutter edit each night pays a golden ticket. Save it for William.',
-    'Tip: the doors still work while you\'re on the PC. Keep an eye on them.',
-    'Tip: click the cap stand to wear a cap. The next monster to reach you is fooled.',
-    'Tip: press H to hide under the desk. Never on William, Donnell, Tony or a werewolf.',
-    'Tip: power dead? Wait for the footsteps, then hide. It might get you to 6 AM.',
-    'Tip: never shut the door on Donnell. Look at him, let him talk, and he leaves happy.',
-    'Tip: when Tony checks on you, look busy. Door open, cameras up. Never Reddit.',
-    'Tip: on Night 4, look under the clock to see who Tony pulled. Nobody else is coming.',
-    'Tip: nobody gets past Tony. While he\'s at your door, worry about the other one.',
-    'Tip: Joe Rogan needs viewers. Check the green room camera every now and then.',
-    'Tip: a howl means Joe is on the werewolf. Shut the door on THAT side.',
-    'Tip: when Shane yells on Night 5, get under the desk (H) and stay there till he\'s gone.',
-    'Tip: when Fiona is at your left door, leave it open. Nobody gets past her. Watch the right one.',
-    'Tip: all William ever wanted was his walk-on music. Who plays that?',
-    'Tip: some things on the cameras react when you click them...'
-];
+  // By the first night they matter, so they never spoil a later one.
+  const TIPS = {
+    1: [
+      'Tip: watching Pat makes him come closer. Check on him, then look away.',
+      'Tip: hear Dedrick mumbling? He\'s on his way. Shut the door on THAT side.',
+      'Tip: joke books bounce off William. Doors and the golden ticket work.',
+      'Tip: Frankie hates his own subreddit. Roast him from the booth PC.',
+      'Tip: cameras and doors drain stream power. Don\'t leave them on.',
+      'Tip: do the jobs on the TO-DO note. Every job pays out something to throw.',
+      'Tip: you can only carry two joke books. Throw one to make room for the next.',
+      'Tip: press 1-4 (or click the item) and Redban throws it at whoever is closest.',
+      'Tip: your first KT Cutter edit each night pays a golden ticket. Save it for William.',
+      'Tip: the doors still work while you\'re on the PC. Keep an eye on them.',
+      'Tip: click the cap stand to wear a cap. The next monster to reach you is fooled.',
+      'Tip: press H to hide under the desk. Never on William: he always checks.',
+      'Tip: power dead? Wait for the footsteps, then hide. It might get you to 6 AM.',
+      'Tip: some things on the cameras react when you click them...'
+    ],
+    2: [
+      'Tip: never shut the door on Donnell. Look at him, let him talk, and he leaves happy.',
+      'Tip: when Fiona is at your left door, leave it open. Nobody gets past her. Watch the right one.'
+    ],
+    3: [
+      'Tip: Joe Rogan needs viewers. Check the green room camera every now and then.',
+      'Tip: a howl means Joe is on the werewolf. Shut the door on THAT side.'
+    ],
+    4: [
+      'Tip: when Tony checks on you, look busy. Door open, cameras up. Never Reddit.',
+      'Tip: on Night 4, look under the clock to see who Tony pulled. Nobody else is coming.',
+      'Tip: nobody gets past Tony. While he\'s at your door, worry about the other one.'
+    ],
+    5: [
+      'Tip: when Shane yells on Night 5, get under the desk (H) and stay there till he\'s gone.'
+    ]
+  };
+  const tipsUpTo = night => Object.keys(TIPS).filter(from => from <= night).flatMap(from => TIPS[from]);
 })();
