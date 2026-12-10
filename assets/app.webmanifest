@@ -1,0 +1,15 @@
+{
+  "name": "Kill Tony Nights",
+  "short_name": "KT Nights",
+  "description": "Survive 12 AM to 6 AM in Redban's sound booth. Unofficial Kill Tony fan game.",
+  "start_url": "../",
+  "scope": "../",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#120406",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

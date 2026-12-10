@@ -81,9 +81,9 @@ cat > dist/_headers <<'EOF'
 EOF
 
 # Safety checks.
-# Allowed images: the link-preview card and the two booth posters you supplied.
+# Allowed images: the link-preview card, the home screen icons and the two booth posters you supplied.
 stray="$(find dist \( -iname '*.mp4' -o -iname '*.mov' -o -iname '*.png' -o -iname '*.jpg' \) \
-  ! -path 'dist/assets/og.jpg' ! -path 'dist/assets/art/props/poster_eva.jpg' ! -path 'dist/assets/art/props/poster_dxd.jpg')"
+  ! -path 'dist/assets/og.jpg' ! -path 'dist/assets/icon-*.png' ! -path 'dist/assets/art/props/poster_eva.jpg' ! -path 'dist/assets/art/props/poster_dxd.jpg')"
 if [ -n "$stray" ]; then
   echo "STOP: dist/ contains photos or video that aren't on the allowed list:"
   echo "$stray"

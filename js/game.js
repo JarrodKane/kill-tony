@@ -36,6 +36,7 @@
       this.fit();
       new ResizeObserver(() => this.fit()).observe($('viewport'));
       $('btn-full').addEventListener('click', () => this.fullscreen());
+      this.fullscreenOnMenuTaps();
       $('pause-btn').addEventListener('click', event => {
         event.stopPropagation();
         this.pause(true);
@@ -61,11 +62,23 @@
       $('game').style.transform = `scale(${s})`;
       document.body.classList.toggle('small', s < 0.62);
       document.body.classList.toggle('touch', matchMedia('(pointer: coarse)').matches);
+      document.body.classList.toggle('installed', this.installed());
+      document.body.classList.toggle('iphone-browser', /iPhone|iPod/.test(navigator.userAgent) && !this.installed());
     },
-    fullscreen() {
+    installed() {
+      return navigator.standalone || matchMedia('(display-mode: fullscreen), (display-mode: standalone)').matches;
+    },
+    // Phone browsers keep their bars on screen in landscape, so a menu tap takes the game fullscreen.
+    fullscreenOnMenuTaps() {
+      $('screens').addEventListener('click', event => {
+        const phone = document.body.classList.contains('touch') && !this.installed();
+        if (phone && !document.fullscreenElement && event.target.closest('[data-go], .night-card')) this.fullscreen({ quiet: true });
+      }, true);   // capture: the menu buttons stop their clicks from bubbling
+    },
+    fullscreen({ quiet = false } = {}) {
       const el = document.documentElement;
       const req = el.requestFullscreen || el.webkitRequestFullscreen;
-      if (!req) { KT.toast('Your browser can\'t go fullscreen. On iPhone: Share → Add to Home Screen.'); return; }
+      if (!req) { if (!quiet) KT.toast('Your browser can\'t go fullscreen. On iPhone: Share → Add to Home Screen.'); return; }
       Promise.resolve(req.call(el)).then(() => {
         if (screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(() => {});
       }).catch(() => {});

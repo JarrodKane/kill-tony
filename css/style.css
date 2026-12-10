@@ -36,6 +36,9 @@ body.small #howto .who { font-size: 20px; }
 body.touch #cam-toggle small, body.touch .door-btn small, body.touch #inventory .key { display: none; }
 #btn-full { display: none; }
 body.touch #btn-full, body.touch #pause-btn { display: inline-block; }
+body.installed #btn-full, body.iphone-browser #btn-full { display: none; }
+.home-tip { display: none; z-index: 2; margin-top: 18px; padding: 10px 18px; border: 2px dashed #8a7a7c; font-size: 24px; color: #ffe46b; }
+body.iphone-browser .home-tip { display: block; }
 #pause-btn { display: none; position: absolute; right: 14px; bottom: 12px; width: 68px; height: 60px; background: rgba(20, 12, 14, .85); border: 2px solid #8a7a7c; color: #eee; font: 900 24px 'Arial Black', Arial, sans-serif; pointer-events: auto; cursor: pointer; }
 #viewport { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
 #game { position: relative; width: 1600px; height: 900px; flex: none; overflow: hidden; background: #000; transform-origin: center center; }
@@ -392,7 +395,7 @@ body.debug .hotspot { outline: 1px dashed #0f0; }
 #howto .who canvas { width: 88px; flex: none; }
 #howto .who b { color: #ffd84a; font-size: 20px; }
 /* the instructions take over the title screen */
-#screen-title:has(#howto.on) :is(.logo, .tagline, .lineup) { display: none; }
+#screen-title:has(#howto.on) :is(.logo, .tagline, .lineup, .home-tip) { display: none; }
 .disclaimer { position: absolute; z-index: 2; bottom: 10px; font-size: 14px; opacity: .8; text-shadow: 0 0 4px #000, 0 0 4px #000, 0 0 8px #000; }
 .screen h2 { font-size: 52px; letter-spacing: 6px; }
 .nights { display: flex; gap: 16px; }
